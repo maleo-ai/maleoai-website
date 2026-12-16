@@ -93,14 +93,19 @@ export async function POST(request) {
     // 2. Send email notification
     try {
       if (resend && process.env.FROM_EMAIL) {
-        await resend.emails.send({
+        // Resend returns failures instead of throwing them
+        const { error: sendError } = await resend.emails.send({
           from: process.env.FROM_EMAIL,
           to: process.env.NOTIFICATION_EMAIL?.split(',') || ['hiromi170117@gmail.com'],
           subject: `🎯 New Lead: ${formType.toUpperCase()} from ${company}`,
-          html: generateEmailTemplate(leadData),
+          html: generateEmailTemplate(escapeHtml(leadData)),
         });
-        results.email = true;
-        console.log('✅ Email notification sent');
+        if (sendError) {
+          console.error('Email error:', sendError);
+        } else {
+          results.email = true;
+          console.log('✅ Email notification sent');
+        }
       }
     } catch (emailError) {
       console.error('Email error:', emailError);
@@ -121,17 +126,20 @@ export async function POST(request) {
         if (slackResponse.ok) {
           results.slack = true;
           console.log('✅ Slack notification sent');
+        } else {
+          console.error('Slack error:', slackResponse.status);
         }
       }
     } catch (slackError) {
       console.error('Slack error:', slackError);
     }
 
-    // Log the lead for debugging
-    console.log('📩 New Lead Submitted:', {
-      ...leadData,
-      integrations: results,
-    });
+    console.log('📩 New Lead Submitted:', { id: leadData.id, integrations: results });
+
+    // Nobody received the lead: let the form show its error instead of a false thank-you
+    if (!results.supabase && !results.email && !results.slack) {
+      return NextResponse.json({ error: 'Lead could not be delivered' }, { status: 502 });
+    }
 
     return NextResponse.json(
       { 
@@ -150,6 +158,17 @@ export async function POST(request) {
       { status: 500 }
     );
   }
+}
+
+// Form text is untrusted and goes into an HTML email
+function escapeHtml(lead) {
+  const entities = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' };
+  return Object.fromEntries(
+    Object.entries(lead).map(([key, value]) => [
+      key,
+      typeof value === 'string' ? value.replace(/[&<>"]/g, (c) => entities[c]) : value,
+    ])
+  );
 }
 
 // Email template generator

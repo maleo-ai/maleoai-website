@@ -398,6 +398,7 @@
     "copyright": "© {year} Maleo AI. All rights reserved.",
     "privacyPolicy": "Privacy Policy",
     "termsOfService": "Terms of Service",
+    "cookieSettings": "Cookie settings",
     "navHome": "Home",
     "navAbout": "About Us",
     "navServices": "Services",
@@ -409,6 +410,13 @@
     "svcTalent": "Remote Tech Talent",
     "svcTraining": "AI Training",
     "svcGEO": "GEO Services"
+  },
+  "cookies": {
+    "settings": "Cookie settings",
+    "text": "We use cookies to measure visits and record how pages are used (clicks and scrolling), so we can make this website easier to use. What you type in forms is not recorded.",
+    "policy": "Privacy Policy",
+    "reject": "Reject all",
+    "accept": "Accept all"
   },
   "insights": {
     "title": "Insights",

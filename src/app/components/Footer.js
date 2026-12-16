@@ -3,6 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useTranslations, useLocale } from "next-intl";
+import { openCookieSettings } from "./CookieBanner";
 
 const Footer = () => {
   const t = useTranslations('footer');
@@ -176,9 +177,21 @@ const Footer = () => {
               <p className="text-slate-500 text-sm">
                 {t('copyright', { year: new Date().getFullYear() })}
               </p>
-              <div className="flex items-center gap-6">
-                <span className="text-slate-500 text-sm">{t('privacyPolicy')}</span>
-                <span className="text-slate-500 text-sm">{t('termsOfService')}</span>
+              <div className="flex flex-wrap items-center justify-center gap-x-6 gap-y-1">
+                <Link
+                  href={`/${locale}/privacy`}
+                  className="py-2 text-slate-300 text-sm underline underline-offset-4 hover:text-orange-400 transition-colors"
+                >
+                  {t('privacyPolicy')}
+                </Link>
+                <span className="py-2 text-slate-500 text-sm">{t('termsOfService')}</span>
+                <button
+                  type="button"
+                  onClick={openCookieSettings}
+                  className="py-2 text-slate-300 text-sm underline underline-offset-4 hover:text-orange-400 transition-colors"
+                >
+                  {t('cookieSettings')}
+                </button>
               </div>
             </div>
           </div>

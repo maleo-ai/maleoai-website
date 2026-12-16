@@ -16,6 +16,7 @@ Never run `vercel deploy` or `vercel --prod`. It replaces the live site with wha
 - Every handler in `src/app/api/admin/**` except login and logout starts with `requireAdmin()`. The middleware does not protect `/api`.
 - Only server code may use `SUPABASE_SERVICE_ROLE_KEY`. Tables get row level security, and no public write access.
 - The lead form shows an error when no channel received the lead.
-- Google Analytics is loaded only by `initGA()`. PostHog never runs on admin pages.
+- Nothing tracks a visitor before they accept cookies. `src/lib/consent.js` is the only place that starts Google Analytics and PostHog. PostHog never runs on admin pages.
+- A new tracking tool, form field or outside service also goes into `src/app/[locale]/privacy/page.js`.
 
-This repository is public: never commit passwords, API keys or `.env` files. They live in Vercel, under Environment Variables.
+This repository is public: never commit passwords, API keys or `.env` files. They live in Vercel, under Environment Variables. The PostHog project token in `consent.js` is the exception: it is write-only and every visitor's browser sees it anyway.

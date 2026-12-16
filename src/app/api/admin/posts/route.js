@@ -1,8 +1,12 @@
 import { NextResponse } from 'next/server';
 import { revalidatePath } from 'next/cache';
+import { requireAdmin } from '@/lib/auth';
 import { createAdminClient } from '@/lib/supabase';
 
 export async function GET() {
+  const denied = await requireAdmin();
+  if (denied) return denied;
+
   try {
     const db = createAdminClient();
     const { data, error } = await db
@@ -28,6 +32,9 @@ export async function GET() {
 }
 
 export async function POST(request) {
+  const denied = await requireAdmin();
+  if (denied) return denied;
+
   try {
     let body;
     try {

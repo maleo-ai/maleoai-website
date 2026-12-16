@@ -1,8 +1,12 @@
 import { NextResponse } from 'next/server';
 import { revalidatePath } from 'next/cache';
+import { requireAdmin } from '@/lib/auth';
 import { createAdminClient } from '@/lib/supabase';
 
 export async function GET(_, { params }) {
+  const denied = await requireAdmin();
+  if (denied) return denied;
+
   try {
     const db = createAdminClient();
     const { id } = await params;
@@ -16,6 +20,9 @@ export async function GET(_, { params }) {
 }
 
 export async function PUT(request, { params }) {
+  const denied = await requireAdmin();
+  if (denied) return denied;
+
   try {
     const db = createAdminClient();
     const { id } = await params;
@@ -47,6 +54,9 @@ export async function PUT(request, { params }) {
 }
 
 export async function DELETE(_, { params }) {
+  const denied = await requireAdmin();
+  if (denied) return denied;
+
   try {
     const db = createAdminClient();
     const { id } = await params;

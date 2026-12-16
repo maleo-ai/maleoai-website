@@ -398,6 +398,7 @@
     "copyright": "© {year} Maleo AI. Hak cipta dilindungi.",
     "privacyPolicy": "Kebijakan Privasi",
     "termsOfService": "Syarat Layanan",
+    "cookieSettings": "Pengaturan cookie",
     "navHome": "Beranda",
     "navAbout": "Tentang Kami",
     "navServices": "Layanan",
@@ -409,6 +410,13 @@
     "svcTalent": "Talenta Teknologi Remote",
     "svcTraining": "Pelatihan AI",
     "svcGEO": "Layanan GEO"
+  },
+  "cookies": {
+    "settings": "Pengaturan cookie",
+    "text": "Kami memakai cookie untuk mengukur kunjungan dan merekam cara halaman dipakai (klik dan scroll), supaya website ini makin mudah dipakai. Isi formulir tidak ikut terekam.",
+    "policy": "Kebijakan Privasi",
+    "reject": "Tolak semua",
+    "accept": "Terima semua"
   },
   "insights": {
     "title": "Wawasan",

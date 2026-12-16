@@ -36,11 +36,12 @@ CREATE INDEX IF NOT EXISTS idx_posts_created_at ON posts(created_at DESC);
 -- Enable Row Level Security
 ALTER TABLE posts ENABLE ROW LEVEL SECURITY;
 
--- Create policy to allow all operations for service role
-CREATE POLICY "Allow all operations for service role" ON posts
-  FOR ALL
-  USING (true)
-  WITH CHECK (true);
+-- Writes are server-only: service_role bypasses RLS and needs no policy. The old
+-- "service role" policy applied to everyone, so the public anon key could edit posts.
+DROP POLICY IF EXISTS "Allow all operations for service role" ON posts;
+REVOKE ALL ON TABLE posts FROM anon, authenticated;
+GRANT SELECT ON TABLE posts TO anon, authenticated;
+GRANT SELECT, INSERT, UPDATE, DELETE ON TABLE posts TO service_role;
 
 -- Create policy to allow public/anonymous users to read published posts
 CREATE POLICY "Allow public read access to published posts" ON posts

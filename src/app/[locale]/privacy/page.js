@@ -14,7 +14,7 @@ const policy = {
       {
         title: 'Data yang kami kumpulkan',
         items: [
-          ['Dari formulir:', 'nama, email, nomor WhatsApp jika Anda mengisinya, perusahaan, jabatan, ukuran perusahaan, tantangan utama, dari mana Anda tahu kami, pesan, serta halaman tempat Anda mengirimnya dan halaman sebelumnya.'],
+          ['Dari formulir:', 'nama, email, nomor WhatsApp jika Anda mengisinya, perusahaan, jabatan, ukuran perusahaan, tantangan utama, dari mana Anda tahu kami, pesan, serta halaman tempat Anda mengirimnya dan halaman sebelumnya. Kode negara nomor WhatsApp diisi otomatis dari perkiraan negara Anda, yang tidak kami simpan.'],
           ['Dari kunjungan, hanya jika Anda menerima cookie:', 'halaman yang dibuka, klik, scroll, jenis perangkat, perkiraan lokasi, dan rekaman tampilan halaman. Isi formulir disamarkan di rekaman.'],
         ],
       },
@@ -52,7 +52,7 @@ const policy = {
       {
         title: 'What we collect',
         items: [
-          ['From our form:', 'name, email, WhatsApp number if you give it, company, role, company size, main challenge, how you heard about us, your message, and the page you sent it from and the page before it.'],
+          ['From our form:', 'name, email, WhatsApp number if you give it, company, role, company size, main challenge, how you heard about us, your message, and the page you sent it from and the page before it. The WhatsApp country code is filled in from your approximate country, which we do not store.'],
           ['From your visit, only if you accept cookies:', 'pages opened, clicks, scrolling, device type, approximate location, and a recording of how the page was used. Form text is masked in recordings.'],
         ],
       },

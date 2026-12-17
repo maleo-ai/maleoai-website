@@ -1,13 +1,13 @@
 'use client';
 
-import { useState } from 'react';
+import { useRef, useState } from 'react';
 import { trackEvent } from '@/lib/analytics';
+import WhatsAppField from './WhatsAppField';
 
 export default function LeadCaptureForm({ formType = 'pilot', onClose }) {
   const [formData, setFormData] = useState({
     name: '',
     email: '',
-    whatsapp: '',
     company: '',
     role: '',
     companySize: '',
@@ -18,6 +18,7 @@ export default function LeadCaptureForm({ formType = 'pilot', onClose }) {
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [isSubmitted, setIsSubmitted] = useState(false);
   const [error, setError] = useState('');
+  const whatsappRef = useRef(null);
 
   const handleChange = (e) => {
     const { name, value } = e.target;
@@ -26,6 +27,8 @@ export default function LeadCaptureForm({ formType = 'pilot', onClose }) {
 
   const handleSubmit = async (e) => {
     e.preventDefault();
+    const whatsapp = whatsappRef.current.read();
+    if (whatsapp === null) return;
     setIsSubmitting(true);
     setError('');
 
@@ -42,6 +45,7 @@ export default function LeadCaptureForm({ formType = 'pilot', onClose }) {
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
           ...formData,
+          whatsapp,
           formType,
           submittedAt: new Date().toISOString(),
           pageUrl: window.location.href,
@@ -131,28 +135,7 @@ export default function LeadCaptureForm({ formType = 'pilot', onClose }) {
       </div>
 
       <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
-        <div>
-          <label htmlFor="lead-whatsapp" className="block text-sm font-medium text-slate-700 mb-2">
-            WhatsApp Number (Optional)
-          </label>
-          <input
-            id="lead-whatsapp"
-            type="tel"
-            name="whatsapp"
-            autoComplete="tel"
-            maxLength={30}
-            pattern="[^0-9]*([0-9][^0-9]*){8,}"
-            title="Enter a phone number with at least 8 digits"
-            aria-describedby="lead-whatsapp-hint"
-            value={formData.whatsapp}
-            onChange={handleChange}
-            className="w-full px-4 py-3 rounded-lg border border-slate-200 focus:border-orange-500 focus:ring-2 focus:ring-orange-200 transition-all"
-            placeholder="+62 812 3456 7890"
-          />
-          <p id="lead-whatsapp-hint" className="mt-1 text-xs text-slate-500">
-            Include the country code
-          </p>
-        </div>
+        <WhatsAppField ref={whatsappRef} />
         <div>
           <label className="block text-sm font-medium text-slate-700 mb-2">
             Company Name *

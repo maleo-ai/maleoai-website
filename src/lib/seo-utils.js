@@ -68,8 +68,7 @@ export function generateOrganizationSchema(siteUrl = "https://maleo.ai") {
     "description": "Maleo AI adalah perusahaan AI consultancy terkemuka di Asia Tenggara yang menyediakan solusi intelligent automation dan digital transformation.",
     "sameAs": [
       "https://linkedin.com/company/maleoai",
-      "https://twitter.com/maleoai",
-      "https://facebook.com/maleoai"
+      "https://twitter.com/maleoai"
     ],
     "contactPoint": {
       "@type": "ContactPoint",

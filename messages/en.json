@@ -262,7 +262,6 @@
     "freeConsultContact": "To schedule your free consultation, please contact us via:",
     "freeConsultForm": "Website form: maleoai.com",
     "freeConsultEmail": "Email: contact@maleoai.com",
-    "freeConsultWhatsapp": "WhatsApp: +62 823-1327-1338",
     "freeConsultResponse": "We will respond within one business day to confirm your session."
   },
   "remoteTalent": {
@@ -394,7 +393,6 @@
     "getInTouch": "Get in Touch",
     "location": "Location",
     "email": "Email",
-    "phone": "Phone",
     "copyright": "© {year} Maleo AI. All rights reserved.",
     "privacyPolicy": "Privacy Policy",
     "termsOfService": "Terms of Service",

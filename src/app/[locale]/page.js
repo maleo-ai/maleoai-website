@@ -7,6 +7,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { useTranslations, useLocale } from "next-intl";
 import LeadModal from "@/app/components/LeadModal";
+import { academyUrl } from "@/lib/academy";
 import { trackCTA, trackServiceInterest } from "@/lib/analytics";
 
 export default function Home() {
@@ -323,7 +324,7 @@ export default function Home() {
                 icon: '🎓',
                 titleKey: 'service4Title',
                 descKey: 'service4Desc',
-                href: `/${locale}/services/ai-training`,
+                href: academyUrl(locale),
                 serviceName: 'ai_training'
               },
               {
@@ -595,15 +596,12 @@ export default function Home() {
                 </svg>
               </span>
             </button>
-            <a
-              href="https://wa.me/6282313271338?text=Hello%2C%20I%27m%20interested%20in%20scheduling%20a%20discovery%20call"
-              target="_blank"
-              rel="noopener noreferrer"
-              onClick={() => trackCTA('schedule_discovery_call', 'final_cta', 'whatsapp')}
+            <button
+              onClick={openConsultationModal}
               className="text-white px-8 py-4 rounded-full font-medium text-lg border-2 border-white/30 hover:bg-white/10 transition-all duration-300"
             >
               {t('scheduleDiscovery')}
-            </a>
+            </button>
           </div>
         </div>
       </section>

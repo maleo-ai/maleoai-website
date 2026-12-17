@@ -3,6 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useTranslations, useLocale } from "next-intl";
+import { academyUrl } from "@/lib/academy";
 import { openCookieSettings } from "./CookieBanner";
 
 const Footer = () => {
@@ -22,16 +23,11 @@ const Footer = () => {
     { nameKey: "svcAI", path: `/${locale}/services/ai-solutions` },
     { nameKey: "svcGEO", path: `/${locale}/services/geo` },
     { nameKey: "svcWeb", path: `/${locale}/services/web-app-development` },
-    { nameKey: "svcTraining", path: `/${locale}/services/ai-training` },
+    { nameKey: "svcTraining", path: academyUrl(locale) },
     { nameKey: "svcTalent", path: `/${locale}/services/remote-tech-talent` },
   ];
 
   const socialLinks = [
-    {
-      name: "WhatsApp",
-      icon: "/assets/whatsapp-icon.png",
-      href: "https://wa.me/6282313271338?text=Hello%2C%20I%27m%20interested%20in%20your%20services"
-    },
     {
       name: "Email",
       icon: "/assets/email-icon.png",
@@ -46,11 +42,6 @@ const Footer = () => {
       name: "LinkedIn",
       icon: "/assets/linkedin-icon.png",
       href: "https://www.linkedin.com/company/maleo-ai"
-    },
-    {
-      name: "Facebook",
-      icon: "/assets/facebook-icon.png",
-      href: "https://facebook.com/maleoai"
     },
   ];
 
@@ -154,15 +145,6 @@ const Footer = () => {
                     className="text-white text-sm hover:text-orange-400 transition-colors"
                   >
                     connect@maleoai.com
-                  </a>
-                </div>
-                <div>
-                  <p className="text-slate-400 text-sm mb-1">{t('phone')}</p>
-                  <a
-                    href="https://wa.me/6282313271338"
-                    className="text-white text-sm hover:text-orange-400 transition-colors"
-                  >
-                    +62 823-1327-1338
                   </a>
                 </div>
               </div>

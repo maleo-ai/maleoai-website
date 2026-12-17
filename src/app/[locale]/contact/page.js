@@ -10,24 +10,12 @@ const Contact = () => {
       name: "Email",
       icon: "envelope-fill",
       link: "mailto:connect@maleoai.com",
-      className: "col-span-2 lg:col-span-1",
-    },
-    {
-      name: "Whatsapp",
-      icon: "telephone-fill",
-      link: "https://wa.me/6282313271338?text=Hello%2C%20I%27m%20interested%20in%20your%20services.%20I%20came%20from%20your%20website.",
-      className: "col-span-2 lg:col-span-1",
+      className: "col-span-2",
     },
     {
       name: "LinkedIn",
       icon: "linkedin",
       link: "https://www.linkedin.com/company/maleo-ai",
-      className: "col-span-1",
-    },
-    {
-      name: "Facebook",
-      icon: "facebook",
-      link: "https://facebook.com/maleoai",
       className: "col-span-1",
     },
     {

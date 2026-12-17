@@ -3,6 +3,7 @@ import Hero from "@/app/components/services/Hero";
 import IconCard from "@/app/components/services/IconCard";
 import TechOverview from "@/app/components/services/TechOverview";
 import Image from "next/image";
+import Link from "next/link";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 
 const WebAppDevelopment = async ({ params }) => {
@@ -62,14 +63,12 @@ const WebAppDevelopment = async ({ params }) => {
       <div className="bg-[#F47B3F] text-white py-12 md:py-16 lg:py-24 text-center px-4">
         <div className="container mx-auto">
           <h2 className="text-3xl md:text-4xl lg:text-5xl font-semibold mb-6 md:mb-8 whitespace-pre-line">{t('ctaTitle')}</h2>
-          <a
-            href="https://wa.me/6282313271338?text=Hello%2C%20I%27m%20interested%20in%20your%20services.%20I%20came%20from%20your%20website."
-            target="_blank"
-            rel="noopener noreferrer"
+          <Link
+            href={`/${locale}/contact`}
             className="inline-block bg-[#3B9BF7] text-white text-base md:text-lg font-light px-8 md:px-12 py-3 md:py-4 rounded-xl hover:bg-blue-600 transition-colors"
           >
             {t('ctaButton')}
-          </a>
+          </Link>
         </div>
       </div>
     </div>

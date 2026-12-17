@@ -1,6 +1,7 @@
 import Description from "@/app/components/services/Description";
 import Hero from "@/app/components/services/Hero";
 import Image from "next/image";
+import Link from "next/link";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 
 const AISolutions = async ({ params }) => {
@@ -66,14 +67,12 @@ const AISolutions = async ({ params }) => {
           </div>
           <div className="flex flex-col items-start gap-4">
             <p className="text-white text-base md:text-lg">{t('ctaDesc')}</p>
-            <a
-              href="https://wa.me/6282313271338?text=Hello%2C%20I%27m%20interested%20in%20your%20services.%20I%20came%20from%20your%20website."
-              target="_blank"
-              rel="noopener noreferrer"
+            <Link
+              href={`/${locale}/contact`}
               className="w-full md:w-auto bg-[#00A0E4] text-white px-8 py-4 rounded-lg font-light text-lg hover:bg-[#4499d1] transition-colors"
             >
               {t('ctaButton')}
-            </a>
+            </Link>
           </div>
         </div>
       </div>

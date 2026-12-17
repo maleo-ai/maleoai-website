@@ -5,6 +5,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useTranslations, useLocale } from "next-intl";
 import { useState, useEffect, useRef } from "react";
+import { academyUrl } from "@/lib/academy";
 
 const Navbar = () => {
   const pathname = usePathname();
@@ -196,7 +197,7 @@ const Navbar = () => {
                       },
                       {
                         name: t('aiTraining'),
-                        href: `/${locale}/services/ai-training`,
+                        href: academyUrl(locale),
                         desc: t('aiTrainingDesc'),
                         icon: "🎓"
                       },
@@ -336,9 +337,7 @@ const Navbar = () => {
 
               {/* CTA Button */}
               <Link
-                href="https://wa.me/6282313271338?text=Hello%2C%20I%27m%20interested%20in%20your%20services"
-                target="_blank"
-                rel="noopener noreferrer"
+                href={`/${locale}/contact`}
                 className="relative overflow-hidden group bg-gradient-to-r from-orange-500 to-orange-600 text-white px-6 py-2.5 rounded-full text-sm font-semibold shadow-lg shadow-orange-500/30 hover:shadow-orange-500/50 transition-all duration-300 hover:-translate-y-0.5"
               >
                 <span className="relative z-10 flex items-center gap-2">
@@ -434,7 +433,7 @@ const Navbar = () => {
                       { name: t('aiSolutions'), href: `/${locale}/services/ai-solutions` },
                       { name: t('geo'), href: `/${locale}/services/geo` },
                       { name: t('webAppDev'), href: `/${locale}/services/web-app-development` },
-                      { name: t('aiTraining'), href: `/${locale}/services/ai-training` },
+                      { name: t('aiTraining'), href: academyUrl(locale) },
                       { name: t('remoteTalent'), href: `/${locale}/services/remote-tech-talent` },
                     ].map((service) => (
                       <Link
@@ -507,9 +506,7 @@ const Navbar = () => {
             </div>
 
             <Link
-              href="https://wa.me/6282313271338?text=Hello%2C%20I%27m%20interested%20in%20your%20services"
-              target="_blank"
-              rel="noopener noreferrer"
+              href={`/${locale}/contact`}
               className="flex items-center justify-center gap-2 w-full bg-gradient-to-r from-orange-500 to-orange-600 text-white px-6 py-3 rounded-xl font-semibold shadow-lg shadow-orange-500/30"
             >
               {t('bookCall')}

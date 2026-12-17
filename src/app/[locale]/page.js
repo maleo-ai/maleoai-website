@@ -412,7 +412,20 @@ export default function Home() {
                 </div>
                 <div>
                   <h4 className="font-bold text-slate-900">{t('testimonial1Name')}</h4>
-                  <p className="text-slate-600 text-sm">{t('testimonial1Title')}</p>
+                  <p className="text-slate-600 text-sm">
+                    {t.rich('testimonial1Title', {
+                      link: (name) => (
+                        <a
+                          href="https://www.maptrack.com"
+                          target="_blank"
+                          rel="noopener"
+                          className="text-orange-700 underline underline-offset-4 hover:text-orange-600"
+                        >
+                          {name}
+                        </a>
+                      ),
+                    })}
+                  </p>
                 </div>
               </div>
               <p className="text-slate-700 leading-relaxed italic">

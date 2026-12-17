@@ -18,6 +18,7 @@ export async function POST(request) {
     const {
       name,
       email,
+      whatsapp,
       company,
       role,
       companySize,
@@ -52,6 +53,7 @@ export async function POST(request) {
       id: crypto.randomUUID(),
       name: name.trim(),
       email: email.toLowerCase().trim(),
+      whatsapp: String(whatsapp || '').trim().slice(0, 30),
       company: company.trim(),
       role,
       company_size: companySize,
@@ -235,6 +237,12 @@ function generateEmailTemplate(lead) {
                     </tr>
                     <tr>
                       <td style="padding: 10px 0; border-bottom: 1px solid #e2e8f0;">
+                        <strong style="color: #64748b; display: inline-block; width: 120px;">WhatsApp:</strong>
+                        <span style="color: #1e293b;">${lead.whatsapp || '-'}</span>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td style="padding: 10px 0; border-bottom: 1px solid #e2e8f0;">
                         <strong style="color: #64748b; display: inline-block; width: 120px;">Company:</strong>
                         <span style="color: #1e293b;">${lead.company}</span>
                       </td>
@@ -334,6 +342,7 @@ function formatSlackMessage(lead) {
 
 *${lead.name}* from *${lead.company}*
 📧 ${lead.email}
+📱 ${lead.whatsapp || '-'}
 💼 ${lead.role}
 👥 ${lead.company_size} employees
 
@@ -377,6 +386,10 @@ function formatSlackBlocks(lead) {
         {
           type: 'mrkdwn',
           text: `*Email:*\n${lead.email}`,
+        },
+        {
+          type: 'mrkdwn',
+          text: `*WhatsApp:*\n${lead.whatsapp || '-'}`,
         },
         {
           type: 'mrkdwn',

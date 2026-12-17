@@ -6,6 +6,7 @@ create table if not exists public.leads (
     id uuid primary key default gen_random_uuid(),
     name text not null,
     email text not null,
+    whatsapp text default '',
     company text not null,
     role text not null,
     company_size text not null,
@@ -19,6 +20,9 @@ create table if not exists public.leads (
     status text not null default 'new',
     created_at timestamptz not null default now()
 );
+
+-- Added on 17 December 2026, for tables created before then.
+alter table public.leads add column if not exists whatsapp text default '';
 
 create index if not exists idx_leads_created_at on public.leads (created_at desc);
 

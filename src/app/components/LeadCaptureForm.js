@@ -7,6 +7,7 @@ export default function LeadCaptureForm({ formType = 'pilot', onClose }) {
   const [formData, setFormData] = useState({
     name: '',
     email: '',
+    whatsapp: '',
     company: '',
     role: '',
     companySize: '',
@@ -131,6 +132,28 @@ export default function LeadCaptureForm({ formType = 'pilot', onClose }) {
 
       <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
         <div>
+          <label htmlFor="lead-whatsapp" className="block text-sm font-medium text-slate-700 mb-2">
+            WhatsApp Number (Optional)
+          </label>
+          <input
+            id="lead-whatsapp"
+            type="tel"
+            name="whatsapp"
+            autoComplete="tel"
+            maxLength={30}
+            pattern="[^0-9]*([0-9][^0-9]*){8,}"
+            title="Enter a phone number with at least 8 digits"
+            aria-describedby="lead-whatsapp-hint"
+            value={formData.whatsapp}
+            onChange={handleChange}
+            className="w-full px-4 py-3 rounded-lg border border-slate-200 focus:border-orange-500 focus:ring-2 focus:ring-orange-200 transition-all"
+            placeholder="+62 812 3456 7890"
+          />
+          <p id="lead-whatsapp-hint" className="mt-1 text-xs text-slate-500">
+            Include the country code
+          </p>
+        </div>
+        <div>
           <label className="block text-sm font-medium text-slate-700 mb-2">
             Company Name *
           </label>
@@ -144,6 +167,9 @@ export default function LeadCaptureForm({ formType = 'pilot', onClose }) {
             placeholder="Your Company"
           />
         </div>
+      </div>
+
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
         <div>
           <label className="block text-sm font-medium text-slate-700 mb-2">
             Your Role *
@@ -163,26 +189,25 @@ export default function LeadCaptureForm({ formType = 'pilot', onClose }) {
             <option value="other">Other</option>
           </select>
         </div>
-      </div>
-
-      <div>
-        <label className="block text-sm font-medium text-slate-700 mb-2">
-          Company Size *
-        </label>
-        <select
-          name="companySize"
-          required
-          value={formData.companySize}
-          onChange={handleChange}
-          className="w-full px-4 py-3 rounded-lg border border-slate-200 focus:border-orange-500 focus:ring-2 focus:ring-orange-200 transition-all"
-        >
-          <option value="">Select company size</option>
-          <option value="1-10">1-10 employees</option>
-          <option value="11-50">11-50 employees</option>
-          <option value="51-200">51-200 employees</option>
-          <option value="201-500">201-500 employees</option>
-          <option value="500+">500+ employees</option>
-        </select>
+        <div>
+          <label className="block text-sm font-medium text-slate-700 mb-2">
+            Company Size *
+          </label>
+          <select
+            name="companySize"
+            required
+            value={formData.companySize}
+            onChange={handleChange}
+            className="w-full px-4 py-3 rounded-lg border border-slate-200 focus:border-orange-500 focus:ring-2 focus:ring-orange-200 transition-all"
+          >
+            <option value="">Select company size</option>
+            <option value="1-10">1-10 employees</option>
+            <option value="11-50">11-50 employees</option>
+            <option value="51-200">51-200 employees</option>
+            <option value="201-500">201-500 employees</option>
+            <option value="500+">500+ employees</option>
+          </select>
+        </div>
       </div>
 
       <div>
@@ -228,7 +253,7 @@ export default function LeadCaptureForm({ formType = 'pilot', onClose }) {
 
       <div>
         <label className="block text-sm font-medium text-slate-700 mb-2">
-          Tell us about your project (Optional)
+          Tell us about your project, business needs, or challenges (Optional)
         </label>
         <textarea
           name="message"

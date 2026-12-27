@@ -3,28 +3,22 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useTranslations, useLocale } from "next-intl";
-import { academyUrl } from "@/lib/academy";
+import { PRODUCTS, SERVICES, offeringHref } from "@/lib/offerings";
+import BookDemo from "./BookDemo";
 import { openCookieSettings } from "./CookieBanner";
 
 const Footer = () => {
   const t = useTranslations('footer');
+  const tOffer = useTranslations('offerings');
   const locale = useLocale();
 
   const navigationItems = [
-    { nameKey: "navHome", path: `/${locale}` },
-    { nameKey: "navAbout", path: `/${locale}/about` },
-    { nameKey: "navServices", path: `/${locale}/services/ai-solutions` },
-    { nameKey: "navPortfolio", path: `/${locale}/portfolio` },
-    { nameKey: "navInsights", path: `/${locale}/insights` },
-    { nameKey: "navContact", path: `/${locale}/contact` },
-  ];
-
-  const serviceItems = [
-    { nameKey: "svcAI", path: `/${locale}/services/ai-solutions` },
-    { nameKey: "svcGEO", path: `/${locale}/services/geo` },
-    { nameKey: "svcWeb", path: `/${locale}/services/web-app-development` },
-    { nameKey: "svcTraining", path: academyUrl(locale) },
-    { nameKey: "svcTalent", path: `/${locale}/services/remote-tech-talent` },
+    { nameKey: "navHome", path: `/${locale}/` },
+    { nameKey: "navAbout", path: `/${locale}/about/` },
+    { nameKey: "navPortfolio", path: `/${locale}/portfolio/` },
+    { nameKey: "navInsights", path: `/${locale}/insights/` },
+    { nameKey: "navPartners", path: `/${locale}/#partners` },
+    { nameKey: "navContact", path: `/${locale}/contact/` },
   ];
 
   const socialLinks = [
@@ -51,16 +45,17 @@ const Footer = () => {
 
       <div className="relative z-10">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-20 pb-12">
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-12">
             {/* Brand Column */}
             <div className="lg:col-span-1">
               <Link href={`/${locale}`} className="flex items-center gap-3 mb-6">
-                <div className="relative w-12 h-12">
+                <div className="relative h-12 w-14 overflow-hidden rounded-lg bg-white">
                   <Image
-                    src="/assets/main-logo.svg"
-                    alt="Maleo AI"
+                    src="/assets/maleo-mark.png"
+                    alt=""
                     fill
-                    className="object-contain"
+                    sizes="56px"
+                    className="object-contain p-1"
                   />
                 </div>
                 <span className="font-bold text-2xl">
@@ -95,7 +90,7 @@ const Footer = () => {
 
             {/* Navigation Column */}
             <div>
-              <h4 className="font-semibold text-lg mb-6">{t('navigation')}</h4>
+              <h2 className="font-semibold text-lg mb-6">{t('navigation')}</h2>
               <ul className="space-y-3">
                 {navigationItems.map((item) => (
                   <li key={item.nameKey}>
@@ -110,26 +105,28 @@ const Footer = () => {
               </ul>
             </div>
 
-            {/* Services Column */}
-            <div>
-              <h4 className="font-semibold text-lg mb-6">{t('services')}</h4>
-              <ul className="space-y-3">
-                {serviceItems.map((item) => (
-                  <li key={item.nameKey}>
-                    <Link
-                      href={item.path}
-                      className="text-slate-400 hover:text-orange-400 transition-colors duration-300 text-sm"
-                    >
-                      {t(item.nameKey)}
-                    </Link>
-                  </li>
-                ))}
-              </ul>
-            </div>
+            {/* Products and Services Columns */}
+            {[['products', PRODUCTS], ['services', SERVICES]].map(([key, items]) => (
+              <div key={key}>
+                <h2 className="font-semibold text-lg mb-6">{t(key)}</h2>
+                <ul className="space-y-3">
+                  {items.map(({ id }) => (
+                    <li key={id}>
+                      <Link
+                        href={offeringHref(id, locale)}
+                        className="text-slate-400 hover:text-orange-400 transition-colors duration-300 text-sm"
+                      >
+                        {tOffer(`${id}.name`)}
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
 
             {/* Contact Column */}
             <div>
-              <h4 className="font-semibold text-lg mb-6">{t('getInTouch')}</h4>
+              <h2 className="font-semibold text-lg mb-6">{t('getInTouch')}</h2>
               <div className="space-y-4">
                 <div>
                   <p className="text-slate-400 text-sm mb-1">{t('location')}</p>
@@ -147,6 +144,7 @@ const Footer = () => {
                     connect@maleoai.com
                   </a>
                 </div>
+                <BookDemo location="footer" />
               </div>
             </div>
           </div>

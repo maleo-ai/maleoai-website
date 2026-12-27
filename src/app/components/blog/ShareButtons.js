@@ -2,12 +2,13 @@
 
 import Link from "next/link";
 import { useTranslations } from "next-intl";
+import { SITE_URL } from "@/lib/seo-utils";
 
 export default function ShareButtons({ url, title }) {
   const t = useTranslations('insights');
   const shareUrl = typeof window !== 'undefined' 
     ? `${window.location.origin}${url}`
-    : `https://maleo.ai${url}`;
+    : `${SITE_URL}${url}`;
 
   const encodedUrl = encodeURIComponent(shareUrl);
   const encodedTitle = encodeURIComponent(title);

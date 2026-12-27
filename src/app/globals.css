@@ -30,29 +30,41 @@
 }
 
 @layer components {
-  /* Modern Button Styles */
+  /* Buttons. Orange always carries dark text: white on this orange is too faint to read. */
+  .btn-primary,
+  .btn-secondary,
+  .btn-ink {
+    @apply inline-flex min-h-[3.25rem] items-center justify-center gap-2 rounded-full px-7 py-3 text-center
+           font-bold transition-colors duration-200;
+  }
+
   .btn-primary {
-    @apply inline-flex items-center justify-center gap-2 bg-gradient-to-r from-orange-500 to-orange-600 
-           text-white px-6 py-3 rounded-full font-semibold shadow-lg shadow-orange-500/25 
-           hover:shadow-orange-500/40 hover:-translate-y-0.5 transition-all duration-300;
+    @apply bg-primary text-slate-950 hover:bg-orange-400;
   }
 
   .btn-secondary {
-    @apply inline-flex items-center justify-center gap-2 bg-slate-900 
-           text-white px-6 py-3 rounded-full font-semibold
-           hover:bg-slate-800 transition-all duration-300;
+    @apply bg-white text-slate-950 hover:bg-orange-100;
   }
 
-  .btn-outline {
-    @apply inline-flex items-center justify-center gap-2 border-2 border-slate-200 
-           text-slate-700 px-6 py-3 rounded-full font-semibold
-           hover:border-orange-500 hover:text-orange-600 transition-all duration-300;
+  .btn-ink {
+    @apply bg-slate-950 text-white hover:bg-slate-800;
   }
 
-  /* Card Styles */
-  .card {
-    @apply bg-white rounded-2xl p-6 shadow-sm border border-slate-100 
-           hover:shadow-xl hover:border-orange-200 transition-all duration-500;
+  .link-arrow {
+    @apply inline-flex items-center gap-1.5 py-1.5 font-bold text-orange-700 underline-offset-4 hover:underline;
+  }
+
+  /* Form fields */
+  .field {
+    @apply w-full rounded-xl border border-slate-400 bg-white px-4 py-3 text-base text-slate-900 placeholder:text-slate-500
+           focus:border-orange-600 focus:outline-none focus:ring-2 focus:ring-orange-300 aria-[invalid=true]:border-red-700;
+  }
+
+  .choice {
+    @apply flex min-h-12 cursor-pointer items-center justify-center rounded-xl border border-slate-400 px-3 py-2 text-center
+           text-sm font-semibold text-slate-800 hover:border-slate-900
+           has-[:checked]:border-slate-900 has-[:checked]:bg-slate-900 has-[:checked]:text-white
+           has-[:focus-visible]:outline has-[:focus-visible]:outline-2 has-[:focus-visible]:outline-offset-2 has-[:focus-visible]:outline-orange-500;
   }
 
   /* Section Container */
@@ -62,55 +74,19 @@
 }
 
 @layer utilities {
-  /* Animation Utilities */
-  .animate-fade-in-up {
-    animation: fadeInUp 0.8s ease-out forwards;
-    opacity: 0;
+  /* The dot map from the Maleo AI artwork */
+  .trace-bg {
+    background-image: radial-gradient(circle, theme('colors.slate.300') 1.25px, transparent 1.5px);
+    background-size: 20px 20px;
   }
 
-  .animate-fade-in-up.delay-100 {
-    animation-delay: 0.1s;
+  .hero-fade {
+    mask-image: linear-gradient(to bottom, transparent, black 25%, black 80%, transparent);
   }
-
-  .animate-fade-in-up.delay-200 {
-    animation-delay: 0.2s;
-  }
-
-  .animate-fade-in-up.delay-300 {
-    animation-delay: 0.3s;
-  }
-
-  .animate-fade-in-up.delay-400 {
-    animation-delay: 0.4s;
-  }
-
-  @keyframes fadeInUp {
-    from {
-      opacity: 0;
-      transform: translateY(30px);
+  @media (min-width: 1280px) {
+    .hero-fade {
+      mask-image: linear-gradient(to right, transparent, black 38%);
     }
-    to {
-      opacity: 1;
-      transform: translateY(0);
-    }
-  }
-
-  @keyframes marquee {
-    0% {
-      transform: translate3d(0, 0, 0);
-    }
-    100% {
-      transform: translate3d(-50%, 0, 0);
-    }
-  }
-
-  .animate-marquee {
-    animation: marquee 20s linear infinite;
-    will-change: transform;
-  }
-
-  .animate-marquee:hover {
-    animation-play-state: paused;
   }
 
   /* Gradient Text */
@@ -297,4 +273,10 @@ html {
 
 ::-webkit-scrollbar-thumb:hover {
   @apply bg-slate-400;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
 }

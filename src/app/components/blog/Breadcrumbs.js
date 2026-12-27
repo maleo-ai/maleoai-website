@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { SITE_URL } from "@/lib/seo-utils";
 
 export default function Breadcrumbs({ items = [] }) {
   const breadcrumbItems = [
@@ -16,7 +17,7 @@ export default function Breadcrumbs({ items = [] }) {
       "@type": "ListItem",
       "position": index + 1,
       "name": item.name,
-      "item": `https://maleo.ai${item.url}`
+      "item": `${SITE_URL}${item.url}`
     }))
   };
 

@@ -5,6 +5,11 @@ import TechOverview from "@/app/components/services/TechOverview";
 import Image from "next/image";
 import Link from "next/link";
 import { getTranslations, setRequestLocale } from "next-intl/server";
+import { pageMetadata } from "@/lib/site";
+
+export async function generateMetadata({ params }) {
+  return pageMetadata((await params).locale, '/services/web-app-development/', 'software_development');
+}
 
 const WebAppDevelopment = async ({ params }) => {
   const { locale } = await params;

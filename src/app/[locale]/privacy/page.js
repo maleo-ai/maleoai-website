@@ -14,17 +14,17 @@ const policy = {
       {
         title: 'Data yang kami kumpulkan',
         items: [
-          ['Dari formulir:', 'nama, email, nomor WhatsApp jika Anda mengisinya, perusahaan, jabatan, ukuran perusahaan, tantangan utama, dari mana Anda tahu kami, pesan, serta halaman tempat Anda mengirimnya dan halaman sebelumnya. Kode negara nomor WhatsApp diisi otomatis dari perkiraan negara Anda, yang tidak kami simpan.'],
+          ['Dari formulir:', 'nama, email bisnis, perusahaan, nomor telepon atau WhatsApp jika Anda mengisinya, produk atau layanan yang Anda minati, apa yang ingin Anda capai, rencana waktu mulai, cara Anda ingin dihubungi, pilihan menerima kabar dari kami, serta halaman tempat Anda mengirimnya dan halaman sebelumnya. Kode negara nomor WhatsApp diisi otomatis dari perkiraan negara Anda, yang tidak kami simpan.'],
           ['Dari kunjungan, hanya jika Anda menerima cookie:', 'halaman yang dibuka, klik, scroll, jenis perangkat, perkiraan lokasi, dan rekaman tampilan halaman. Isi formulir disamarkan di rekaman.'],
         ],
       },
       {
         title: 'Untuk apa dan dasarnya',
-        text: 'Data formulir dipakai untuk menjawab dan menindaklanjuti permintaan Anda. Data kunjungan dipakai untuk memperbaiki website. Dasarnya adalah persetujuan Anda. Kami tidak menjual data Anda.',
+        text: 'Data formulir dipakai untuk menjawab dan menindaklanjuti permintaan Anda. Data kunjungan dipakai untuk memperbaiki website. Kabar dari kami hanya dikirim jika Anda memilihnya. Dasarnya adalah persetujuan Anda. Kami tidak menjual data Anda.',
       },
       {
         title: 'Layanan yang membantu kami',
-        text: 'Vercel (hosting), Supabase (penyimpanan), Resend dan Slack (notifikasi formulir), Google Analytics dan PostHog (data kunjungan). Halaman Kontak menampilkan Google Maps dan sebagian halaman Portofolio menampilkan video YouTube; keduanya bisa memakai cookie Google sendiri. Sebagian layanan ini menyimpan data di luar Indonesia, termasuk Amerika Serikat.',
+        text: 'Vercel (hosting), Supabase (penyimpanan), Resend dan Slack (notifikasi formulir), Google Analytics dan PostHog (data kunjungan). Tombol demo membuka Google Calendar dan pendaftaran partner membuka Tally; data yang Anda isi di sana diproses oleh layanan tersebut. Halaman Kontak menampilkan Google Maps dan sebagian halaman Portofolio menampilkan video YouTube; keduanya bisa memakai cookie Google sendiri. Sebagian layanan ini menyimpan data di luar Indonesia, termasuk Amerika Serikat.',
       },
       {
         title: 'Berapa lama disimpan',
@@ -52,17 +52,17 @@ const policy = {
       {
         title: 'What we collect',
         items: [
-          ['From our form:', 'name, email, WhatsApp number if you give it, company, role, company size, main challenge, how you heard about us, your message, and the page you sent it from and the page before it. The WhatsApp country code is filled in from your approximate country, which we do not store.'],
+          ['From our form:', 'name, business email, company, phone or WhatsApp number if you give it, the product or service you are interested in, what you would like to achieve, when you plan to start, how you want to be contacted, whether you want news from us, and the page you sent it from and the page before it. The WhatsApp country code is filled in from your approximate country, which we do not store.'],
           ['From your visit, only if you accept cookies:', 'pages opened, clicks, scrolling, device type, approximate location, and a recording of how the page was used. Form text is masked in recordings.'],
         ],
       },
       {
         title: 'Why, and on what basis',
-        text: 'We use form data to answer and follow up on your request. We use visit data to improve the website. The basis is your consent. We do not sell your data.',
+        text: 'We use form data to answer and follow up on your request. We use visit data to improve the website. We send news only if you choose it. The basis is your consent. We do not sell your data.',
       },
       {
         title: 'Services that help us',
-        text: 'Vercel (hosting), Supabase (storage), Resend and Slack (form notifications), Google Analytics and PostHog (visit data). The Contact page shows Google Maps and some Portfolio pages show YouTube videos; both may use Google\'s own cookies. Some of these services store data outside Indonesia, including in the United States.',
+        text: 'Vercel (hosting), Supabase (storage), Resend and Slack (form notifications), Google Analytics and PostHog (visit data). The demo button opens Google Calendar and the partner application opens Tally; what you enter there is processed by those services. The Contact page shows Google Maps and some Portfolio pages show YouTube videos; both may use Google\'s own cookies. Some of these services store data outside Indonesia, including in the United States.',
       },
       {
         title: 'How long we keep it',

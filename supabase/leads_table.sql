@@ -24,6 +24,19 @@ create table if not exists public.leads (
 -- Added on 17 December 2026, for tables created before then.
 alter table public.leads add column if not exists whatsapp text default '';
 
+-- Added on 27 December 2026 for the project inquiry form. Run before that form goes live.
+-- The old form's answers stay for old leads; new leads leave them empty.
+alter table public.leads
+    add column if not exists interest text,
+    add column if not exists timeline text,
+    add column if not exists priority text,
+    add column if not exists preferred_contact text not null default 'email',
+    add column if not exists phone_consent boolean not null default false,
+    add column if not exists marketing_opt_in boolean not null default false,
+    alter column role drop not null,
+    alter column company_size drop not null,
+    alter column pain_point drop not null;
+
 create index if not exists idx_leads_created_at on public.leads (created_at desc);
 
 alter table public.leads enable row level security;

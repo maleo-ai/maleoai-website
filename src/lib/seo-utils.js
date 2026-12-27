@@ -1,10 +1,12 @@
 // Utility functions untuk SEO optimization
 
+export const SITE_URL = "https://www.maleoai.com";
+
 /**
  * Generate Schema.org Article markup (JSON-LD)
  * untuk membantu Google dan AI (ChatGPT/Gemini) memahami konten
  */
-export function generateArticleSchema(post, siteUrl = "https://maleo.ai") {
+export function generateArticleSchema(post, siteUrl = SITE_URL) {
   return {
     "@context": "https://schema.org",
     "@type": "Article",
@@ -24,7 +26,7 @@ export function generateArticleSchema(post, siteUrl = "https://maleo.ai") {
       "name": "Maleo AI",
       "logo": {
         "@type": "ImageObject",
-        "url": `${siteUrl}/logo.png`
+        "url": `${siteUrl}/assets/main-logo.png`
       }
     },
     "datePublished": post.publishDate,
@@ -42,7 +44,7 @@ export function generateArticleSchema(post, siteUrl = "https://maleo.ai") {
 /**
  * Generate BreadcrumbList Schema
  */
-export function generateBreadcrumbSchema(items, siteUrl = "https://maleo.ai") {
+export function generateBreadcrumbSchema(items, siteUrl = SITE_URL) {
   return {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
@@ -58,21 +60,22 @@ export function generateBreadcrumbSchema(items, siteUrl = "https://maleo.ai") {
 /**
  * Generate Organization Schema
  */
-export function generateOrganizationSchema(siteUrl = "https://maleo.ai") {
+export function generateOrganizationSchema(siteUrl = SITE_URL) {
   return {
     "@context": "https://schema.org",
     "@type": "Organization",
     "name": "Maleo AI",
     "url": siteUrl,
-    "logo": `${siteUrl}/logo.png`,
-    "description": "Maleo AI adalah perusahaan AI consultancy terkemuka di Asia Tenggara yang menyediakan solusi intelligent automation dan digital transformation.",
+    "logo": `${siteUrl}/assets/main-logo.png`,
+    "description": "Maleo AI is an AI technology and consulting company that builds and manages AI agents and business workflow automation.",
     "sameAs": [
-      "https://linkedin.com/company/maleoai",
-      "https://twitter.com/maleoai"
+      "https://www.linkedin.com/company/maleo-ai",
+      "https://www.instagram.com/maleo.ai/"
     ],
     "contactPoint": {
       "@type": "ContactPoint",
-      "contactType": "customer service",
+      "contactType": "sales",
+      "email": "connect@maleoai.com",
       "availableLanguage": ["Indonesian", "English"]
     }
   };

@@ -1,137 +1,304 @@
 {
   "nav": {
     "home": "Beranda",
-    "about": "Tentang",
+    "products": "Produk",
+    "solutions": "Solusi",
+    "services": "Layanan",
+    "partners": "Partner",
     "portfolio": "Portofolio",
+    "about": "Tentang",
     "insights": "Wawasan",
     "contact": "Kontak",
-    "services": "Layanan",
-    "products": "Produk",
-    "aiSolutions": "Solusi AI",
-    "webAppDev": "Pengembangan Web & App",
-    "remoteTalent": "Talenta Remote",
-    "aiTraining": "Pelatihan & Konsultasi AI",
-    "bookCall": "Jadwalkan Konsultasi",
-    "aiSolutionsDesc": "Model AI kustom untuk bisnis Anda",
-    "webAppDevDesc": "Layanan pengembangan full-stack",
-    "remoteTalentDesc": "Developer ahli sesuai kebutuhan",
-    "aiTrainingDesc": "Workshop dan pelatihan tim",
-    "geo": "Layanan GEO",
-    "geoDesc": "Peringkat di pencarian AI dengan GEO",
-    "chatAssistlyDesc": "Chatbot dukungan pelanggan cerdas"
+    "menu": "Menu",
+    "openMenu": "Buka menu",
+    "closeMenu": "Tutup menu",
+    "language": "Ganti bahasa"
   },
   "hero": {
-    "badge": "Custom AI Automation for Business",
-    "title": "Optimalkan Operasional Bisnis dengan AI Automation yang Bekerja Lebih Cerdas",
-    "titleHighlight": "Potensi Bisnis",
-    "subtitle": "Maleo AI membantu startup founder dan bisnis yang sedang berkembang di Amerika Serikat, Eropa, dan Asia-Pasifik membangun sistem AI kustom yang mampu mengurangi pekerjaan manual, menekan biaya operasional, dan menciptakan keunggulan di industri.",
-    "point1": "Bersaing dengan Perusahaan Besar",
-    "point2": "Hilangkan Proses Manual",
-    "point3": "Ukur ROI yang Nyata",
-    "ctaPrimary": "Mulai Pilot Project",
-    "ctaSecondary": "Lihat Studi Kasus"
+    "eyebrow": "AI Employee • Otomasi Workflow Bisnis",
+    "title": "AI Agent & Otomasi untuk Startup dan Enterprise.",
+    "subtitle": "Maleo AI membangun dan mengelola AI employee yang bekerja di tool yang sudah Anda pakai. Tim Anda lebih ringan menangani pertanyaan pelanggan, follow-up penjualan, dan operasional harian, dengan pengawasan manusia yang jelas.",
+    "visual": "Ilustrasi: AI employee menyerahkan draft balasan, lalu seseorang menyetujuinya."
   },
   "home": {
-    "trustedBy": "Dipercaya Oleh",
-    "industryLeaders": "Pemimpin Industri",
-    "ourServices": "Layanan Kami",
-    "servicesTitle": "Layanan Kami",
-    "servicesSubtitle": "Dari automasi hingga product development, kami membangun sistem AI yang mengubah cara bisnis Anda bekerja.",
-    "learnMore": "Pelajari lebih lanjut",
-    "exploreService": "Jelajahi",
-    "service1Title": "AI Automation",
-    "service1Desc": "Kami membangun workflow AI kustom yang mampu mengurangi pekerjaan manual hingga 40–70% di area operasional, customer service, dan pengolahan data.",
-    "service2Title": "Generative Engine Optimization (GEO)",
-    "service2Desc": "Platform AI seperti ChatGPT, Perplexity, dan Gemini kini mulai menjadi tempat orang mencari jawaban sebelum membeli produk atau layanan. Kami membantu bisnis Anda membangun struktur konten dan AI-native presence agar lebih mudah ditemukan dan direkomendasikan oleh AI search engine.",
-    "service3Title": "Custom Web & App Development",
-    "service3Desc": "Bangun produk digital atau internal tools yang terintegrasi langsung dengan sistem AI bisnis Anda untuk memaksimalkan efisiensi dan ROI investasi teknologi.",
-    "service4Title": "AI Training for Your Team",
-    "service4Desc": "Program pelatihan AI praktikal untuk membantu tim Anda memahami, mengimplementasikan, dan mengoptimalkan penggunaan AI dalam operasional sehari-hari. Bangun kapabilitas internal dan kurangi ketergantungan pada vendor eksternal.",
-    "service5Title": "On-Demand Technical Expertise",
-    "service5Desc": "Ketika bisnis membutuhkan eksekusi cepat tanpa proses hiring yang panjang, kami hadir membantu. Kami menghubungkan Anda dengan technical specialist senior yang sudah tervalidasi, siap bekerja, dan dapat langsung menyesuaikan dengan konteks proyek Anda tanpa beban hiring full-time.",
-    "stat1Title": "Menunda Automasi Punya Konsekuensi",
-    "stat1Desc": "Bisnis yang terlambat mengadopsi AI automation berisiko kehilangan efisiensi tahunan sebesar 15–25% dibanding kompetitor yang bergerak lebih dulu. Untuk startup, gap ini bisa berkembang jauh lebih cepat. (Boston Consulting Group, 2024)",
-    "stat2Title": "AI Automation Solusi Bisnis yang Bergerak Cepat",
-    "stat2Desc": "Sebanyak 87% pemimpin bisnis dalam survei eksekutif AS percaya AI akan mendorong pertumbuhan revenue, dan hampir separuhnya memperkirakan kenaikan lebih dari 5%. (McKinsey US CxO Survey, Oct-Nov 2024)",
-    "viewSource": "Lihat Sumber",
-    "whoWeAreTag": "Siapa Kami",
-    "whoWeAreTitle": "Talenta Terbaik Asia Tenggara dengan Standar Kelas Dunia",
-    "whoWeAreDesc": "Kami bukan agency konvensional dengan struktur yang kaku, maupun platform freelance tanpa kontrol kualitas. Kami membangun struktur kerja yang fleksibel, strategis, dan tetap accountable sesuai kebutuhan bisnis Anda.",
-    "coreTeamTitle": "Tim Inti",
-    "coreTeamDesc": "Tim inti berisi AI engineer, strategist, dan project lead yang bertanggung jawab penuh dari tahap discovery hingga delivery. Kami memahami konteks bisnis, mengarahkan arsitektur solusi, dan menjadi partner utama selama proyek berjalan.",
-    "specialistBenchTitle": "Jaringan Specialist",
-    "specialistBenchDesc": "Bersama para ahli senior di bidang AI, software development, cybersecurity, blockchain, dan teknologi emerging lainnya yang dilibatkan sesuai kebutuhan spesifik proyek Anda.",
-    "strategicOversightTitle": "Pengawasan Strategis",
-    "strategicOversightDesc": "Kami melibatkan para ahli langsung ke workflow Anda, memastikan kualitas pekerjaan konsisten di setiap tahap. Anda tetap bekerja dengan satu tim yang jelas dan bertanggungjawab.",
-    "outcomeTitle": "Hasil yang Diharapkan",
-    "outcomeDesc": "Pendekatan strategis dan kualitas delivery setara top-tier agency, dipadukan dengan fleksibilitas teknis dan efisiensi biaya yang sulit dicapai oleh struktur tim konvensional.",
-    "whoWeAreClosing": "Tanpa risiko rekrutmen yang salah, atau struktur tim yang membebani.",
-    "knowMoreAboutUs": "Kenali Maleo AI Lebih Lanjut",
-    "clientsTitle": "Maleo AI: Partner AI Consulting yang Dipercaya Startup",
-    "whyChooseUs": "Mengapa Memilih Kami",
-    "whyChooseTitle": "Bekerja secara Adaptif, Dipercaya Berdasarkan Hasil",
-    "founderFirstTitle": "Founder-First Process",
-    "founderFirstDesc": "Kami tidak menjual solusi generik. Proses consulting kami dimulai dengan memetakan bottleneck operasional dan area manual work yang benar-benar menghambat bisnis Anda, lalu fokus membangun solusi yang memang layak diimplementasikan.",
-    "pilotFirstTitle": "Pilot-First",
-    "pilotFirstDesc": "Sebelum melakukan scaling, kami membuktikan hasilnya terlebih dahulu. Kami membangun proof of concept pada use case dengan potensi ROI tertinggi agar Anda bisa mengevaluasi dampaknya secara nyata sebelum melangkah lebih jauh.",
-    "accountableTitle": "We Stay Accountable",
-    "accountableDesc": "Implementasi bukan akhir dari proses. Kami membantu melakukan refinement, monitoring, dan optimasi berkelanjutan agar sistem AI Anda terus berkembang dan memberikan dampak bisnis yang lebih besar dari waktu ke waktu.",
-    "testimonialsTag": "Testimoni",
-    "testimonialsTitle": "Kata Founders yang Telah Bekerja dengan Maleo AI",
-    "testimonial1Name": "Lachlan McRitchie",
-    "testimonial1Title": "Founder & GM of Operations, <link>MapTrack</link>, Australia",
-    "testimonial1Text": "Sebagai founder, proses hiring adalah keputusan besar yang mahal jika salah. Febrian dan tim langsung memahami itu sejak awal. Mereka membantu kami menemukan UX/UI Designer untuk MapTrack yang sampai sekarang berkontribusi besar terhadap pengembangan produk kami. Prosesnya cepat, terkurasi, transparan, dan sangat founder-friendly. Jika Anda startup yang sedang scaling dan tidak punya ruang untuk salah hire, Maleo AI layak diajak bicara.",
-    "testimonial2Name": "David Stancel",
-    "testimonial2Title": "Co-Founder & COO, Cork Protocol (DeFi derivatives platform backed by A16Z), United States",
-    "testimonial2Text": "Maleo AI bekerja layaknya extension dari tim internal kami. Mereka memiliki eksekusi teknis yang kuat, ownership yang tinggi, dan benar-benar memahami arah bisnis kami. Timnya sangat humble dan hardworking, serta membantu kami mendorong produk hingga tahap mainnet launch di fase awal perusahaan. Bekerja dengan Febrian juga sangat menyenangkan, komunikatif, proaktif, dan dapat diandalkan.",
-    "joinThem": "Ikuti Kesuksesan Mereka",
-    "articleRecTag": "Wawasan",
-    "articleRecTitle": "Kabar Bisnis dan Seputar AI",
-    "articleRecSubtitle": "Insight dan strategi AI untuk startup dan bisnis yang ingin bergerak lebih cepat dan membangun dengan lebih tepat.",
-    "article1Title": "BytePlus Startup Connect Bali: Strategy for Turning AI into a Sustainable Income Source",
-    "article2Title": "AI Implementation in Companies: A Strategic Approach for Indonesian Businesses",
-    "readMore": "Baca Selengkapnya",
-    "exploreAllInsights": "Jelajahi Semua Wawasan →",
-    "faqTag": "FAQ",
-    "faqTitle": "Pertanyaan yang Sering Diajukan",
-    "faq1Q": "Sebenarnya apa yang dilakukan AI automation agency untuk startup?",
-    "faq1A": "Maleo AI membantu startup dan perusahaan mengimplementasikan AI untuk meningkatkan efisiensi kerja, mengotomatisasi workflow, dan mendukung pengambilan keputusan bisnis yang lebih cerdas. Bukan hanya membangun software, kami juga membantu mengidentifikasi proses repetitif, bottleneck operasional, dan peluang pertumbuhan di mana AI dapat memberikan dampak bisnis yang nyata. Layanan ini dapat mencakup: AI-powered internal tools, workflow automation, AI customer support agents, business intelligence & reporting systems, custom AI product development, dan process optimization berbasis automation. Maleo AI bekerja sebagai kombinasi AI strategist, product partner, dan execution team dalam satu ekosistem.",
-    "faq2Q": "Apa yang membedakan Maleo AI dari software development agency biasa?",
-    "faq2A": "Kami menggabungkan strategic thinking, eksekusi teknis, dan akses ke specialist berpengalaman dalam satu model kerja. Maleo AI didukung jaringan terkurasi berisi 100+ expert senior teknologi di APAC dan Eropa, memungkinkan kami menghadirkan specialist yang tepat sesuai kebutuhan proyek mulai dari AI, software engineering, cybersecurity, blockchain, hingga emerging technologies. Dengan pendekatan ini, klien dapat bergerak lebih cepat, mendapatkan niche expertise sesuai kebutuhan, dan menghindari overhead hiring untuk posisi teknis yang sangat spesifik.",
-    "faq3Q": "Apakah Maleo AI hanya bekerja dengan perusahaan besar?",
-    "faq3A": "Tidak. Kami juga bekerja dengan early-stage startup, founder, dan bisnis berkembang, terutama tim yang membutuhkan arahan teknis yang tepat tanpa membuang waktu dan budget membangun solusi yang salah. Baik untuk validasi ide, meningkatkan efisiensi operasional, maupun mempersiapkan scaling bisnis, kami membantu mengubah ide menjadi sistem yang lebih praktikal dan siap dijalankan. Pendekatan kami sangat cocok untuk founder yang membutuhkan strategic thinking dan execution support tanpa harus membangun tim tech internal besar terlalu cepat.",
-    "faq4Q": "Industri apa saja yang biasa Maleo AI tangani?",
-    "faq4A": "Kami bekerja lintas industri yang memiliki potensi peningkatan efisiensi dan pengambilan keputusan melalui AI dan automation. Beberapa di antaranya: professional services, recruitment & HR, education, hospitality & tourism, e-commerce, real estate, financial services, dan operational-heavy businesses. Namun fokus utama kami bukan pada industrinya, melainkan pada kualitas problem yang ingin diselesaikan. Jika ada inefficiency, manual work, atau bottleneck dalam proses bisnis, kami akan mengeksplorasi bagaimana AI dapat membantu.",
-    "faq5Q": "Bagaimana proses memulai kerja sama dengan Maleo AI?",
-    "faq5A": "Kami memulai dengan discovery call untuk memahami bisnis Anda, tujuan yang ingin dicapai, bottleneck operasional, dan area di mana AI dapat memberikan value secara realistis. Biasanya proses akan berjalan melalui tahap berikut: 1) Discovery & Assessment - memahami workflow, pain point, dan peluang optimasi. 2) Strategy & Solution Design - merancang roadmap AI, automation, atau solusi digital yang paling relevan untuk bisnis Anda. 3) Build & Implementation - mengembangkan dan mengimplementasikan solusi. 4) Optimization & Support - melakukan monitoring, optimasi performa, dan memastikan sistem dapat diadopsi dengan baik. Tanpa kompleksitas yang tidak penting. Hanya implementasi AI yang praktikal, relevan, dan benar-benar membantu bisnis bekerja lebih cerdas.",
-    "finalCtaTitle": "Jangan Biarkan Beban Operasional Menghambat Pertumbuhan Bisnis Anda",
-    "finalCtaDesc": "Kurangi tugas berulang dan bangun sistem kerja yang lebih terukur. Jelajahi berbagai potensi AI automation dengan kerangka kerja yang lebih cerdas, dan percepat pertumbuhan bisnis bersama kami.",
-    "startPilot": "Mulai Pilot Project",
-    "scheduleDiscovery": "Jadwalkan Discovery Call",
-    "caseStudies": "Studi Kasus",
-    "caseStudiesTitle": "Hasil Nyata dari AI dalam Aksi",
-    "caseStudiesSubtitle": "Lihat bagaimana bisnis seperti Anda berubah dengan solusi AI kami.",
-    "story1Title": "E-Commerce",
-    "story1StatLabel": "Respons Lebih Cepat",
-    "story1Desc": "Chatbot AI mengurangi waktu respons pelanggan dan meningkatkan penjualan sebesar 30%.",
-    "story2Title": "Jaringan Restoran",
-    "story2StatLabel": "Pengurangan Biaya",
-    "story2Desc": "Analitik prediktif mengoptimalkan staf dan memangkas biaya tenaga kerja secara signifikan.",
-    "story3Title": "Properti",
-    "story3StatLabel": "Lebih Banyak Transaksi",
-    "story3Desc": "Penilaian prospek berbasis AI mengidentifikasi calon pelanggan potensial dan meningkatkan konversi.",
-    "missionTitle": "Kesuksesan Anda adalah Misi Kami",
-    "mission1Title": "Proses yang Disederhanakan",
-    "mission1Desc": "Kami menangani kompleksitas agar Anda tidak perlu. Integrasi yang mulus dijamin.",
-    "mission2Title": "Solusi Kustom",
-    "mission2Desc": "AI yang sesuai dengan tujuan dan tantangan unik Anda. Tidak ada pendekatan satu ukuran untuk semua.",
-    "mission3Title": "Dukungan Ahli",
-    "mission3Desc": "Dari ideasi hingga implementasi, kami bersama Anda di setiap langkah.",
-    "ctaTitle": "Siap Mengubah Bisnis Anda?",
-    "ctaDesc": "Masa depan sedang terjadi sekarang. Jangan biarkan proses usang menghambat Anda. Mari bangun masa depan bertenaga AI bersama.",
-    "bookFreeConsultation": "Jadwalkan Konsultasi Gratis",
-    "contactUs": "Hubungi Kami",
-    "blogResources": "Blog & Sumber Daya"
+    "demo": {
+      "title": "Lihat apa saja yang dikerjakan AI employee.",
+      "subtitle": "Pilih satu peran. AI menyiapkan pekerjaannya, tim Anda yang memutuskan.",
+      "tabs": "Contoh peran",
+      "also": "Fondasi yang sama bisa menyiapkan pekerjaan lain. Setiap peran punya SOP, akses, dan persetujuan sendiri.",
+      "secondary": [
+        {
+          "t": "Marketing",
+          "d": "Draft kampanye dan postingan dari brief Anda. Tim Anda yang mengedit dan menerbitkan."
+        },
+        {
+          "t": "HR",
+          "d": "Ringkasan lamaran dan permintaan. Semua keputusan tetap di tangan manusia."
+        },
+        {
+          "t": "Finance",
+          "d": "Draft invoice dari data proyek yang disetujui. Manusia yang memeriksa dan mengirim."
+        }
+      ]
+    },
+    "solutions": {
+      "title": "Solusi sesuai tahap bisnis Anda.",
+      "paths": [
+        {
+          "t": "Untuk Startup & Scale-up",
+          "d": "Kembangkan penjualan, customer service, dan operasional dengan AI agent, tanpa menambah orang yang belum diperlukan.",
+          "items": [
+            "Lead desk yang menyaring calon pelanggan dan menulis draft follow-up",
+            "Customer service dari FAQ yang disetujui",
+            "Operasional klien: catatan meeting, tindak lanjut, dan serah terima tugas"
+          ],
+          "links": [
+            "orchestrator",
+            "chat_assistly",
+            "ai_sales_agent"
+          ]
+        },
+        {
+          "t": "Untuk Enterprise",
+          "d": "Terapkan AI agent yang aman di sistem bisnis Anda, dengan akses terkontrol, persetujuan manusia, dan pemantauan berkelanjutan.",
+          "items": [
+            "Otomasi workflow lintas sistem dengan scope yang jelas",
+            "Akses data dan kontrol peninjauan yang disepakati",
+            "Satu tim yang bertanggung jawab dari scoping sampai pemantauan"
+          ],
+          "links": [
+            "orchestrator",
+            "ai_implementation",
+            "private_ai"
+          ]
+        }
+      ],
+      "functionTitle": "Berdasarkan fungsi bisnis",
+      "functionHead": [
+        "Fungsi",
+        "Yang disiapkan AI",
+        "Yang diputuskan tim Anda",
+        "Mulai dari"
+      ],
+      "functions": [
+        {
+          "t": "Penjualan",
+          "a": "Detail calon pelanggan, draft data CRM, draft follow-up",
+          "b": "Siapa yang dikejar dan pesan yang dikirim",
+          "link": "ai_sales_agent"
+        },
+        {
+          "t": "Operasional klien",
+          "a": "Ringkasan meeting, daftar tindakan, serah terima tugas",
+          "b": "Penanggung jawab, tenggat, dan pesan ke klien",
+          "link": "orchestrator"
+        },
+        {
+          "t": "Customer service",
+          "a": "Jawaban dari FAQ yang disetujui, ringkasan serah terima",
+          "b": "Kasus khusus, komplain, dan pembayaran",
+          "link": "chat_assistly"
+        }
+      ],
+      "industryTitle": "Berdasarkan industri",
+      "industries": [
+        {
+          "t": "Digital agency & jasa profesional",
+          "d": "Checklist onboarding klien, follow-up meeting, dan laporan progres, disusun dari catatan dan template yang sudah dipakai tim Anda.",
+          "flow": [
+            "Meeting awal",
+            "Tindakan dan penanggung jawab",
+            "Follow-up klien"
+          ],
+          "link": "orchestrator"
+        },
+        {
+          "t": "Bisnis jasa dengan banyak cabang",
+          "d": "Pertanyaan diarahkan ke cabang yang tepat, follow-up penawaran disiapkan tepat waktu, dan data CRM siap dipakai tim sales.",
+          "flow": [
+            "Pertanyaan baru",
+            "Cabang yang tepat",
+            "Follow-up penawaran"
+          ],
+          "link": "ai_sales_agent"
+        }
+      ],
+      "more": "Lihat {name}"
+    },
+    "process": {
+      "title": "Cara kami membangun dan mengelola AI agent Anda.",
+      "subtitle": "Anda mendapat sistem yang berjalan dan tim yang terus mengelolanya. Tidak ada yang aktif sebelum Anda setujui.",
+      "steps": [
+        {
+          "t": "Pahami dan tentukan scope",
+          "d": "Kami memetakan satu workflow, data yang dibutuhkan, dan tindakan yang perlu persetujuan."
+        },
+        {
+          "t": "Konfigurasi dan integrasi",
+          "d": "Kami menyiapkan agent sesuai SOP Anda dan menghubungkan tool yang disepakati."
+        },
+        {
+          "t": "Uji bersama tim Anda",
+          "d": "Kami memakai contoh data yang disetujui, lalu tim Anda meninjau hasilnya."
+        },
+        {
+          "t": "Aktif setelah disetujui",
+          "d": "Anda menentukan kapan mulai dipakai dan siapa yang bisa memakainya.",
+          "human": true
+        },
+        {
+          "t": "Pantau dan tingkatkan",
+          "d": "Kami meninjau hasilnya dan menyesuaikan saat pekerjaan Anda berubah."
+        }
+      ],
+      "approval": "Persetujuan Anda"
+    },
+    "products": {
+      "title": "Tiga produk, satu cara kerja.",
+      "subtitle": "Semuanya menerima input, menyiapkan pekerjaan, dan menyerahkan keputusan penting ke manusia.",
+      "items": {
+        "chat_assistly": {
+          "d": "Jawab pertanyaan umum pelanggan dari FAQ yang disetujui tim Anda, dan teruskan kasus khusus ke staf.",
+          "flow": [
+            "Pertanyaan pelanggan",
+            "Jawaban dari FAQ yang disetujui",
+            "Kasus khusus ke staf"
+          ],
+          "price": "Hubungi kami untuk harga"
+        },
+        "orchestrator": {
+          "d": "Bangun tim AI agent sesuai tool, aturan, dan template yang sudah dipakai bisnis Anda. Pertanyaan pelanggan dan meeting menjadi draft tindakan yang tinggal disetujui tim, sementara Maleo mengonfigurasi dan mengelola workflow-nya.",
+          "flow": [
+            "Transkrip yang disetujui",
+            "Keputusan dan tindakan",
+            "Follow-up untuk ditinjau"
+          ],
+          "price": "Hubungi kami untuk harga"
+        },
+        "private_ai": {
+          "d": "Beri tim Anda jawaban dari pengetahuan internal yang disetujui, dengan pilihan akses dan deployment sesuai kebutuhan yang sudah dikonfirmasi.",
+          "flow": [
+            "Pertanyaan internal",
+            "Pengetahuan yang disetujui",
+            "Jawaban dengan sumber"
+          ],
+          "price": "Harga khusus"
+        }
+      },
+      "link": "Pelajari {name}"
+    },
+    "security": {
+      "title": "Keamanan dan kepatuhan adalah bagian dari pengerjaan.",
+      "body": "Sebelum mengotomasi workflow, kami memetakan data apa yang bisa diakses, apa yang boleh dilakukan, dan di mana manusia perlu menyetujui tindakan. Jika proyek membutuhkan keahlian keamanan yang lebih dalam, kami melibatkan partner layanan cybersecurity kami.",
+      "boardTitle": "Contoh rencana akses",
+      "boardNote": "Ilustrasi. Rencana Anda disepakati di tahap awal dan diuji sebelum aktif.",
+      "columns": [
+        {
+          "t": "Boleh dilakukan AI",
+          "items": [
+            "Membaca FAQ dan template yang disetujui",
+            "Menulis draft balasan, ringkasan, dan invoice",
+            "Menyiapkan draft data CRM"
+          ]
+        },
+        {
+          "t": "Perlu persetujuan Anda",
+          "human": true,
+          "items": [
+            "Mengirim follow-up ke klien",
+            "Menyimpan perubahan ke CRM",
+            "Menerbitkan invoice"
+          ]
+        },
+        {
+          "t": "Tetap dilakukan manusia",
+          "items": [
+            "Melepaskan pembayaran",
+            "Mengambil keputusan rekrutmen",
+            "Memberi akses ke data baru"
+          ]
+        }
+      ]
+    },
+    "proof": {
+      "title": "Tim yang pernah bekerja dengan kami.",
+      "subtitle": "Setiap testimoni menampilkan scope kerja sama yang sebenarnya.",
+      "scope": "Scope: {scope}",
+      "quotes": [
+        {
+          "name": "David Stancel",
+          "scope": "pengerjaan engineering",
+          "photo": "/assets/clients/David Stancel - Cork Protocol.jpg",
+          "title": "Co-Founder & COO, Cork Protocol, Amerika Serikat",
+          "text": "Maleo AI bekerja layaknya extension dari tim internal kami. Mereka memiliki eksekusi teknis yang kuat, ownership yang tinggi, dan benar-benar memahami arah bisnis kami. Timnya sangat humble dan hardworking, serta membantu kami mendorong produk hingga tahap mainnet launch di fase awal perusahaan. Bekerja dengan Febrian juga sangat menyenangkan, komunikatif, proaktif, dan dapat diandalkan."
+        },
+        {
+          "name": "Lachlan McRitchie",
+          "scope": "pencarian talenta",
+          "photo": "/assets/clients/Lachlan McRitchie - Maptrack Australia.jpg",
+          "title": "Founder & GM of Operations, <link>MapTrack</link>, Australia",
+          "text": "Sebagai founder, proses hiring adalah keputusan besar yang mahal jika salah. Febrian dan tim langsung memahami itu sejak awal. Mereka membantu kami menemukan UX/UI Designer untuk MapTrack yang sampai sekarang berkontribusi besar terhadap pengembangan produk kami. Prosesnya cepat, terkurasi, transparan, dan sangat founder-friendly. Jika Anda startup yang sedang scaling dan tidak punya ruang untuk salah hire, Maleo AI layak diajak bicara."
+        }
+      ],
+      "portfolio": "Lihat portofolio kami"
+    },
+    "services": {
+      "title": "Layanan pendukung produk.",
+      "subtitle": "Mulai dari implementasi AI. Tambahkan pengembangan, pelatihan, atau talenta saat proyek membutuhkannya."
+    },
+    "partners": {
+      "title": "Bermitra dengan Maleo AI.",
+      "business": {
+        "t": "Kemitraan Bisnis",
+        "lead": "Hadirkan solusi AI untuk klien Anda dengan Maleo sebagai partner implementasi.",
+        "d": "Untuk digital marketing agency, konsultan CRM, perusahaan software dan IT, serta konsultan. Kita bisa membahas pengerjaan bersama, referral, atau otomasi AI white-label. Ketentuannya disepakati per kemitraan.",
+        "cta": "Diskusikan Kemitraan"
+      },
+      "talent": {
+        "t": "Jadi Partner Maleo AI",
+        "lead": "Kerjakan proyek klien nyata bersama Maleo AI. Ceritakan keahlian Anda dan bentuk kolaborasi yang Anda inginkan.",
+        "roles": [
+          "Engineer",
+          "Marketing Partner",
+          "Project Manager",
+          "Peneliti",
+          "Cybersecurity",
+          "Talenta Digital Lainnya"
+        ],
+        "cta": "Daftar Jadi Partner"
+      }
+    },
+    "faqTitle": "Pertanyaan sebelum mulai.",
+    "faq": [
+      {
+        "q": "Apa itu AI employee?",
+        "a": "AI agent yang disiapkan untuk satu peran, misalnya menangani pertanyaan pelanggan atau follow-up meeting. Ia mengikuti SOP Anda, hanya memakai data dan tool yang Anda izinkan, dan meminta persetujuan untuk tindakan yang Anda tentukan."
+      },
+      {
+        "q": "Sebaiknya mulai dari mana?",
+        "a": "Dari satu workflow yang sering diulang tim Anda, misalnya menyaring calon pelanggan, follow-up setelah meeting, atau menjawab pertanyaan umum. Kami tentukan scope-nya dulu dan memperluas setelah terbukti berjalan."
+      },
+      {
+        "q": "Apakah bisa dipakai dengan tool yang sudah ada?",
+        "a": "Kami membangun di sekitar tool yang sudah Anda pakai. Di tahap awal kami memeriksa koneksi yang memungkinkan dan mengonfirmasinya di scope sebelum pengerjaan dimulai."
+      },
+      {
+        "q": "Bagaimana dengan data kami?",
+        "a": "Kami menyepakati data yang dibutuhkan agent, membatasi akses hanya ke data itu, dan menentukan tindakan yang perlu persetujuan. Aturan ini tertulis di scope proyek dan diuji sebelum aktif."
+      },
+      {
+        "q": "Berapa biayanya?",
+        "a": "Tergantung workflow, integrasi, pemakaian, dan dukungan yang Anda butuhkan. Ceritakan proyeknya, lalu kami kirim penawaran dengan batasan yang jelas."
+      },
+      {
+        "q": "Apa yang terjadi setelah kami menghubungi Maleo?",
+        "a": "Kami mempelajari workflow yang Anda ceritakan, menunjukkan contoh yang relevan, dan menyepakati scope. Setelah itu kami konfigurasi, uji bersama tim Anda, dan aktifkan setelah Anda setuju."
+      }
+    ],
+    "final": {
+      "title": "Tunjukkan satu workflow yang memperlambat tim Anda.",
+      "body": "Kami jelaskan bagaimana AI employee bisa menyiapkannya, dan di bagian mana tim Anda tetap memegang kendali."
+    }
   },
   "about": {
     "heroTitle": "Tentang Maleo AI",
@@ -175,27 +342,18 @@
     "ourContacts": "Kontak Kami"
   },
   "aiSolutions": {
-    "heroTitle": "Solusi AI",
-    "descTitle": "Teknologi Inovatif untuk Meningkatkan Potensi Bisnis Anda",
-    "descText": "Kami menawarkan layanan teknologi inovatif untuk mengubah bisnis Anda, termasuk pengembangan AI untuk otomasi proses dan pengambilan keputusan, solusi machine learning untuk memanfaatkan data guna wawasan prediktif dan personalisasi, anotasi data berkualitas tinggi untuk meningkatkan model AI dan ML, serta solusi augmented reality untuk pengalaman imersif dan keterlibatan interaktif.",
-    "aiDevTitle": "Layanan Pengembangan AI",
     "aiDev1Title": "Aplikasi AI Kustom",
     "aiDev1Desc": "Bangun sistem cerdas untuk tugas seperti pengambilan keputusan, keterlibatan pelanggan, dan otomasi proses.",
     "aiDev2Title": "Pemrosesan Bahasa Alami (NLP)",
     "aiDev2Desc": "Buat sistem yang memahami dan memproses bahasa manusia untuk chatbot, analisis sentimen, dan lainnya.",
     "aiDev3Title": "Otomasi Proses Berbasis AI",
     "aiDev3Desc": "Sederhanakan tugas berulang dan tingkatkan efisiensi operasional menggunakan alat otomasi berbasis AI.",
-    "mlTitle": "Solusi Machine Learning",
-    "mlSubtitle": "Ubah data Anda menjadi wawasan yang dapat ditindaklanjuti dengan layanan machine learning mutakhir.",
     "ml1Title": "Analitik Prediktif",
     "ml1Desc": "Perkirakan tren dan perilaku dengan presisi menggunakan algoritma ML.",
     "ml2Title": "Sistem Rekomendasi",
     "ml2Desc": "Personalisasi pengalaman pengguna dengan rekomendasi produk atau layanan yang cerdas.",
     "ml3Title": "Pengenalan & Analisis Gambar",
-    "ml3Desc": "Kembangkan model computer vision untuk tugas seperti pengenalan wajah, deteksi objek, dan pelabelan gambar.",
-    "ctaTitle": "Saatnya Membuka Potensi Sejati Bisnis Anda dengan AI",
-    "ctaDesc": "Masa depan tidak menunggu, itu terjadi sekarang. Dengan AI, Anda memiliki kekuatan untuk merevolusi operasi Anda, menyenangkan pelanggan Anda, dan mendominasi pasar Anda. Jangan biarkan proses usang menghambat Anda.",
-    "ctaButton": "Mari Bangun Masa Depan Bertenaga AI Anda"
+    "ml3Desc": "Kembangkan model computer vision untuk tugas seperti pengenalan wajah, deteksi objek, dan pelabelan gambar."
   },
   "aiTraining": {
     "heroTitle": "Pelatihan & Workshop AI",
@@ -216,10 +374,10 @@
     "workshopSubtitle": "Tim Anda belajar sambil mengerjakan, menggunakan alat AI langsung pada skenario nyata dari industri Indonesia, bukan sekadar duduk mendengarkan kuliah algoritma. Tidak diperlukan coding.",
     "workshopDesc": "Kepala departemen yang membuat keputusan teknologi, manajer operasi yang ingin mengotomatiskan proses, tim keuangan yang menganalisis data bisnis, tim marketing yang menjalankan kampanye berskala besar.",
     "workshopAudience": "Kepala departemen, manajer operasi, tim keuangan dan marketing yang mengimplementasikan alat AI.",
-    "workshopDuration": "2–3 hari · Onsite & remote · Finance, ops, marketing · Tidak diperlukan coding",
+    "workshopDuration": "2 sampai 3 hari · Onsite & remote · Finance, ops, marketing · Tidak diperlukan coding",
     "customDevTitle": "Aplikasi AI kustom + pelatihan",
     "customDevSubtitle": "Kami membangun solusi AI yang disesuaikan dengan workflow spesifik Anda, lalu melatih tim internal Anda untuk mengelola, memperbarui, dan meningkatkannya secara mandiri. Anda memiliki sistem sepenuhnya ketika kami selesai.",
-    "customDevDesc": "2–4 bulan · Sesuai industri · Kepemilikan internal penuh",
+    "customDevDesc": "2 sampai 4 bulan · Sesuai industri · Kepemilikan internal penuh",
     "supportTitle": "Dukungan berkelanjutan & transfer pengetahuan",
     "supportSubtitle": "AI bukan proyek satu kali. Kami tetap tersedia setelah peluncuran, mendokumentasikan setiap proses, dan memastikan anggota tim baru dapat belajar dari ahli internal Anda.",
     "supportDesc": "Berlanjut · Dokumentasi internal · Train-the-trainer",
@@ -247,11 +405,11 @@
     "faq1Q": "Apakah tim saya perlu tahu pemrograman?",
     "faq1A": "Tidak. Kami fokus pada penggunaan alat AI dan menafsirkan hasil, bukan menulis kode. Jika tim Anda dapat menggunakan Excel, mereka dapat mempelajari ini.",
     "faq2Q": "Berapa lama pelatihan berlangsung?",
-    "faq2A": "Tergantung kebutuhan Anda. Workshop dasar berlangsung 2–3 hari. Membangun solusi kustom dengan pelatihan tim penuh biasanya membutuhkan waktu 2–4 bulan.",
+    "faq2A": "Tergantung kebutuhan Anda. Workshop dasar berlangsung 2 sampai 3 hari. Membangun solusi kustom dengan pelatihan tim penuh biasanya membutuhkan waktu 2 sampai 4 bulan.",
     "faq3Q": "Bagaimana jika sesuatu salah setelah pelatihan?",
     "faq3A": "Kami menyediakan dukungan berkelanjutan. Tim Anda juga akan dilengkapi untuk menangani masalah mereka sendiri dan akan tahu kapan harus menghubungi kami.",
     "faq4Q": "Apakah ini sebanding dengan biayanya?",
-    "faq4A": "Satu proses yang diotomatisasi biasanya menutupi biaya pelatihan dalam 2–3 bulan. Setelah itu, penghematan terus berlanjut.",
+    "faq4A": "Satu proses yang diotomatisasi biasanya menutupi biaya pelatihan dalam 2 sampai 3 bulan. Setelah itu, penghematan terus berlanjut.",
     "faq5Q": "Apakah Anda dapat melatih tim remote?",
     "faq5A": "Tentu saja. Kami menawarkan pengiriman onsite dan remote yang fleksibel. Alat dan metodenya bekerja sama efektifnya dalam pengaturan remote.",
     "faq6Q": "Apa yang terjadi ketika anggota tim baru bergabung?",
@@ -265,7 +423,7 @@
     "freeConsultResponse": "Kami akan merespons dalam satu hari kerja untuk mengonfirmasi sesi Anda."
   },
   "remoteTalent": {
-    "heroTitle": "Outsourcing Talenta Teknologi Remote",
+    "heroTitle": "Managed Services: Outsourcing & Talenta Remote",
     "descTitle": "MALEO menawarkan Outsourcing Talenta Teknologi untuk membantu bisnis menghemat 50-70% biaya rekrutmen untuk insinyur tingkat menengah hingga senior.",
     "descText": "MALEO menawarkan Anda akses ke talenta terbaik dari Indonesia sambil mempertahankan kualitas dan efisiensi. Setiap talenta yang di-outsource dilengkapi dengan Project Manager yang berdedikasi untuk memperlancar komunikasi, memantau kemajuan, dan memastikan kolaborasi yang lancar. Selain itu, kami memberikan ulasan kinerja setiap tiga bulan untuk menjamin hasil yang konsisten dan keselarasan dengan tujuan bisnis Anda.",
     "networkTitle": "Jaringan Kami",
@@ -358,36 +516,8 @@
     "item5Subtitle": "Tinjauan Cerdas dan Kepatuhan",
     "item5Overview": "Asisten bertenaga AI yang meninjau, meringkas, dan memeriksa dokumen hukum atau kontrak untuk mempercepat due diligence dan tinjauan kepatuhan. Kurangi waktu tinjauan sebesar 50%, minimalisir kesalahan manusia, dan pertahankan kepatuhan siap-audit di semua dokumentasi hukum."
   },
-  "chatAssistly": {
-    "heroTitle": "Chat Assistly AI",
-    "descTitle": "Ubah Percakapan, Perkuat Hasil",
-    "descText": "Chat Assistly AI adalah solusi chatbot canggih yang dirancang untuk membantu bisnis memperlancar interaksi pelanggan, meningkatkan efisiensi, dan meningkatkan pengalaman pengguna. Baik Anda startup, bisnis yang sedang berkembang, atau perusahaan besar, Chat Assistly AI beradaptasi dengan kebutuhan Anda, memastikan komunikasi yang mulus yang mendorong hasil.",
-    "whyAssistly": "Mengapa Assistly AI?",
-    "benefit1Title": "Paket Terjangkau",
-    "benefit1Desc": "Mulai kecil dan tingkatkan sesuai kebutuhan Anda",
-    "benefit2Title": "Desain Ramah Pengguna",
-    "benefit2Desc": "Tidak perlu coding, siapkan dan luncurkan chatbot Anda dalam hitungan menit.",
-    "benefit3Title": "Dukungan Ahli",
-    "benefit3Desc": "Tim berdedikasi kami selalu siap membantu Anda sukses.",
-    "keyBenefitsTitle": "Manfaat Utama untuk Bisnis Anda",
-    "kb1Title": "Hemat Waktu dan Tingkatkan Efisiensi",
-    "kb1Desc": "Otomasi tugas berulang seperti menjawab FAQ, membooking janji, atau memproses pesanan. Bebaskan tim Anda untuk fokus pada kegiatan strategis yang paling penting.",
-    "kb2Title": "Tingkatkan Kepuasan Pelanggan",
-    "kb2Desc": "Berikan dukungan instan 24/7 dengan respons yang akurat dan personal yang membuat setiap pelanggan merasa dihargai dan didengar.",
-    "kb3Title": "Tingkatkan Penjualan dan Generasi Prospek",
-    "kb3Desc": "Libatkan pengunjung website dan ubah mereka menjadi pelanggan setia. Dengan alur yang disesuaikan, Chat Assistly AI mengidentifikasi peluang, memelihara prospek, dan menutup penjualan lebih cepat.",
-    "kb4Title": "Integrasi Mulus di Berbagai Platform",
-    "kb4Desc": "Hubungkan Chat Assistly AI ke website, media sosial, dan alat CRM Anda, memastikan komunikasi yang lancar dan perjalanan pelanggan yang terpadu.",
-    "kb5Title": "Wawasan yang Dapat Ditindaklanjuti dengan Analitik Lanjutan",
-    "kb5Desc": "Manfaatkan data real-time untuk memahami perilaku pelanggan, mengidentifikasi tren, dan terus mengoptimalkan strategi Anda untuk hasil yang lebih baik.",
-    "kb6Title": "Skalabel dan Dapat Dikustomisasi",
-    "kb6Desc": "Seiring bisnis Anda berkembang, Chat Assistly AI berkembang bersama Anda. Sesuaikan fitur dan kemampuannya untuk memenuhi kebutuhan yang terus berkembang dan persyaratan industri.",
-    "kb7Title": "Keamanan yang Ditingkatkan untuk Ketenangan Pikiran",
-    "kb7Desc": "Jaga data sensitif tetap terlindungi dengan keamanan dan kepatuhan tingkat enterprise, menjadikan Chat Assistly AI ideal untuk industri seperti keuangan, kesehatan, dan e-commerce.",
-    "ctaButton": "Jadwalkan Konsultasi Sekarang!"
-  },
   "footer": {
-    "description": "Memberdayakan bisnis di seluruh Asia Tenggara dengan solusi AI mutakhir dan transformasi digital.",
+    "description": "Perusahaan teknologi dan konsultasi AI. Kami membangun dan mengelola AI agent serta otomasi workflow untuk bisnis yang sedang tumbuh di seluruh dunia.",
     "navigation": "Navigasi",
     "services": "Layanan",
     "getInTouch": "Hubungi Kami",
@@ -399,15 +529,11 @@
     "cookieSettings": "Pengaturan cookie",
     "navHome": "Beranda",
     "navAbout": "Tentang Kami",
-    "navServices": "Layanan",
     "navPortfolio": "Portofolio",
     "navInsights": "Wawasan",
     "navContact": "Kontak",
-    "svcAI": "Solusi AI",
-    "svcWeb": "Pengembangan Web & App",
-    "svcTalent": "Talenta Teknologi Remote",
-    "svcTraining": "Pelatihan AI",
-    "svcGEO": "Layanan GEO"
+    "products": "Produk",
+    "navPartners": "Partner"
   },
   "cookies": {
     "settings": "Pengaturan cookie",
@@ -489,5 +615,836 @@
     "articleNotFound": "Artikel Tidak Ditemukan",
     "articleDescription": "Maaf, artikel yang Anda cari tidak ditemukan. Mungkin telah dipindahkan atau dihapus.",
     "backToHome": "Kembali ke Beranda"
+  },
+  "meta": {
+    "home": {
+      "title": "AI Agent & Otomasi untuk Startup dan Enterprise | Maleo AI",
+      "description": "Maleo AI membantu startup dan enterprise menerapkan serta mengelola AI agent dan otomasi workflow bisnis, dengan pengawasan manusia. Jadwalkan demo."
+    },
+    "chat_assistly": {
+      "title": "Chat Assistly AI: Chatbot AI untuk Customer Service | Maleo AI",
+      "description": "Customer service AI untuk pesan media sosial. Chat Assistly AI menjawab dari FAQ yang disetujui tim Anda dan meneruskan kasus khusus ke staf."
+    },
+    "orchestrator": {
+      "title": "AI Employee Agent Orchestrator | AI Agent Terkelola | Maleo AI",
+      "description": "Konfigurasi dan kelola AI agent untuk otomasi workflow bisnis di penjualan, operasional klien, dan pelaporan. Jadwalkan demo dengan Maleo AI."
+    },
+    "private_ai": {
+      "title": "Private AI Platform for Enterprise | Maleo AI",
+      "description": "Private AI untuk enterprise. Jawaban berasal dari pengetahuan internal yang disetujui, dengan akses terkontrol, sumber, dan eskalasi ke manusia."
+    },
+    "ai_implementation": {
+      "title": "Layanan Otomasi AI & Implementasi AI | Maleo AI",
+      "description": "Konsultasi AI, konfigurasi, integrasi, pelatihan, dan pemantauan AI employee, termasuk AI sales agent dan AI untuk HR."
+    },
+    "geo": {
+      "title": "Layanan Generative Engine Optimization (GEO) | Maleo AI",
+      "description": "Susun konten Anda agar mudah dipahami dan dirujuk oleh pencarian AI."
+    },
+    "software_development": {
+      "title": "Pengembangan Software, Web & Aplikasi | Maleo AI",
+      "description": "Platform web dan aplikasi mobile, dari kebutuhan dan desain sampai pengembangan dan pengujian."
+    },
+    "managed_services": {
+      "title": "Managed Services & Talenta Teknologi Remote | Maleo AI",
+      "description": "Outsourcing dan talenta teknis remote dengan project manager khusus."
+    },
+    "contact": {
+      "title": "Diskusikan Proyek Anda | Maleo AI",
+      "description": "Ceritakan ke Maleo AI apa yang ingin Anda capai dengan AI agent, otomasi, atau software."
+    },
+    "about": {
+      "title": "Tentang Maleo AI",
+      "description": "Kenali tim di balik Maleo AI, perusahaan teknologi dan konsultasi AI."
+    }
+  },
+  "cta": {
+    "bookDemo": "Jadwalkan Demo",
+    "discuss": "Diskusikan Proyek Anda",
+    "newTab": "(terbuka di tab baru)"
+  },
+  "offerings": {
+    "products": "Produk",
+    "services": "Layanan",
+    "partnership": "Kemitraan",
+    "chat_assistly": {
+      "name": "Chat Assistly AI",
+      "desc": "Customer service AI untuk pesan media sosial"
+    },
+    "orchestrator": {
+      "name": "AI Employee Agent Orchestrator",
+      "desc": "AI agent terkelola untuk workflow bisnis yang berulang"
+    },
+    "private_ai": {
+      "name": "Private AI Platform for Enterprise",
+      "desc": "Private AI dengan akses terkontrol"
+    },
+    "ai_implementation": {
+      "name": "Implementasi & Integrasi AI",
+      "desc": "Kami menentukan scope, mengonfigurasi, dan menghubungkan AI agent ke tool yang sudah Anda pakai."
+    },
+    "ai_employee": {
+      "name": "AI Employee untuk Bisnis",
+      "desc": "AI employee terkelola untuk satu peran, lengkap dengan pelatihan dan pemantauan."
+    },
+    "ai_sales_agent": {
+      "name": "AI Sales Agent",
+      "desc": "Menyaring calon pelanggan yang masuk, menulis draft follow-up, dan menyiapkan data CRM."
+    },
+    "ai_hr": {
+      "name": "AI untuk HR",
+      "desc": "Menyiapkan ringkasan dan draft dokumen HR untuk ditinjau manusia."
+    },
+    "geo": {
+      "name": "Generative Engine Optimization (GEO)",
+      "desc": "Konten yang disusun agar mudah dipahami dan dirujuk oleh pencarian AI."
+    },
+    "software_development": {
+      "name": "Pengembangan Software",
+      "desc": "Aplikasi web dan mobile, serta tool internal yang terhubung dengan otomasi Anda."
+    },
+    "managed_services": {
+      "name": "Managed Services",
+      "desc": "Outsourcing dan talenta teknis remote, dengan project manager khusus."
+    },
+    "ai_training": {
+      "name": "Pelatihan & Workshop AI Perusahaan",
+      "desc": "Pelatihan praktik untuk tim Anda melalui Maleo AI Academy."
+    },
+    "business_partnership": {
+      "name": "Kemitraan Bisnis",
+      "desc": "Diskusi pengerjaan bersama, referral, atau white-label"
+    },
+    "other": {
+      "name": "Lainnya / Belum yakin",
+      "desc": ""
+    }
+  },
+  "demos": {
+    "label": "Demo ilustrasi",
+    "note": "Orang, perusahaan, dan datanya fiktif.",
+    "play": "Putar demo",
+    "pause": "Jeda demo",
+    "replay": "Putar ulang demo",
+    "app": {
+      "inbox": "Kotak masuk",
+      "records": "Data",
+      "knowledge": "Pengetahuan",
+      "approvals": "Persetujuan",
+      "activity": "Aktivitas",
+      "working": "AI bekerja",
+      "review": "Perlu persetujuan",
+      "approved": "Disetujui",
+      "done": "Selesai"
+    },
+    "waiting": "Menunggu ditinjau",
+    "step": "Langkah {n} dari {total}",
+    "human": "Tim Anda memutuskan",
+    "draft": "Draft",
+    "allowed": "Sumber disetujui",
+    "blocked": "Tidak ada akses",
+    "edit": "Edit",
+    "lead": {
+      "tab": "AI Lead Desk",
+      "short": "Penjualan",
+      "summary": "Menyaring calon pelanggan baru dan menyiapkan follow-up.",
+      "steps": [
+        {
+          "t": "Pertanyaan masuk",
+          "d": "Calon pelanggan menulis lewat website.",
+          "scene": {
+            "kind": "chat",
+            "title": "Pertanyaan dari website",
+            "items": [
+              {
+                "who": "in",
+                "from": "Nora Ellis",
+                "text": "Halo, kami punya tiga klinik gigi dan butuh website booking baru. Bisa mulai bulan Maret?"
+              },
+              {
+                "who": "note",
+                "text": "Pertanyaan baru diterima AI Lead Desk"
+              }
+            ]
+          }
+        },
+        {
+          "t": "AI mengambil detailnya",
+          "d": "Siapa, butuh apa, kapan, dan apa yang belum disebut.",
+          "scene": {
+            "kind": "fields",
+            "title": "Detail pertanyaan",
+            "source": "“...tiga klinik gigi... website booking baru... mulai bulan Maret?”",
+            "fields": [
+              {
+                "k": "Kontak",
+                "v": "Nora Ellis"
+              },
+              {
+                "k": "Bisnis",
+                "v": "Lakeside Dental, 3 cabang"
+              },
+              {
+                "k": "Kebutuhan",
+                "v": "Website booking"
+              },
+              {
+                "k": "Mulai",
+                "v": "Maret"
+              },
+              {
+                "k": "Budget",
+                "missing": "Belum ada"
+              }
+            ]
+          }
+        },
+        {
+          "t": "Data CRM disiapkan",
+          "d": "Siap diperiksa, belum disimpan.",
+          "scene": {
+            "kind": "fields",
+            "title": "Data CRM",
+            "draft": true,
+            "fields": [
+              {
+                "k": "Deal",
+                "v": "Lakeside Dental, website booking"
+              },
+              {
+                "k": "Tahap",
+                "v": "Pertanyaan baru"
+              },
+              {
+                "k": "Pemilik",
+                "v": "Sam Reyes"
+              },
+              {
+                "k": "Berikutnya",
+                "v": "Tanya budget, tawarkan telepon"
+              }
+            ]
+          }
+        },
+        {
+          "t": "Sam menyetujui balasan",
+          "d": "Manusia membaca, mengedit bila perlu, lalu menyetujui.",
+          "human": true,
+          "scene": {
+            "kind": "approve",
+            "title": "Balasan untuk Nora Ellis",
+            "body": "Halo Nora, terima kasih sudah menghubungi kami soal website booking. Boleh info kisaran budget dan tool booking yang dipakai sekarang? Kita bisa bahas lewat telepon minggu ini.",
+            "reviewer": "Sam Reyes, Sales",
+            "action": "Setujui",
+            "done": "Disetujui Sam"
+          }
+        },
+        {
+          "t": "Follow-up masuk antrean",
+          "d": "Balasan yang disetujui dan tugas berikutnya sudah siap.",
+          "scene": {
+            "kind": "log",
+            "title": "Selesai untuk pertanyaan ini",
+            "items": [
+              {
+                "t": "Balasan siap dikirim",
+                "d": "Ke Nora Ellis"
+              },
+              {
+                "t": "Data CRM disimpan",
+                "d": "Lakeside Dental, pemilik Sam"
+              },
+              {
+                "t": "Tugas follow-up dibuat",
+                "d": "Kamis, jika belum ada jawaban"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "meeting": {
+      "tab": "AI Client Operations",
+      "short": "Operasional klien",
+      "summary": "Mengubah meeting jadi catatan, tindakan, dan serah terima tugas.",
+      "steps": [
+        {
+          "t": "Transkrip siap",
+          "d": "Tim Anda menyetujui transkrip meeting untuk Meeting Agent.",
+          "scene": {
+            "kind": "chat",
+            "title": "Persiapan launching",
+            "items": [
+              {
+                "who": "in",
+                "from": "Nora, klien",
+                "text": "Target kami awal Maret. Masih perlu ada yang memastikan tanggal launching."
+              },
+              {
+                "who": "in",
+                "from": "Maya, project lead",
+                "text": "Draft sitemap saya bagikan paling lambat Jumat."
+              },
+              {
+                "who": "note",
+                "text": "Transkrip siap, disetujui Maya"
+              }
+            ]
+          }
+        },
+        {
+          "t": "Meeting Agent menemukan keputusan dan langkah berikutnya",
+          "d": "Yang tidak jelas di transkrip akan ditandai.",
+          "scene": {
+            "kind": "fields",
+            "title": "Meeting Agent",
+            "fields": [
+              {
+                "k": "Keputusan",
+                "v": "Launching awal Maret"
+              },
+              {
+                "k": "Langkah",
+                "v": "Bagikan draft sitemap"
+              },
+              {
+                "k": "PIC",
+                "v": "Maya, Jumat"
+              },
+              {
+                "k": "Langkah",
+                "v": "Pastikan tanggal launching"
+              },
+              {
+                "k": "PIC",
+                "missing": "Belum ada PIC"
+              }
+            ]
+          }
+        },
+        {
+          "t": "Draft follow-up disiapkan",
+          "d": "Email memakai template Anda dan masih berupa draft.",
+          "scene": {
+            "kind": "fields",
+            "title": "Draft email follow-up",
+            "draft": true,
+            "fields": [
+              {
+                "k": "Kepada",
+                "v": "Nora Ellis"
+              },
+              {
+                "k": "Subjek",
+                "v": "Persiapan launching: langkah berikutnya"
+              },
+              {
+                "k": "Template",
+                "v": "Ringkasan untuk klien"
+              },
+              {
+                "k": "Belum jelas",
+                "v": "Siapa yang memastikan tanggal?"
+              }
+            ]
+          }
+        },
+        {
+          "t": "Maya meninjau dan menyetujui",
+          "d": "Tidak ada yang dikirim ke klien sebelum disetujui manusia.",
+          "human": true,
+          "scene": {
+            "kind": "approve",
+            "title": "Draft email follow-up",
+            "body": "Halo Nora, terima kasih untuk hari ini. Target launching kita awal Maret, dan draft sitemap saya bagikan paling lambat Jumat. Siapa dari tim Nora yang bisa memastikan tanggal launching?",
+            "reviewer": "Maya Chen, Project lead",
+            "action": "Setujui",
+            "done": "Disetujui"
+          }
+        },
+        {
+          "t": "Follow-up masuk antrean",
+          "d": "Tim tahu langkah berikutnya dan siapa yang mengerjakan.",
+          "scene": {
+            "kind": "log",
+            "title": "Persiapan launching",
+            "items": [
+              {
+                "t": "Follow-up masuk antrean",
+                "d": "Disetujui Maya"
+              },
+              {
+                "t": "Tugas sitemap diserahkan",
+                "d": "Maya, tenggat Jumat"
+              },
+              {
+                "t": "Tanggal launching belum punya PIC",
+                "d": "Ditanyakan di follow-up"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "support": {
+      "tab": "AI Customer Service",
+      "short": "Customer service",
+      "summary": "Menjawab dari FAQ yang disetujui dan meneruskan sisanya.",
+      "steps": [
+        {
+          "t": "Pelanggan bertanya",
+          "d": "Pertanyaan masuk lewat pesan media sosial.",
+          "scene": {
+            "kind": "chat",
+            "title": "Pesan masuk, Studio Sora",
+            "items": [
+              {
+                "who": "in",
+                "from": "Dewi",
+                "text": "Halo, kelas Sabtu saya bisa pindah ke Minggu?"
+              }
+            ]
+          }
+        },
+        {
+          "t": "AI mengecek FAQ yang disetujui",
+          "d": "Hanya memakai jawaban yang sudah disetujui tim Anda.",
+          "scene": {
+            "kind": "sources",
+            "query": "Pindah kelas ke hari lain",
+            "items": [
+              {
+                "t": "Mengubah jadwal kelas",
+                "d": "Paling cocok",
+                "ok": true
+              },
+              {
+                "t": "Jam buka",
+                "d": "Ikut dicek",
+                "ok": true
+              }
+            ]
+          }
+        },
+        {
+          "t": "Pelanggan mendapat jawaban",
+          "d": "Balasan mengikuti teks yang disetujui.",
+          "scene": {
+            "kind": "chat",
+            "title": "Pesan masuk, Studio Sora",
+            "items": [
+              {
+                "who": "in",
+                "from": "Dewi",
+                "text": "Halo, kelas Sabtu saya bisa pindah ke Minggu?"
+              },
+              {
+                "who": "ai",
+                "from": "Chat Assistly",
+                "text": "Bisa, kelas dapat dipindah sampai 12 jam sebelum mulai. Mau kelas Minggu jam 9.00 atau 11.00?"
+              }
+            ]
+          }
+        },
+        {
+          "t": "Kasus khusus ke staf",
+          "d": "Soal pembayaran tidak ada di FAQ, jadi manusia yang menangani.",
+          "human": true,
+          "scene": {
+            "kind": "approve",
+            "title": "Serah terima: kemungkinan tagihan ganda",
+            "body": "Dewi bilang ditagih dua kali bulan lalu. Tidak ada jawaban yang disetujui untuk ini. Percakapan terlampir.",
+            "reviewer": "Rani, Front desk",
+            "action": "Ambil alih",
+            "done": "Diambil alih Rani"
+          }
+        },
+        {
+          "t": "Keduanya tertangani",
+          "d": "Satu dijawab dari FAQ, satu ditangani staf.",
+          "scene": {
+            "kind": "log",
+            "title": "Selesai untuk pelanggan ini",
+            "items": [
+              {
+                "t": "Pertanyaan kelas terjawab",
+                "d": "Dari FAQ yang disetujui"
+              },
+              {
+                "t": "Soal pembayaran di Rani",
+                "d": "Percakapan lengkap terlampir"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "knowledge": {
+      "tab": "Private AI",
+      "short": "Pengetahuan internal",
+      "summary": "Menjawab pertanyaan internal dari pengetahuan yang disetujui.",
+      "steps": [
+        {
+          "t": "Karyawan bertanya",
+          "d": "Seorang team lead bertanya soal aturan perusahaan.",
+          "scene": {
+            "kind": "chat",
+            "title": "Asisten internal",
+            "items": [
+              {
+                "who": "in",
+                "from": "Arif, Operasional",
+                "text": "Berapa batas yang boleh saya setujui untuk supplier baru?"
+              }
+            ]
+          }
+        },
+        {
+          "t": "AI mengecek akses Arif",
+          "d": "Hanya sumber yang sesuai hak akses yang dipakai.",
+          "scene": {
+            "kind": "sources",
+            "query": "Batas persetujuan, supplier baru",
+            "items": [
+              {
+                "t": "Kebijakan pengadaan",
+                "d": "Bagian 3",
+                "ok": true
+              },
+              {
+                "t": "Panduan supplier baru",
+                "d": "Halaman 2",
+                "ok": true
+              },
+              {
+                "t": "Notulen direksi",
+                "d": "Tidak dipakai",
+                "ok": false
+              }
+            ]
+          }
+        },
+        {
+          "t": "Jawaban disertai sumber",
+          "d": "Arif bisa membuka sumbernya dan memeriksa.",
+          "scene": {
+            "kind": "chat",
+            "title": "Asisten internal",
+            "items": [
+              {
+                "who": "in",
+                "from": "Arif, Operasional",
+                "text": "Berapa batas yang boleh saya setujui untuk supplier baru?"
+              },
+              {
+                "who": "ai",
+                "from": "Private AI",
+                "text": "Team lead boleh menyetujui sampai Rp50 juta. Di atas itu, persetujuan dari Finance.",
+                "ref": "Kebijakan pengadaan, bagian 3"
+              }
+            ]
+          }
+        },
+        {
+          "t": "Kasus tidak jelas ke manusia",
+          "d": "Jika tidak ada sumbernya, pertanyaan diteruskan.",
+          "human": true,
+          "scene": {
+            "kind": "approve",
+            "title": "Eskalasi: pesanan supplier mendesak",
+            "body": "Arif bertanya apakah batasnya bisa dilewati untuk pesanan mendesak. Tidak ada sumber yang menjawab ini. Pertanyaan diteruskan ke pemilik kebijakan.",
+            "reviewer": "Lena Park, Finance",
+            "action": "Ambil alih",
+            "done": "Diambil alih Lena"
+          }
+        },
+        {
+          "t": "Hasilnya dicatat",
+          "d": "Jawaban, sumber, dan eskalasi tersimpan bersama.",
+          "scene": {
+            "kind": "log",
+            "title": "Selesai untuk pertanyaan ini",
+            "items": [
+              {
+                "t": "Dijawab dengan sumber",
+                "d": "Kebijakan pengadaan, bagian 3"
+              },
+              {
+                "t": "Diteruskan ke Finance",
+                "d": "Lena Park"
+              },
+              {
+                "t": "File terbatas tidak dipakai",
+                "d": "Notulen direksi"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "product": {
+    "how": "Cara kerjanya",
+    "facts": {
+      "input": "Input",
+      "action": "Yang dilakukan AI",
+      "outcome": "Hasil",
+      "approval": "Kontrol manusia",
+      "limits": "Batasan"
+    },
+    "demoTitle": "Lihat satu contoh dari awal sampai selesai.",
+    "fitTitle": "Cocok jika",
+    "pricingTitle": "Harga",
+    "faqTitle": "Pertanyaan umum",
+    "otherTitle": "Produk lain",
+    "factorsTitle": "Yang memengaruhi harga",
+    "chat_assistly": {
+      "h1": "Chat Assistly AI: customer service untuk pesan media sosial.",
+      "sub": "Jawab pertanyaan umum pelanggan dari FAQ yang disetujui tim Anda, dan teruskan sisanya ke staf lengkap dengan percakapannya.",
+      "demo": "support",
+      "facts": {
+        "input": "Pertanyaan pelanggan lewat pesan media sosial.",
+        "action": "Mencari jawaban yang cocok di FAQ yang Anda setujui, lalu membalas.",
+        "outcome": "Pelanggan mendapat jawaban, atau staf mengambil alih.",
+        "approval": "Anda menyetujui isi FAQ. Pembayaran, komplain, dan hal yang tidak jelas diteruskan ke staf.",
+        "limits": "Tidak menjawab di luar konten yang disetujui. Channel yang tersedia kami konfirmasi sebelum setup."
+      },
+      "fit": [
+        "Tim Anda menjawab pertanyaan yang sama setiap hari lewat chat.",
+        "Anda punya FAQ, atau bisa menyusunnya bersama kami.",
+        "Anda ingin kasus sensitif tetap ditangani manusia."
+      ],
+      "price": "Hubungi kami untuk harga",
+      "priceBody": "Ceritakan lewat mana pelanggan menghubungi Anda dan berapa banyak pesannya. Kami konfirmasi paket, periode tagihan, dan batas pemakaian secara tertulis.",
+      "factors": [
+        "Channel",
+        "Jumlah pesan",
+        "Setup dan dukungan"
+      ],
+      "priceCta": "Tanya harga",
+      "faq": [
+        {
+          "q": "Apakah jawaban chatbot AI bisa kami atur?",
+          "a": "Bisa. Chatbot menjawab dari FAQ yang disetujui tim Anda. Jika jawaban yang disetujui diubah, balasannya ikut berubah."
+        },
+        {
+          "q": "Bagaimana jika AI tidak tahu jawabannya?",
+          "a": "Percakapan diteruskan ke staf dengan ringkasan singkat, jadi pelanggan tidak perlu mengulang cerita."
+        },
+        {
+          "q": "Channel apa saja yang didukung?",
+          "a": "Kami konfirmasi channel media sosial untuk akun Anda saat demo, sebelum ada komitmen apa pun."
+        }
+      ]
+    },
+    "orchestrator": {
+      "h1": "AI agent terkelola untuk otomasi workflow bisnis.",
+      "sub": "AI Employee Agent Orchestrator menyatukan pengetahuan yang disetujui, instruksi, tool, dan persetujuan manusia dalam satu workflow. Maleo membantu tim Anda mengonfigurasi, mengintegrasikan, dan mengelola AI employee untuk operasional klien, follow-up penjualan, dan pelaporan rutin. Mulai dari satu proses, lalu diperluas setelah terbukti berjalan.",
+      "walkthrough": "Lihat cara kerja Meeting Agent",
+      "demo": "meeting",
+      "story": {
+        "t": "Dari percakapan ke langkah berikutnya",
+        "d": "Catatan meeting, pertanyaan pelanggan, template, dan tugas tim Anda tersebar di banyak tool. Yang sulit adalah menuntaskan setiap langkah berikutnya secara konsisten. Mulai dari satu workflow: ubah transkrip meeting yang disetujui menjadi ringkasan, daftar tindakan, dan draft email yang siap ditinjau."
+      },
+      "facts": {
+        "input": "Transkrip atau pertanyaan yang disetujui, dan template tim Anda.",
+        "action": "Mengambil keputusan dan tindakan, menandai yang belum jelas, dan menulis draft follow-up.",
+        "outcome": "Tugas dan pesan siap dikonfirmasi tim Anda.",
+        "approval": "Tidak ada yang dikirim ke klien sebelum disetujui manusia. Kasus khusus diteruskan ke orang yang ditunjuk.",
+        "limits": "Tool yang terhubung dan tindakan yang didukung tergantung setup Anda. Semuanya kami konfirmasi sebelum aktif."
+      },
+      "examples": {
+        "t": "Satu workflow dulu. Tambah setelah berjalan.",
+        "items": [
+          {
+            "t": "AI Client Operations",
+            "d": "Dari transkrip meeting yang disetujui menjadi daftar tindakan, draft follow-up, checklist onboarding, dan laporan mingguan klien."
+          },
+          {
+            "t": "AI Lead Desk",
+            "d": "Dari pertanyaan yang masuk menjadi draft data calon pelanggan, follow-up yang disetujui, dan serah terima ke CRM.",
+            "link": "ai_sales_agent"
+          },
+          {
+            "t": "AI Management Assistant",
+            "d": "Mengumpulkan metrik status yang disetujui, menandai yang lewat tenggat, dan menyiapkan laporan mingguan."
+          }
+        ]
+      },
+      "rules": {
+        "t": "Tim Anda yang menentukan aturannya",
+        "d": "Kami mulai dari lingkup kecil, menguji kasus umum dan kasus gagal, melatih pengguna, dan baru mengaktifkan setelah Anda menerima hasilnya. Selama dukungan terkelola, kami meninjau aktivitas, tingkat kesalahan, dan biaya yang sebenarnya.",
+        "items": [
+          "Pengetahuan dan template yang disetujui",
+          "Izin untuk setiap tool",
+          "Tindakan yang perlu ditinjau manusia",
+          "Orang yang ditunjuk untuk kasus khusus"
+        ],
+        "note": "Agent tidak mengambil keputusan kepegawaian, kredit, pembayaran, atau keputusan berdampak besar lainnya.",
+        "link": "Lihat layanan implementasi"
+      },
+      "fit": [
+        "Meeting dan pertanyaan pelanggan masih berujung input data manual.",
+        "Follow-up tergantung siapa yang ingat.",
+        "Anda ingin workflow dikonfigurasi dan dikelola untuk Anda."
+      ],
+      "price": "Hubungi kami untuk harga",
+      "priceBody": "Bawa satu workflow nyata. Kami tentukan scope pilot pertama dengan ukuran keberhasilan yang disepakati, lalu mengonfirmasi setup, batasan, dan dukungan terkelola dalam penawaran tertulis.",
+      "factors": [
+        "Workflow dan integrasi",
+        "Batas pemakaian",
+        "Dukungan terkelola"
+      ],
+      "priceCta": "Tanya harga",
+      "faq": [
+        {
+          "q": "Apa yang dilakukan agent orchestrator?",
+          "a": "Mengatur langkah workflow yang berulang dan meneruskan kasus khusus, atau tindakan yang perlu persetujuan, ke orang yang bertanggung jawab. Setiap AI agent di dalamnya punya peran, instruksi, pengetahuan yang disetujui, tool, dan template hasil."
+        },
+        {
+          "q": "Apa bedanya dengan Chat Assistly AI?",
+          "a": "Chat Assistly AI fokus ke customer service di pesan media sosial. Orchestrator mengatur pekerjaan berulang di seluruh tim, seperti follow-up meeting, serah terima calon pelanggan, dan laporan."
+        },
+        {
+          "q": "Apakah kami harus membangun agent sendiri?",
+          "a": "Tidak. Maleo memetakan workflow bersama Anda, mengonfigurasi agent dan tool, mengujinya, melatih tim Anda, serta menyusun scope pengelolaan dan dukungan lanjutan."
+        }
+      ],
+      "final": {
+        "title": "Workflow berulang mana yang ingin diserahkan tim Anda lebih dulu?",
+        "body": "Bawa satu workflow nyata ke sesi demo. Kami petakan pekerjaan rutin yang bisa ditangani AI, serta jalur persetujuan dan kasus khusus yang diperlukan."
+      }
+    },
+    "private_ai": {
+      "h1": "Private AI Platform for Enterprise: jawaban dari pengetahuan yang Anda setujui.",
+      "sub": "Beri tim Anda asisten AI yang bekerja dari sumber internal yang disetujui, dengan pilihan akses dan deployment sesuai kebutuhan yang sudah dikonfirmasi.",
+      "demo": "knowledge",
+      "facts": {
+        "input": "Pertanyaan dari karyawan.",
+        "action": "Mencari di sumber yang disetujui dan boleh diakses orang tersebut.",
+        "outcome": "Jawaban dengan sumbernya, atau eskalasi.",
+        "approval": "Anda menentukan sumbernya, siapa yang bisa mengakses, dan siapa penerima eskalasi.",
+        "limits": "Pilihan deployment tergantung kebutuhan dan arsitektur Anda. Kami konfirmasi sebelum mengusulkan setup."
+      },
+      "fit": [
+        "Jawaban di perusahaan Anda tersebar di banyak dokumen internal.",
+        "Setiap tim boleh melihat informasi yang berbeda.",
+        "Akses dan deployment perlu disepakati sebelum mulai."
+      ],
+      "price": "Harga khusus",
+      "priceBody": "Setiap setup dihitung tersendiri, mencakup deployment, integrasi, dan dukungan.",
+      "factors": [
+        "Deployment",
+        "Integrasi",
+        "Dukungan"
+      ],
+      "priceCta": "Minta Penawaran",
+      "faq": [
+        {
+          "q": "Bagaimana private deployment bekerja?",
+          "a": "Kami mulai dari kebutuhan dan arsitektur Anda saat ini, lalu mengusulkan pilihan yang cocok. Yang masuk penawaran hanya yang sudah kami pastikan bisa dikerjakan."
+        },
+        {
+          "q": "Bisakah kami membatasi siapa melihat apa?",
+          "a": "Aturan akses adalah bagian dari scope. Sumber dan izinnya kami sepakati bersama Anda, lalu diuji sebelum aktif."
+        },
+        {
+          "q": "Apakah sumber jawabannya ditampilkan?",
+          "a": "Ya, begitulah kami merancangnya: jawaban menunjuk ke sumbernya, dan pertanyaan tanpa sumber diteruskan ke manusia."
+        }
+      ]
+    }
+  },
+  "implementation": {
+    "h1": "Implementasi & Integrasi AI",
+    "sub": "Layanan otomasi AI untuk tim yang ingin hasil tanpa membangun divisi AI sendiri. Kami merencanakan, mengonfigurasi, mengintegrasikan, dan mengelola AI agent sesuai cara kerja Anda.",
+    "scopeTitle": "Yang kami tangani",
+    "scope": [
+      {
+        "t": "Konsultasi AI",
+        "d": "Menentukan workflow yang layak diotomasi lebih dulu, dan yang sebaiknya dibiarkan."
+      },
+      {
+        "t": "Konfigurasi dan integrasi",
+        "d": "Menyiapkan agent sesuai SOP Anda dan menghubungkan tool yang disepakati."
+      },
+      {
+        "t": "Pelatihan",
+        "d": "Mengajari tim Anda cara meninjau, memperbaiki, dan menyetujui pekerjaan AI."
+      },
+      {
+        "t": "Pemantauan dan optimasi",
+        "d": "Memeriksa hasil setelah aktif dan menyesuaikan saat pekerjaan berubah."
+      }
+    ],
+    "ask": "Tanya soal {name}",
+    "roles": {
+      "ai_employee": {
+        "d": "Satu AI employee untuk satu peran di bisnis Anda, dikelola oleh Maleo. Ia mengikuti SOP Anda dan hanya punya akses yang diperlukan.",
+        "items": [
+          "Peran, SOP, dan batasan ditulis bersama Anda",
+          "Akses hanya ke tool dan data yang disepakati",
+          "Hasil kerjanya ditinjau secara rutin"
+        ]
+      },
+      "ai_sales_agent": {
+        "d": "Untuk tim yang sering kehilangan jejak calon pelanggan. Agent ini membantu tim sales Anda, bukan menggantikan percakapannya.",
+        "items": [
+          "Menyaring calon pelanggan yang masuk",
+          "Draft follow-up untuk disetujui tim Anda",
+          "Serah terima ke CRM dan tugas follow-up"
+        ]
+      },
+      "ai_hr": {
+        "d": "Pekerjaan persiapan untuk tim HR. AI merangkum dan menulis draft, manusia yang memutuskan.",
+        "items": [
+          "Ringkasan lamaran dan permintaan untuk ditinjau manusia",
+          "Draft dokumen HR rutin",
+          "Tidak ada keputusan rekrutmen atau kepegawaian otomatis"
+        ]
+      }
+    },
+    "customTitle": "Pengembangan AI kustom",
+    "customBody": "Sebagian proyek butuh lebih dari satu agent. Kami juga membangun aplikasi AI kustom dan solusi machine learning.",
+    "seeDemo": "Lihat demo peran ini"
+  },
+  "inquiry": {
+    "title": "Diskusikan Proyek Anda",
+    "subtitle": "Ceritakan kebutuhan Anda. Hanya butuh sekitar satu menit.",
+    "close": "Tutup",
+    "interest": "Produk atau layanan apa yang Anda minati?",
+    "interestPlaceholder": "Pilih salah satu",
+    "name": "Nama lengkap",
+    "company": "Nama perusahaan",
+    "email": "Email bisnis",
+    "emailHint": "Balasan kami kirim ke alamat ini.",
+    "emailError": "Gunakan email bisnis Anda, misalnya nama@perusahaananda.com.",
+    "phone": "Telepon / WhatsApp",
+    "optional": "opsional",
+    "phoneError": "Masukkan nomor yang benar, atau kosongkan.",
+    "phoneNeeded": "Isi nomor Anda supaya kami bisa menghubungi lewat sana.",
+    "countrySearch": "Pilih negara",
+    "goal": "Apa yang ingin Anda capai?",
+    "goalHint": "Satu atau dua kalimat sudah cukup.",
+    "goalPlaceholder": "Contoh: membalas pertanyaan dari website lebih cepat dan tidak ada follow-up yang terlewat.",
+    "timeline": "Kapan rencana mulai?",
+    "timelines": {
+      "immediately": "Secepatnya",
+      "within_30_days": "Dalam 30 hari",
+      "within_3_months": "Dalam 3 bulan",
+      "exploring": "Baru cari informasi"
+    },
+    "contact": "Lebih nyaman dihubungi lewat apa?",
+    "contactEmail": "Email",
+    "contactPhone": "Telepon / WhatsApp",
+    "phoneConsent": "Anda boleh menghubungi saya di nomor ini hanya soal permintaan ini.",
+    "marketing": "Kirimi saya kabar dari Maleo AI sesekali. (opsional)",
+    "submit": "Kirim Permintaan Proyek",
+    "submitting": "Mengirim...",
+    "slow": "Masih mengirim. Mohon jangan tutup halaman ini.",
+    "error": "Permintaan Anda belum terkirim. Isian Anda masih ada di sini, silakan coba lagi. Anda juga bisa email ke connect@maleoai.com.",
+    "successEmail": "Terima kasih! Kami akan menindaklanjuti proyek Anda lewat email.",
+    "successPhone": "Terima kasih! Kami akan menindaklanjuti proyek Anda lewat telepon atau WhatsApp.",
+    "privacy": "Data ini kami pakai untuk menjawab permintaan Anda. Baca <link>Kebijakan Privasi</link> kami."
   }
 }

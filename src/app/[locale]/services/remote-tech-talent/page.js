@@ -2,6 +2,11 @@ import Description from "@/app/components/services/Description";
 import Hero from "@/app/components/services/Hero";
 import Link from "next/link";
 import { getTranslations, setRequestLocale } from "next-intl/server";
+import { pageMetadata } from "@/lib/site";
+
+export async function generateMetadata({ params }) {
+  return pageMetadata((await params).locale, '/services/remote-tech-talent/', 'managed_services');
+}
 
 const RemoteTechTalent = async ({ params }) => {
   const { locale } = await params;

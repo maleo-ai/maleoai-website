@@ -242,9 +242,7 @@ const MaleoAIDeepfakeDetector = () => {
             </p>
 
             <Link
-              href="https://wa.me/6282313271338?text=Hello%2C%20I%27m%20interested%20in%20Maleo%20AI%20Deepfake%20Detector.%20I%20came%20from%20your%20website."
-              target="_blank"
-              rel="noopener noreferrer"
+              href="/contact"
               className="font-light bg-[#00A0E4] hover:bg-[#3B82F6]/90 text-white py-3 md:py-4 px-6 md:px-8 text-base md:text-lg rounded-lg w-fit"
             >
               Request Demo

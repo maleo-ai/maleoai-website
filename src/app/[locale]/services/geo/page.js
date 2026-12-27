@@ -1,30 +1,20 @@
-'use client';
-
 import Hero from "@/app/components/services/Hero";
 import Description from "@/app/components/services/Description";
-import LeadModal from "@/app/components/LeadModal";
-import { useState } from "react";
-import { useTranslations, useLocale } from "next-intl";
-import { trackCTA } from "@/lib/analytics";
+import InquiryButton from "@/app/components/InquiryButton";
+import { getTranslations, setRequestLocale } from "next-intl/server";
+import { pageMetadata } from "@/lib/site";
 
-const GEOServices = () => {
-  const locale = useLocale();
-  const t = useTranslations('geo');
-  const [isModalOpen, setIsModalOpen] = useState(false);
+export async function generateMetadata({ params }) {
+  return pageMetadata((await params).locale, '/services/geo/', 'geo');
+}
 
-  const openAuditModal = () => {
-    trackCTA('request_geo_audit', 'geo_page');
-    setIsModalOpen(true);
-  };
+const GEOServices = async ({ params }) => {
+  const { locale } = await params;
+  setRequestLocale(locale);
+  const t = await getTranslations('geo');
 
   return (
     <div className="w-full">
-      <LeadModal 
-        isOpen={isModalOpen} 
-        onClose={() => setIsModalOpen(false)} 
-        formType="geo_audit"
-      />
-      
       <Hero title={t('heroTitle')} />
 
       <Description title={t('descTitle')} description={t('descText')} />
@@ -106,12 +96,13 @@ const GEOServices = () => {
           <p className="text-white/90 text-lg mb-8 max-w-2xl mx-auto">
             {t('ctaDesc')}
           </p>
-          <button
-            onClick={openAuditModal}
-            className="bg-white text-orange-600 px-8 py-4 rounded-full font-semibold text-lg hover:shadow-xl hover:shadow-white/20 transition-all duration-300 hover:-translate-y-1"
+          <InquiryButton
+            interest="geo"
+            location="service_geo"
+            className="bg-white text-orange-700 px-8 py-4 rounded-full font-semibold text-lg hover:shadow-xl hover:shadow-white/20 transition-all duration-300 hover:-translate-y-1"
           >
             {t('ctaButton')}
-          </button>
+          </InquiryButton>
         </div>
       </section>
     </div>

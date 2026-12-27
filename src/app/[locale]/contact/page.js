@@ -1,33 +1,29 @@
-"use client";
+import InquiryForm from "@/app/components/InquiryForm";
 import Hero from "@/app/components/services/Hero";
-import { useTranslations } from "next-intl";
+import { getTranslations, setRequestLocale } from "next-intl/server";
+import { pageMetadata } from "@/lib/site";
 
-const Contact = () => {
-  const t = useTranslations('contact');
+export async function generateMetadata({ params }) {
+  return pageMetadata((await params).locale, '/contact/', 'contact');
+}
+
+const Contact = async ({ params }) => {
+  const { locale } = await params;
+  setRequestLocale(locale);
+  const t = await getTranslations('contact');
+  const tInquiry = await getTranslations('inquiry');
 
   const socialLinks = [
     {
       name: "Email",
       icon: "envelope-fill",
       link: "mailto:connect@maleoai.com",
-      className: "col-span-2 lg:col-span-1",
-    },
-    {
-      name: "Whatsapp",
-      icon: "telephone-fill",
-      link: "https://wa.me/6282313271338?text=Hello%2C%20I%27m%20interested%20in%20your%20services.%20I%20came%20from%20your%20website.",
-      className: "col-span-2 lg:col-span-1",
+      className: "col-span-2",
     },
     {
       name: "LinkedIn",
       icon: "linkedin",
       link: "https://www.linkedin.com/company/maleo-ai",
-      className: "col-span-1",
-    },
-    {
-      name: "Facebook",
-      icon: "facebook",
-      link: "https://facebook.com/maleoai",
       className: "col-span-1",
     },
     {
@@ -41,6 +37,11 @@ const Contact = () => {
   return (
     <>
       <Hero title={t('heroTitle')} />
+      <section className="mx-auto max-w-3xl px-4 pb-8 pt-12 sm:px-6 sm:pt-16">
+        <h2 className="text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl">{tInquiry('title')}</h2>
+        <p className="mb-8 mt-2 text-slate-600">{tInquiry('subtitle')}</p>
+        <InquiryForm />
+      </section>
       <div className="container mx-auto px-4 sm:px-6 py-8 sm:py-12 max-w-7xl">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-8">
           {/* Location Section */}
@@ -49,7 +50,7 @@ const Contact = () => {
               <div className="text-[#F47521] text-2xl sm:text-3xl">
                 <i className="bi bi-geo-alt-fill"></i>
               </div>
-              <h2 className="text-3xl sm:text-4xl font-bold text-[#F47521]">
+              <h2 className="text-3xl sm:text-4xl font-bold text-orange-700">
                 {t('ourLocation')}
               </h2>
             </div>
@@ -60,10 +61,11 @@ const Contact = () => {
             </p>
 
             <iframe
+              title={t('ourLocation')}
               src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3944.5066088024805!2d115.14017757497187!3d-8.643271987899247!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2dd2393caf0f6ae1%3A0xbb630d254ed97c73!2sAwan%20Connection%20-%20Cafe%20%26%20Coworking%20Space!5e0!3m2!1sid!2sid!4v1735968579543!5m2!1sid!2sid"
               className="w-full h-[250px] sm:h-[300px] rounded-lg"
               style={{ border: 0 }}
-              allowFullScreen=""
+              allowFullScreen
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
             ></iframe>
@@ -75,7 +77,7 @@ const Contact = () => {
               <div className="text-[#F47521] text-2xl sm:text-3xl">
                 <i className="bi bi-telephone-fill"></i>
               </div>
-              <h2 className="text-3xl sm:text-4xl font-bold text-[#F47521]">
+              <h2 className="text-3xl sm:text-4xl font-bold text-orange-700">
                 {t('ourContacts')}
               </h2>
             </div>

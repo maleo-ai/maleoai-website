@@ -252,7 +252,6 @@ const AITraining = async ({ params }) => {
             <ul className="space-y-2 text-white/90">
               <li>{t('freeConsultForm')}</li>
               <li>{t('freeConsultEmail')}</li>
-              <li>{t('freeConsultWhatsapp')}</li>
             </ul>
             <p className="text-white/80 text-sm mt-4">{t('freeConsultResponse')}</p>
           </div>

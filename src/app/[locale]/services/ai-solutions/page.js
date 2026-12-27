@@ -1,84 +1,95 @@
-import Description from "@/app/components/services/Description";
-import Hero from "@/app/components/services/Hero";
-import Image from "next/image";
-import { getTranslations, setRequestLocale } from "next-intl/server";
+import Link from 'next/link';
+import { ArrowRight, Check } from 'lucide-react';
+import { getTranslations, setRequestLocale } from 'next-intl/server';
+import BookDemo from '@/app/components/BookDemo';
+import InquiryButton from '@/app/components/InquiryButton';
+import { FinalCta, Heading } from '@/app/components/marketing/Sections';
+import { pageMetadata } from '@/lib/site';
 
-const AISolutions = async ({ params }) => {
+export async function generateMetadata({ params }) {
+  return pageMetadata((await params).locale, '/services/ai-solutions/', 'ai_implementation');
+}
+
+export default async function AIImplementation({ params }) {
   const { locale } = await params;
   setRequestLocale(locale);
-  const t = await getTranslations('aiSolutions');
-
-  const devServices = [
-    { icon: "/assets/store-ico.png", title: t('aiDev1Title'), description: t('aiDev1Desc') },
-    { icon: "/assets/restaurant-ico.png", title: t('aiDev2Title'), description: t('aiDev2Desc') },
-    { icon: "/assets/real_estate_agent-ico.png", title: t('aiDev3Title'), description: t('aiDev3Desc') },
-  ];
-
-  const mlSolutions = [
-    { image: "/assets/ai-solutions-img-1.png", title: t('ml1Title'), description: t('ml1Desc') },
-    { image: "/assets/ai-solutions-img-2.png", title: t('ml2Title'), description: t('ml2Desc') },
-    { image: "/assets/ai-solutions-img-3.png", title: t('ml3Title'), description: t('ml3Desc') },
-  ];
+  const [t, tOffer, tCustom, tHome] = await Promise.all(
+    ['implementation', 'offerings', 'aiSolutions', 'home'].map((namespace) => getTranslations(namespace)),
+  );
 
   return (
-    <div className="w-full">
-      <Hero title={t('heroTitle')} />
-
-      <Description title={t('descTitle')} description={t('descText')} />
-
-      <div className="container mx-auto py-16 px-4">
-        <h2 className="text-4xl md:text-5xl font-semibold mb-8 text-start">{t('aiDevTitle')}</h2>
-        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8">
-          {devServices.map((service, index) => (
-            <div key={index} className="text-start bg-[#F8F8F8] p-8 rounded-lg">
-              <div className="mb-6">
-                <Image src={service.icon} alt={service.title} width={40} height={40} className="mr-auto" />
-              </div>
-              <h3 className="text-xl font-medium mb-4 text-[#FF6B2C]">{service.title}</h3>
-              <p className="text-gray-600 text-base">{service.description}</p>
-            </div>
-          ))}
+    <>
+      <section className="bg-slate-950 pb-20 pt-32 text-white md:pb-28 md:pt-40">
+        <div className="section-container">
+          <h1 className="max-w-4xl text-balance text-4xl font-extrabold leading-[1.1] tracking-tight md:text-6xl">{t('h1')}</h1>
+          <p className="mt-6 max-w-2xl text-lg leading-relaxed text-slate-200">{t('sub')}</p>
+          <div className="mt-8 flex flex-col gap-3 sm:flex-row">
+            <BookDemo location="service_ai_implementation" />
+            <InquiryButton interest="ai_implementation" location="service_ai_implementation" />
+          </div>
         </div>
-      </div>
+      </section>
 
-      <div className="bg-[#001B29] text-white py-16">
-        <div className="container mx-auto px-4">
-          <h2 className="text-4xl md:text-5xl font-semibold mb-4">{t('mlTitle')}</h2>
-          <p className="text-lg md:text-xl mb-12">{t('mlSubtitle')}</p>
-          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8">
-            {mlSolutions.map((solution, index) => (
-              <div key={index} className="bg-white rounded-lg overflow-hidden p-4 md:p-6">
-                <Image src={solution.image} alt={solution.title} width={600} height={200} className="w-full h-[150px] md:h-[200px] object-cover rounded-lg" />
-                <div className="py-4 md:py-6">
-                  <h3 className="text-[#FF6B2C] text-2xl md:text-3xl font-medium mb-2">{solution.title}</h3>
-                  <p className="text-gray-600 text-base md:text-lg">{solution.description}</p>
-                </div>
+      <section className="bg-white py-20 md:py-28">
+        <div className="section-container">
+          <Heading title={t('scopeTitle')} />
+          <dl className="grid gap-x-12 gap-y-10 md:grid-cols-2">
+            {t.raw('scope').map((item) => (
+              <div key={item.t} className="border-t-2 border-slate-900 pt-5">
+                <dt className="text-xl font-bold text-slate-900">{item.t}</dt>
+                <dd className="mt-2 leading-relaxed text-slate-600">{item.d}</dd>
               </div>
             ))}
-          </div>
+          </dl>
         </div>
+      </section>
+
+      <div className="bg-slate-50 py-10 md:py-16">
+        {Object.entries(t.raw('roles')).map(([id, role]) => {
+          const name = tOffer(`${id}.name`);
+          return (
+            <section key={id} id={id} className="section-container scroll-mt-24 py-8">
+              <div className="grid gap-8 rounded-3xl border border-slate-200 bg-white p-6 sm:p-10 lg:grid-cols-2 lg:gap-16">
+                <div>
+                  <h2 className="text-3xl font-extrabold tracking-tight text-slate-900">{name}</h2>
+                  <p className="mt-4 text-lg leading-relaxed text-slate-700">{role.d}</p>
+                </div>
+                <div>
+                  <ul className="mb-8 space-y-3">
+                    {role.items.map((item) => (
+                      <li key={item} className="flex gap-3 leading-relaxed text-slate-800">
+                        <Check className="mt-1 h-5 w-5 flex-none text-blue-700" aria-hidden="true" />{item}
+                      </li>
+                    ))}
+                  </ul>
+                  <div className="flex flex-wrap items-center gap-x-6 gap-y-3">
+                    <InquiryButton interest={id} location={`service_${id}`} className="btn-ink">{t('ask', { name })}</InquiryButton>
+                    {id === 'ai_sales_agent' && (
+                      <Link href={`/${locale}/#demo`} className="link-arrow">{t('seeDemo')}<ArrowRight className="h-4 w-4" aria-hidden="true" /></Link>
+                    )}
+                  </div>
+                </div>
+              </div>
+            </section>
+          );
+        })}
       </div>
 
-      <div className="bg-[#FF761A] py-16 md:py-32">
-        <div className="container mx-auto px-4 flex flex-col md:flex-row justify-between items-center gap-8">
-          <div className="max-w-[600px] text-left">
-            <h2 className="text-white text-3xl md:text-5xl font-normal mb-4">{t('ctaTitle')}</h2>
-          </div>
-          <div className="flex flex-col items-start gap-4">
-            <p className="text-white text-base md:text-lg">{t('ctaDesc')}</p>
-            <a
-              href="https://wa.me/6282313271338?text=Hello%2C%20I%27m%20interested%20in%20your%20services.%20I%20came%20from%20your%20website."
-              target="_blank"
-              rel="noopener noreferrer"
-              className="w-full md:w-auto bg-[#00A0E4] text-white px-8 py-4 rounded-lg font-light text-lg hover:bg-[#4499d1] transition-colors"
-            >
-              {t('ctaButton')}
-            </a>
-          </div>
+      <section className="bg-white py-20 md:py-28">
+        <div className="section-container">
+          <Heading title={t('customTitle')} subtitle={t('customBody')} />
+          <dl className="grid gap-x-10 gap-y-8 sm:grid-cols-2 lg:grid-cols-3">
+            {['aiDev1', 'aiDev2', 'aiDev3', 'ml1', 'ml2', 'ml3'].map((key) => (
+              <div key={key}>
+                <dt className="font-bold text-slate-900">{tCustom(`${key}Title`)}</dt>
+                <dd className="mt-1.5 leading-relaxed text-slate-600">{tCustom(`${key}Desc`)}</dd>
+              </div>
+            ))}
+          </dl>
         </div>
-      </div>
-    </div>
+      </section>
+
+      <FinalCta title={tHome('final.title')} body={tHome('final.body')} interest="ai_implementation" location="service_ai_implementation_final" />
+    </>
   );
-};
-
-export default AISolutions;
+}

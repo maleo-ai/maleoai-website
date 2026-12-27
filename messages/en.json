@@ -1,137 +1,304 @@
 {
   "nav": {
     "home": "Home",
-    "about": "About",
+    "products": "Products",
+    "solutions": "Solutions",
+    "services": "Services",
+    "partners": "Partners",
     "portfolio": "Portfolio",
+    "about": "About",
     "insights": "Insights",
     "contact": "Contact",
-    "services": "Services",
-    "products": "Products",
-    "aiSolutions": "AI Solutions",
-    "webAppDev": "Web & App Development",
-    "remoteTalent": "Remote Talent",
-    "aiTraining": "AI Training & Consulting",
-    "geo": "GEO Services",
-    "bookCall": "Book a Call",
-    "aiSolutionsDesc": "Custom AI models for your business",
-    "webAppDevDesc": "Full-stack development services",
-    "remoteTalentDesc": "Expert developers on demand",
-    "aiTrainingDesc": "Workshops and team training",
-    "geoDesc": "Rank in AI search with GEO",
-    "chatAssistlyDesc": "Intelligent customer support chatbot"
+    "menu": "Menu",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "language": "Change language"
   },
   "hero": {
-    "badge": "Custom AI Automation for Business",
-    "title": "The Market is Moving, Are You Keeping Pace?",
-    "titleHighlight": "Keeping Pace",
-    "subtitle": "We help startup founders and scaling businesses across the US, Europe, and Asia-Pacific deploy custom AI systems that eliminate manual work, reduce operational costs, and deliver measurable competitive advantage.",
-    "point1": "Compete with Larger Enterprises",
-    "point2": "Eliminate Manual Processes",
-    "point3": "Measure Real ROI",
-    "ctaPrimary": "Start Your Pilot",
-    "ctaSecondary": "View Case Studies"
+    "eyebrow": "AI Employees • Business Workflow Automation",
+    "title": "AI Agents & Automation for Startups and Enterprises.",
+    "subtitle": "Maleo AI builds and manages AI employees that work across your existing tools, helping your team handle customer enquiries, sales follow-ups, and daily operations with less manual work and clear human oversight.",
+    "visual": "Illustration: an AI employee hands over a draft reply, and a person approves it."
   },
   "home": {
-    "trustedBy": "Trusted By",
-    "industryLeaders": "Industry Leaders",
-    "ourServices": "Our Services",
-    "servicesTitle": "What We Build",
-    "servicesSubtitle": "From automation to development, we engineer AI that transforms how you work.",
-    "learnMore": "Learn more",
-    "exploreService": "Explore",
-    "service1Title": "AI Automation",
-    "service1Desc": "We build custom workflows that reduce manual effort by 40–70% across operations, customer service, and data processing.",
-    "service2Title": "Generative Engine Optimization (GEO)",
-    "service2Desc": "With AI tools like ChatGPT, Perplexity, and Gemini now answering buyer questions directly, your business needs to show up there too. We help you build the content architecture and AI-native presence that erase the confusion to rank in AI search.",
-    "service3Title": "Custom Web & App Development",
-    "service3Desc": "Build customer-facing products or internal tools that integrate seamlessly with your AI automation layer, and multiply the ROI of your AI investment.",
-    "service4Title": "AI Training for Your Team",
-    "service4Desc": "We run hands-on AI training programs that equip your people with practical skills to evaluate, deploy, and optimize AI systems. Build internal capabilities and reduce dependency on external partners.",
-    "service5Title": "On-Demand Technical Expertise",
-    "service5Desc": "When a critical initiative can't wait for a lengthy hiring process, we step in. We connect you with senior technical specialists, vetted, context-ready, and deployable on your timeline. No full-time hire overhead.",
-    "stat1Title": "Waiting has a price.",
-    "stat1Desc": "Businesses that delay AI automation lose 15–25% in annual efficiency gains to competitors who act first. For startups, that gap compounds fast. (Boston Consulting Group, 2024)",
-    "stat2Title": "Decide whether to lead or follow.",
-    "stat2Desc": "87% of business leaders in a recent U.S. executives survey estimated AI to drive revenue growth, with nearly half anticipating gains of over 5%. (McKinsey US CxO Survey, Oct-Nov 2024)",
-    "viewSource": "View Source",
-    "whoWeAreTag": "Who We Are",
-    "whoWeAreTitle": "Global-Standard AI, Southeast Asia's Best Talent.",
-    "whoWeAreDesc": "Not a traditional agency locked into fixed teams. Not a freelance platform without quality control. We're built to fit your needs, agile and accountable.",
-    "coreTeamTitle": "Core Team",
-    "coreTeamDesc": "A dedicated group of AI engineers, strategists, and project leads who take full ownership of your engagement, from initial scoping through to delivery. They hold the context, drive the architecture, and remain your consistent point of accountability throughout.",
-    "specialistBenchTitle": "Specialist Bench",
-    "specialistBenchDesc": "A curated network of senior experts across AI, software development, cybersecurity, blockchain, and emerging technology engaged selectively based on what your project actually requires.",
-    "strategicOversightTitle": "Strategic Oversight",
-    "strategicOversightDesc": "We embed specialists into your workflow, oversee delivery, and maintain quality standards across every workstream. You work with one accountable team.",
-    "outcomeTitle": "Outcome to Expect",
-    "outcomeDesc": "The strategic direction and delivery accountability you would expect from a top-tier agency, with the technical depth and cost efficiency that a fixed team structure rarely allows.",
-    "whoWeAreClosing": "No hiring risk. No team overhead. No unnecessary complexity.",
-    "knowMoreAboutUs": "Get to Know More About Us",
-    "clientsTitle": "Maleo AI: Trusted AI Consulting for Startups",
-    "whyChooseUs": "Why Choose Us",
-    "whyChooseTitle": "Built for Startups. Proven by Results.",
-    "founderFirstTitle": "Founder-First Process",
-    "founderFirstDesc": "We bring specific solutions to the table. Our AI consulting process for startups starts by mapping exactly where manual work is actually costing you time and money, then recommending only what's worth building.",
-    "pilotFirstTitle": "Pilot-First",
-    "pilotFirstDesc": "Before we scale, we prove it works. We implement a working proof of concept on your highest-ROI use case, you evaluate the results and make the call.",
-    "accountableTitle": "We Stay Accountable",
-    "accountableDesc": "We refine, measure, and re-optimize your AI system after deployment. Your investment continues to multiply, resulting in success that we continue to build on.",
-    "testimonialsTag": "Testimonials",
-    "testimonialsTitle": "Founders Across the Globe Work With Maleo AI",
-    "testimonial1Name": "Lachlan McRitchie",
-    "testimonial1Title": "Founder & GM of Operations, <link>MapTrack</link>, Australia",
-    "testimonial1Text": "As a founder, recruiting is one of the highest-stakes things you do, and getting it wrong is expensive in every sense. Febrian and the team understood that immediately. They helped us hire a UX/UI designer for MapTrack who's continued to help elevate our entire product, and the process from brief to offer felt genuinely founder-friendly, fast, well-curated, and honest about trade-offs. If you're a startup scaling fast and can't afford a mis-hire, talk to them.",
-    "testimonial2Name": "David Stancel",
-    "testimonial2Title": "Co-Founder & COO, Cork Protocol (DeFi derivatives platform backed by A16Z), United States",
-    "testimonial2Text": "Maleo AI operates as a true extension of our team, combining strong technical execution with real ownership and a deep understanding of our business goals. They have been very hard-working and humble, and helped us push our product to a mainnet launch in the early days of our company. Working with Febrian has also been a great experience, very proactive, with great communication and reliability.",
-    "joinThem": "Ready to join them? Start Your Pilot",
-    "articleRecTag": "Insights",
-    "articleRecTitle": "Stay Sharp on Newest Insights",
-    "articleRecSubtitle": "AI knowledge for startups and companies who want to move fast and build right.",
-    "article1Title": "BytePlus Startup Connect Bali: Strategy for Turning AI into a Sustainable Income Source",
-    "article2Title": "AI Implementation in Companies: A Strategic Approach for Indonesian Businesses",
-    "readMore": "Read More",
-    "exploreAllInsights": "Explore All Insights →",
-    "faqTag": "FAQ",
-    "faqTitle": "Frequently Asked Questions",
-    "faq1Q": "What exactly does an AI automation agency for startups do?",
-    "faq1A": "Maleo AI helps startups and companies implement AI to improve efficiency, automate workflows, and support smarter business decisions. Beyond building software, we identify repetitive processes, operational bottlenecks, and growth opportunities where AI can create real business impact. This can include: AI-powered internal tools, workflow automation, customer support AI agents, business intelligence & reporting systems, custom AI product development, and process optimization using automation. Think of us as a mix of AI strategist, product partner, and execution team.",
-    "faq2Q": "How is Maleo AI different from a typical software development agency?",
-    "faq2A": "We combine strategic thinking, execution, and access to specialized expertise. Maleo AI is backed by a curated network of 100+ senior technology experts across APAC and Europe, allowing us to activate the right specialists in AI, software engineering, cybersecurity, blockchain and emerging technologies based on each project's needs. With us, clients can move faster, access niche expertise on demand, and avoid unnecessary hiring overhead for highly specialized technical work.",
-    "faq3Q": "Do you work with early-stage startups or only established companies?",
-    "faq3A": "Yes. We work with early-stage startups, founders, and growing businesses, especially teams that need technical direction but don't want to waste time or budget building the wrong thing. Whether you're validating an idea, streamlining operations, or preparing to scale, we help turn ideas into practical systems. We're especially useful for founders who need strategic thinking and execution support without building a large internal tech team too early.",
-    "faq4Q": "What industries do you serve?",
-    "faq4A": "We work across industries where AI and automation can drive meaningful efficiency and smarter decision-making. This includes: professional services, recruitment & HR, education, hospitality & tourism, e-commerce, real estate, financial services, and operations-heavy businesses. That said, we care more about the problem quality than the industry itself. If there's inefficiency, manual work, or decision bottlenecks we'll explore whether AI can help.",
-    "faq5Q": "How do we get started?",
-    "faq5A": "We start with a discovery call to understand your business, goals, bottlenecks, and where AI can realistically create value. From there, we typically go through: 1) Discovery & Assessment - understand workflows, pain points, and opportunities. 2) Strategy & Solution Design - recommend the right AI systems, automation, or product roadmap. 3) Build & Implementation - develop and deploy the solution. 4) Optimization & Support - improve performance and ensure adoption. No unnecessary complexity. Just practical AI implementation designed to make business operations smarter and more efficient.",
-    "finalCtaTitle": "Don't Let Operational Friction Be Your Hurdle",
-    "finalCtaDesc": "Eliminate repetitive rework and costly errors. Whether you're exploring custom AI solutions for your business or ready to launch your first AI workflow, let AI automation clear the gap, and start to scale smarter.",
-    "startPilot": "Start Your Pilot",
-    "scheduleDiscovery": "Schedule a Discovery Call",
-    "caseStudies": "Case Studies",
-    "caseStudiesTitle": "Real Results from AI in Action",
-    "caseStudiesSubtitle": "See how businesses like yours are transforming with our AI solutions.",
-    "story1Title": "E-Commerce",
-    "story1StatLabel": "Faster Response",
-    "story1Desc": "AI chatbot reduced customer response time and increased sales by 30%.",
-    "story2Title": "Restaurant Chain",
-    "story2StatLabel": "Cost Reduction",
-    "story2Desc": "Predictive analytics optimized staffing and cut labor costs significantly.",
-    "story3Title": "Real Estate",
-    "story3StatLabel": "More Deals",
-    "story3Desc": "AI-powered lead scoring identified hot prospects and boosted conversions.",
-    "missionTitle": "Your Success is Our Mission",
-    "mission1Title": "Simplified Process",
-    "mission1Desc": "We handle the complexity so you don't have to. Seamless integration guaranteed.",
-    "mission2Title": "Custom Solutions",
-    "mission2Desc": "AI that fits your unique goals and challenges. No one-size-fits-all approach.",
-    "mission3Title": "Expert Support",
-    "mission3Desc": "From ideation to implementation, we're with you every step of the way.",
-    "ctaTitle": "Ready to Transform Your Business?",
-    "ctaDesc": "The future is happening now. Don't let outdated processes hold you back. Let's build your AI-powered future together.",
-    "bookFreeConsultation": "Book a Free Consultation",
-    "contactUs": "Contact Us",
-    "blogResources": "Blog & Resources"
+    "demo": {
+      "title": "See what an AI employee gets done.",
+      "subtitle": "Pick a role. The AI prepares the work, and your team makes the call.",
+      "tabs": "Example roles",
+      "also": "The same foundation can prepare other work, each role with its own procedures, access and approvals.",
+      "secondary": [
+        {
+          "t": "Marketing",
+          "d": "Campaign and post drafts from your brief. Your team edits and publishes."
+        },
+        {
+          "t": "HR",
+          "d": "Summaries of applications and requests. People make every decision."
+        },
+        {
+          "t": "Finance",
+          "d": "Invoice drafts from approved project data. A person checks and sends."
+        }
+      ]
+    },
+    "solutions": {
+      "title": "Solutions for the stage your business is in.",
+      "paths": [
+        {
+          "t": "For Startups & Scale-ups",
+          "d": "Scale sales, customer support, and operations with AI agents, without adding unnecessary headcount.",
+          "items": [
+            "Lead desk that qualifies enquiries and drafts follow-ups",
+            "Customer support from approved FAQs",
+            "Client operations: meeting notes, actions and task handoff"
+          ],
+          "links": [
+            "orchestrator",
+            "chat_assistly",
+            "ai_sales_agent"
+          ]
+        },
+        {
+          "t": "For Enterprises",
+          "d": "Implement secure AI agents across existing business systems, with controlled access, human approvals, and ongoing monitoring.",
+          "items": [
+            "Scoped workflow automation across systems",
+            "Agreed data access and review controls",
+            "One accountable team from scoping to monitoring"
+          ],
+          "links": [
+            "orchestrator",
+            "ai_implementation",
+            "private_ai"
+          ]
+        }
+      ],
+      "functionTitle": "By business function",
+      "functionHead": [
+        "Function",
+        "What the AI prepares",
+        "What your team decides",
+        "Start with"
+      ],
+      "functions": [
+        {
+          "t": "Sales",
+          "a": "Enquiry details, CRM record draft, follow-up draft",
+          "b": "Who to pursue and what gets sent",
+          "link": "ai_sales_agent"
+        },
+        {
+          "t": "Client operations",
+          "a": "Meeting summary, action list, task handoff",
+          "b": "Owners, deadlines and client messages",
+          "link": "orchestrator"
+        },
+        {
+          "t": "Customer service",
+          "a": "Answers from approved FAQs, handoff summary",
+          "b": "Exceptions, complaints and payments",
+          "link": "chat_assistly"
+        }
+      ],
+      "industryTitle": "By industry",
+      "industries": [
+        {
+          "t": "Digital agencies & professional services",
+          "d": "Client onboarding checklists, meeting follow-ups and progress reports, drafted from the notes and templates your team already uses.",
+          "flow": [
+            "Kickoff call",
+            "Actions and owners",
+            "Client follow-up"
+          ],
+          "link": "orchestrator"
+        },
+        {
+          "t": "Multi-location service businesses",
+          "d": "Enquiries routed to the right location, quote follow-ups prepared on time, and CRM records kept ready for your sales team.",
+          "flow": [
+            "New enquiry",
+            "Right location",
+            "Quote follow-up"
+          ],
+          "link": "ai_sales_agent"
+        }
+      ],
+      "more": "See {name}"
+    },
+    "process": {
+      "title": "How we build and manage your AI agents.",
+      "subtitle": "You get a working setup and a team that keeps running it. Nothing goes live before you approve it.",
+      "steps": [
+        {
+          "t": "Discover and scope",
+          "d": "We map one workflow, the data it needs, and the actions that need approval."
+        },
+        {
+          "t": "Configure and integrate",
+          "d": "We set up the agent around your procedures and connect the agreed tools."
+        },
+        {
+          "t": "Test with your team",
+          "d": "We run approved example data, and your people review the results."
+        },
+        {
+          "t": "Launch after approval",
+          "d": "You decide when it goes live and who can use it.",
+          "human": true
+        },
+        {
+          "t": "Monitor and improve",
+          "d": "We review how it performs and adjust it as your work changes."
+        }
+      ],
+      "approval": "Your approval"
+    },
+    "products": {
+      "title": "Three products, one way of working.",
+      "subtitle": "Each one takes an input, prepares the work, and leaves the important decisions to people.",
+      "items": {
+        "chat_assistly": {
+          "d": "Answer common customer questions from FAQs your team approved, and pass the exceptions to your staff.",
+          "flow": [
+            "Customer enquiry",
+            "Answer from approved FAQs",
+            "Exceptions go to staff"
+          ],
+          "price": "Talk to us for pricing"
+        },
+        "orchestrator": {
+          "d": "Build a team of AI agents around the tools, rules and templates your business already uses. Turn customer enquiries and meetings into draft actions your team can approve, while Maleo configures and manages the workflow.",
+          "flow": [
+            "Approved transcript",
+            "Decisions and actions",
+            "Follow-up for review"
+          ],
+          "price": "Talk to us for pricing"
+        },
+        "private_ai": {
+          "d": "Give your team answers from approved internal knowledge, with access and deployment options agreed around your confirmed needs.",
+          "flow": [
+            "Internal question",
+            "Approved knowledge",
+            "Answer with reference"
+          ],
+          "price": "Custom pricing"
+        }
+      },
+      "link": "Explore {name}"
+    },
+    "security": {
+      "title": "Security and compliance are part of delivery.",
+      "body": "Before we automate a workflow, we map what data it can access, what it can do, and where a person needs to approve an action. When a project needs deeper security expertise, we bring in our cybersecurity services partner.",
+      "boardTitle": "Example access plan",
+      "boardNote": "Illustrative. Your own plan is agreed during discovery and tested before launch.",
+      "columns": [
+        {
+          "t": "AI can do",
+          "items": [
+            "Read approved FAQs and templates",
+            "Draft replies, summaries and invoices",
+            "Prepare CRM record drafts"
+          ]
+        },
+        {
+          "t": "Needs your approval",
+          "human": true,
+          "items": [
+            "Send a follow-up to a client",
+            "Save changes to the CRM",
+            "Issue an invoice"
+          ]
+        },
+        {
+          "t": "Stays with people",
+          "items": [
+            "Release a payment",
+            "Make a hiring decision",
+            "Grant access to new data"
+          ]
+        }
+      ]
+    },
+    "proof": {
+      "title": "Teams we have worked with.",
+      "subtitle": "Each quote shows the actual scope of our work together.",
+      "scope": "Scope: {scope}",
+      "quotes": [
+        {
+          "name": "David Stancel",
+          "scope": "engineering delivery",
+          "photo": "/assets/clients/David Stancel - Cork Protocol.jpg",
+          "title": "Co-Founder & COO, Cork Protocol, United States",
+          "text": "Maleo AI operates as a true extension of our team, combining strong technical execution with real ownership and a deep understanding of our business goals. They have been very hard-working and humble, and helped us push our product to a mainnet launch in the early days of our company. Working with Febrian has also been a great experience, very proactive, with great communication and reliability."
+        },
+        {
+          "name": "Lachlan McRitchie",
+          "scope": "talent sourcing",
+          "photo": "/assets/clients/Lachlan McRitchie - Maptrack Australia.jpg",
+          "title": "Founder & GM of Operations, <link>MapTrack</link>, Australia",
+          "text": "As a founder, recruiting is one of the highest-stakes things you do, and getting it wrong is expensive in every sense. Febrian and the team understood that immediately. They helped us hire a UX/UI designer for MapTrack who's continued to help elevate our entire product, and the process from brief to offer felt genuinely founder-friendly, fast, well-curated, and honest about trade-offs. If you're a startup scaling fast and can't afford a mis-hire, talk to them."
+        }
+      ],
+      "portfolio": "See our portfolio"
+    },
+    "services": {
+      "title": "Services around the products.",
+      "subtitle": "Start with AI implementation. Add development, training or people when the project needs them."
+    },
+    "partners": {
+      "title": "Partner with Maleo AI.",
+      "business": {
+        "t": "Business Partnerships",
+        "lead": "Deliver AI solutions for your clients with Maleo as your implementation partner.",
+        "d": "For digital marketing agencies, CRM consultants, software and IT firms, and consultancies. We can discuss joint delivery, referrals or white-label AI automation. Terms are agreed per partnership.",
+        "cta": "Discuss a Partnership"
+      },
+      "talent": {
+        "t": "Become a Maleo AI Partner",
+        "lead": "Work with Maleo AI on real client projects. Tell us what you do and how you’d like to collaborate.",
+        "roles": [
+          "Engineer",
+          "Marketing Partner",
+          "Project Manager",
+          "Researcher",
+          "Cybersecurity",
+          "Other Digital Talent"
+        ],
+        "cta": "Apply to Partner"
+      }
+    },
+    "faqTitle": "Questions before you start.",
+    "faq": [
+      {
+        "q": "What is an AI employee?",
+        "a": "It is an AI agent set up for one role, such as handling enquiries or meeting follow-ups. It follows your procedures, uses only the data and tools you allow, and asks a person to approve the actions you choose."
+      },
+      {
+        "q": "What can we start with?",
+        "a": "One workflow your team repeats often, for example qualifying enquiries, following up after meetings, or answering common customer questions. We scope that first and expand only when it works."
+      },
+      {
+        "q": "Does it work with our existing tools?",
+        "a": "We build around the tools you already use. During discovery we check which connections are possible for your setup and confirm them in the scope before any work begins."
+      },
+      {
+        "q": "What happens to our data?",
+        "a": "We agree with you which data the agent needs, limit access to that, and decide which actions need approval. These rules are written into the project scope and tested before launch."
+      },
+      {
+        "q": "How much does it cost?",
+        "a": "It depends on the workflow, the integrations, the usage and the support you need. Tell us about the project and we will send a quote with the limits stated clearly."
+      },
+      {
+        "q": "What happens after we get in touch?",
+        "a": "We look at the workflow you describe, show you a relevant example, and agree on the scope. After that we configure, test with your team, and launch once you approve."
+      }
+    ],
+    "final": {
+      "title": "Show us one workflow that slows your team down.",
+      "body": "We will walk you through how an AI employee could prepare it, and where your team stays in control."
+    }
   },
   "about": {
     "heroTitle": "About Maleo AI",
@@ -175,27 +342,18 @@
     "ourContacts": "Our Contacts"
   },
   "aiSolutions": {
-    "heroTitle": "AI Solutions",
-    "descTitle": "Innovative Technologies to Enhance Your Business Potential",
-    "descText": "We offer innovative technology services to transform your business, including AI development for process automation and decision-making, machine learning solutions to harness data for predictive insights and personalization, high-quality data annotation to enhance AI and ML models, and augmented reality solutions for immersive experiences and interactive engagement.",
-    "aiDevTitle": "AI Development Services",
     "aiDev1Title": "Custom AI Applications",
     "aiDev1Desc": "Build intelligent systems for tasks like decision-making, customer engagement, and process automation.",
     "aiDev2Title": "Natural Language Processing (NLP)",
     "aiDev2Desc": "Create systems that understand and process human language for chatbots, sentiment analysis, and more.",
     "aiDev3Title": "AI-Powered Process Automation",
     "aiDev3Desc": "Streamline repetitive tasks and boost operational efficiency using AI-driven automation tools.",
-    "mlTitle": "Machine Learning Solutions",
-    "mlSubtitle": "Transform your data into actionable insights with cutting-edge machine learning services.",
     "ml1Title": "Predictive Analytics",
     "ml1Desc": "Forecast trends and behaviors with precision using ML algorithms.",
     "ml2Title": "Recommendation Systems",
     "ml2Desc": "Personalize user experiences with intelligent product or service recommendations.",
     "ml3Title": "Image Recognition & Analysis",
-    "ml3Desc": "Develop computer vision models for tasks like facial recognition, object detection, and image labeling.",
-    "ctaTitle": "It's Time to Unlock the True Potential of Your Business with AI",
-    "ctaDesc": "The future isn't waiting, it's happening now. With AI, you have the power to revolutionize your operations, delight your customers, and dominate your market. Don't let outdated processes hold you back.",
-    "ctaButton": "Let's Build Your Powered Future with AI"
+    "ml3Desc": "Develop computer vision models for tasks like facial recognition, object detection, and image labeling."
   },
   "aiTraining": {
     "heroTitle": "AI Training & Workshop",
@@ -216,10 +374,10 @@
     "workshopSubtitle": "Your team learns by doing, working with live AI tools on real scenarios from Indonesian industries, not sitting through algorithm lectures. No coding required.",
     "workshopDesc": "Department heads making technology decisions, operations managers who want to automate, finance teams analyzing business data, marketing teams running campaigns at scale.",
     "workshopAudience": "Department heads, operations managers, finance and marketing teams implementing AI tools.",
-    "workshopDuration": "2–3 days · Onsite & remote · Finance, ops, marketing · No coding required",
+    "workshopDuration": "2 to 3 days · Onsite & remote · Finance, ops, marketing · No coding required",
     "customDevTitle": "Custom AI application + training",
     "customDevSubtitle": "We build an AI solution tailored to your specific workflows, then train your internal team to manage, update, and improve it independently. You own the system fully when we're done.",
-    "customDevDesc": "2–4 months · Industry-specific · Full internal ownership",
+    "customDevDesc": "2 to 4 months · Industry-specific · Full internal ownership",
     "supportTitle": "Continuous support & knowledge transfer",
     "supportSubtitle": "AI isn't a one-time project. We stay available after launch, document every process, and ensure new team members can learn from your internal experts.",
     "supportDesc": "Ongoing · Internal documentation · Train-the-trainer",
@@ -247,11 +405,11 @@
     "faq1Q": "Does my team need to know programming?",
     "faq1A": "No. We focus on using AI tools and interpreting results, not writing code. If your team can use Excel, they can learn this.",
     "faq2Q": "How long does training take?",
-    "faq2A": "It depends on your needs. A foundational workshop runs 2–3 days. Building a custom solution with full team training typically takes 2–4 months.",
+    "faq2A": "It depends on your needs. A foundational workshop runs 2 to 3 days. Building a custom solution with full team training typically takes 2 to 4 months.",
     "faq3Q": "What if something goes wrong after training?",
     "faq3A": "We provide ongoing support. Your team will also be equipped to handle issues themselves and will know when to reach out to us.",
     "faq4Q": "Is this worth the cost?",
-    "faq4A": "One automated process typically covers the cost of training within 2–3 months. After that, the savings compound continuously.",
+    "faq4A": "One automated process typically covers the cost of training within 2 to 3 months. After that, the savings compound continuously.",
     "faq5Q": "Can you train a remote team?",
     "faq5A": "Absolutely. We offer flexible onsite and remote delivery. The tools and methods work just as effectively in a remote setting.",
     "faq6Q": "What happens when new team members join?",
@@ -262,11 +420,10 @@
     "freeConsultContact": "To schedule your free consultation, please contact us via:",
     "freeConsultForm": "Website form: maleoai.com",
     "freeConsultEmail": "Email: contact@maleoai.com",
-    "freeConsultWhatsapp": "WhatsApp: +62 823-1327-1338",
     "freeConsultResponse": "We will respond within one business day to confirm your session."
   },
   "remoteTalent": {
-    "heroTitle": "Remote Tech Talent Outsourcing",
+    "heroTitle": "Managed Services: Outsourcing & Remote Talent",
     "descTitle": "MALEO offers Tech Talent Outsourcing to help businesses save 50-70% on hiring costs for mid to senior-level engineers.",
     "descText": "MALEO offers you get access to top-tier talent from Indonesia while maintaining quality and efficiency. Each outsourced talent comes with a dedicated Project Manager to streamline communication, monitor progress, and ensure smooth collaboration. Additionally, we provide performance reviews every three months to guarantee consistent results and alignment with your business goals.",
     "networkTitle": "Our Network",
@@ -359,57 +516,24 @@
     "item5Subtitle": "Smart Review and Compliance",
     "item5Overview": "An AI-powered assistant that reviews, summarizes, and cross checks legal or contract documents to accelerate due diligence and compliance reviews. Cut review time by 50%, minimize human error, and maintain audit ready compliance across all legal documentation."
   },
-  "chatAssistly": {
-    "heroTitle": "Chat Assistly AI",
-    "descTitle": "Transform Conversations, Amplify Results",
-    "descText": "Chat Assistly AI is an advanced chatbot solution designed to help businesses streamline customer interactions, boost efficiency, and enhance user experiences. Whether you're a startup, a growing business, or an enterprise, Chat Assistly AI adapts to your needs, ensuring seamless communication that drives results.",
-    "whyAssistly": "Why Assistly AI?",
-    "benefit1Title": "Affordable Plans",
-    "benefit1Desc": "Start small and scale up as your needs grow",
-    "benefit2Title": "User-Friendly Design",
-    "benefit2Desc": "No coding required, set up and launch your chatbot in minutes.",
-    "benefit3Title": "Expert Support",
-    "benefit3Desc": "Our dedicated team is always here to help you succeed.",
-    "keyBenefitsTitle": "Key Benefits for Your Business",
-    "kb1Title": "Save Time and Boost Efficiency",
-    "kb1Desc": "Automate repetitive tasks like answering FAQs, booking appointments, or processing orders. Free up your team to focus on strategic activities that matter most.",
-    "kb2Title": "Improve Customer Satisfaction",
-    "kb2Desc": "Provide instant, 24/7 support with accurate, personalized responses that make every customer feel valued and heard.",
-    "kb3Title": "Drive Sales and Lead Generation",
-    "kb3Desc": "Engage website visitors and turn them into loyal customers. With tailored flows, Chat Assistly AI identifies opportunities, nurtures leads, and closes sales faster.",
-    "kb4Title": "Seamless Integration Across Platforms",
-    "kb4Desc": "Connect Chat Assistly AI to your website, social media, and CRM tools, ensuring smooth communication and a unified customer journey.",
-    "kb5Title": "Actionable Insights with Advanced Analytics",
-    "kb5Desc": "Leverage real-time data to understand customer behavior, identify trends, and continuously optimize your strategy for better outcomes.",
-    "kb6Title": "Scalable and Customizable",
-    "kb6Desc": "As your business grows, Chat Assistly AI grows with you. Tailor its features and capabilities to suit your evolving needs and industry requirements.",
-    "kb7Title": "Enhanced Security for Peace of Mind",
-    "kb7Desc": "Keep sensitive data protected with enterprise-grade security and compliance, making Chat Assistly AI ideal for industries like finance, healthcare, and e-commerce.",
-    "ctaButton": "Schedule a Consultation Now!"
-  },
   "footer": {
-    "description": "Empowering businesses across Southeast Asia with cutting-edge AI solutions and digital transformation.",
+    "description": "AI technology and consulting company. We build and manage AI agents and workflow automation for growing businesses worldwide.",
     "navigation": "Navigation",
     "services": "Services",
     "getInTouch": "Get in Touch",
     "location": "Location",
     "email": "Email",
-    "phone": "Phone",
     "copyright": "© {year} Maleo AI. All rights reserved.",
     "privacyPolicy": "Privacy Policy",
     "termsOfService": "Terms of Service",
     "cookieSettings": "Cookie settings",
     "navHome": "Home",
     "navAbout": "About Us",
-    "navServices": "Services",
     "navPortfolio": "Portfolio",
     "navInsights": "Insights",
     "navContact": "Contact",
-    "svcAI": "AI Solutions",
-    "svcWeb": "Web & App Development",
-    "svcTalent": "Remote Tech Talent",
-    "svcTraining": "AI Training",
-    "svcGEO": "GEO Services"
+    "products": "Products",
+    "navPartners": "Partners"
   },
   "cookies": {
     "settings": "Cookie settings",
@@ -491,5 +615,836 @@
     "articleNotFound": "Article Not Found",
     "articleDescription": "Sorry, the article you are looking for could not be found. It may have been moved or deleted.",
     "backToHome": "Back to Home"
+  },
+  "meta": {
+    "home": {
+      "title": "AI Agents & Automation for Startups and Enterprises | Maleo AI",
+      "description": "Maleo AI helps startups and enterprises implement and manage AI agents and business workflow automation, with human oversight. Book a workflow demo."
+    },
+    "chat_assistly": {
+      "title": "Chat Assistly AI: AI Customer Support Chatbot for Business | Maleo AI",
+      "description": "AI customer support for social messaging. Chat Assistly AI answers from FAQs your team approved and hands exceptions to your staff."
+    },
+    "orchestrator": {
+      "title": "AI Employee Agent Orchestrator | Managed AI Agents | Maleo AI",
+      "description": "Configure and manage AI agents for business workflow automation across sales, client operations and reporting. Book a demo with Maleo AI."
+    },
+    "private_ai": {
+      "title": "Private AI Platform for Enterprise | Maleo AI",
+      "description": "Private AI for enterprise teams. Answers come from approved internal knowledge, with controlled access, references and escalation to a person."
+    },
+    "ai_implementation": {
+      "title": "AI Automation Services & AI Implementation | Maleo AI",
+      "description": "AI consulting, configuration, integration, training and monitoring of AI employees, including AI sales agents and AI for HR."
+    },
+    "geo": {
+      "title": "Generative Engine Optimization (GEO) Services | Maleo AI",
+      "description": "Structure your content so AI search tools can understand and reference your business."
+    },
+    "software_development": {
+      "title": "Web & App Software Development | Maleo AI",
+      "description": "Web platforms and mobile apps, from requirements and design to development and quality assurance."
+    },
+    "managed_services": {
+      "title": "Managed Services & Remote Tech Talent | Maleo AI",
+      "description": "Outsourcing and remote technical talent with a dedicated project manager."
+    },
+    "contact": {
+      "title": "Discuss Your Project | Maleo AI",
+      "description": "Tell Maleo AI what you would like to achieve with AI agents, automation or software."
+    },
+    "about": {
+      "title": "About Maleo AI",
+      "description": "Meet the team behind Maleo AI, an AI technology and consulting company."
+    }
+  },
+  "cta": {
+    "bookDemo": "Book a Demo",
+    "discuss": "Discuss Your Project",
+    "newTab": "(opens in a new tab)"
+  },
+  "offerings": {
+    "products": "Products",
+    "services": "Services",
+    "partnership": "Partnership",
+    "chat_assistly": {
+      "name": "Chat Assistly AI",
+      "desc": "AI customer support for social messaging"
+    },
+    "orchestrator": {
+      "name": "AI Employee Agent Orchestrator",
+      "desc": "Managed AI agents for recurring business workflows"
+    },
+    "private_ai": {
+      "name": "Private AI Platform for Enterprise",
+      "desc": "Private AI with controlled access"
+    },
+    "ai_implementation": {
+      "name": "AI Implementation & Integration",
+      "desc": "We scope, configure and connect AI agents to the tools you already use."
+    },
+    "ai_employee": {
+      "name": "AI Employee for Business",
+      "desc": "A managed AI employee set up around one role, with training and monitoring."
+    },
+    "ai_sales_agent": {
+      "name": "AI Sales Agent",
+      "desc": "Qualifies inbound enquiries, drafts follow-ups and prepares the CRM handoff."
+    },
+    "ai_hr": {
+      "name": "AI for HR",
+      "desc": "Prepares HR summaries and document drafts for a person to review."
+    },
+    "geo": {
+      "name": "Generative Engine Optimization (GEO)",
+      "desc": "Content structured so AI search tools can understand and reference you."
+    },
+    "software_development": {
+      "name": "Software Development",
+      "desc": "Web and mobile apps, and internal tools that work with your automation."
+    },
+    "managed_services": {
+      "name": "Managed Services",
+      "desc": "Outsourcing and remote technical talent, with a dedicated project manager."
+    },
+    "ai_training": {
+      "name": "Corporate AI Training & Workshops",
+      "desc": "Hands-on training for your team through Maleo AI Academy."
+    },
+    "business_partnership": {
+      "name": "Business Partnership",
+      "desc": "Joint delivery, referral or white-label discussion"
+    },
+    "other": {
+      "name": "Other / Not sure yet",
+      "desc": ""
+    }
+  },
+  "demos": {
+    "label": "Illustrative demo",
+    "note": "Fictional people, companies and data.",
+    "play": "Play demo",
+    "pause": "Pause demo",
+    "replay": "Replay demo",
+    "app": {
+      "inbox": "Inbox",
+      "records": "Records",
+      "knowledge": "Knowledge",
+      "approvals": "Approvals",
+      "activity": "Activity",
+      "working": "AI is working",
+      "review": "Needs approval",
+      "approved": "Approved",
+      "done": "Done"
+    },
+    "waiting": "Awaiting review",
+    "step": "Step {n} of {total}",
+    "human": "Your team decides",
+    "draft": "Draft",
+    "allowed": "Approved source",
+    "blocked": "No access",
+    "edit": "Edit",
+    "lead": {
+      "tab": "AI Lead Desk",
+      "short": "Sales",
+      "summary": "Qualifies new enquiries and prepares the follow-up.",
+      "steps": [
+        {
+          "t": "Enquiry arrives",
+          "d": "A potential customer writes through the website.",
+          "scene": {
+            "kind": "chat",
+            "title": "Website enquiry",
+            "items": [
+              {
+                "who": "in",
+                "from": "Nora Ellis",
+                "text": "Hi, we run three dental clinics and need a new booking website. Could we start in March?"
+              },
+              {
+                "who": "note",
+                "text": "New enquiry received by the AI Lead Desk"
+              }
+            ]
+          }
+        },
+        {
+          "t": "AI extracts the details",
+          "d": "It picks out who, what and when, and flags what is missing.",
+          "scene": {
+            "kind": "fields",
+            "title": "Enquiry details",
+            "source": "“...three dental clinics... new booking website... start in March?”",
+            "fields": [
+              {
+                "k": "Contact",
+                "v": "Nora Ellis"
+              },
+              {
+                "k": "Business",
+                "v": "Lakeside Dental, 3 locations"
+              },
+              {
+                "k": "Need",
+                "v": "Booking website"
+              },
+              {
+                "k": "Start",
+                "v": "March"
+              },
+              {
+                "k": "Budget",
+                "missing": "Missing"
+              }
+            ]
+          }
+        },
+        {
+          "t": "CRM record is drafted",
+          "d": "The record is ready to check, not yet saved.",
+          "scene": {
+            "kind": "fields",
+            "title": "CRM record",
+            "draft": true,
+            "fields": [
+              {
+                "k": "Deal",
+                "v": "Lakeside Dental, booking website"
+              },
+              {
+                "k": "Stage",
+                "v": "New enquiry"
+              },
+              {
+                "k": "Owner",
+                "v": "Sam Reyes"
+              },
+              {
+                "k": "Next step",
+                "v": "Ask for budget, offer a call"
+              }
+            ]
+          }
+        },
+        {
+          "t": "Sam approves the reply",
+          "d": "A person reads, edits if needed, and approves.",
+          "human": true,
+          "scene": {
+            "kind": "approve",
+            "title": "Reply to Nora Ellis",
+            "body": "Hi Nora, thanks for getting in touch about the booking website. Could you share a rough budget and the booking tool you use today? We can talk it through this week.",
+            "reviewer": "Sam Reyes, Sales",
+            "action": "Approve",
+            "done": "Approved by Sam"
+          }
+        },
+        {
+          "t": "Follow-up is queued",
+          "d": "The approved reply and the next task are lined up.",
+          "scene": {
+            "kind": "log",
+            "title": "Done for this enquiry",
+            "items": [
+              {
+                "t": "Reply queued to send",
+                "d": "To Nora Ellis"
+              },
+              {
+                "t": "CRM record saved",
+                "d": "Lakeside Dental, owner Sam"
+              },
+              {
+                "t": "Follow-up task created",
+                "d": "Thursday, if there is no answer"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "meeting": {
+      "tab": "AI Client Operations",
+      "short": "Client operations",
+      "summary": "Turns meetings into notes, actions and task handoffs.",
+      "steps": [
+        {
+          "t": "Transcript is ready",
+          "d": "Your team approves a meeting transcript for the Meeting Agent.",
+          "scene": {
+            "kind": "chat",
+            "title": "Launch planning",
+            "items": [
+              {
+                "who": "in",
+                "from": "Nora, client",
+                "text": "We are aiming for early March. Someone still has to confirm the launch date."
+              },
+              {
+                "who": "in",
+                "from": "Maya, project lead",
+                "text": "I will share the sitemap draft by Friday."
+              },
+              {
+                "who": "note",
+                "text": "Transcript ready, approved by Maya"
+              }
+            ]
+          }
+        },
+        {
+          "t": "Meeting Agent finds decisions and next steps",
+          "d": "Anything the transcript does not establish is flagged.",
+          "scene": {
+            "kind": "fields",
+            "title": "Meeting Agent",
+            "fields": [
+              {
+                "k": "Decision",
+                "v": "Launch in early March"
+              },
+              {
+                "k": "Next step",
+                "v": "Share sitemap draft"
+              },
+              {
+                "k": "Owner",
+                "v": "Maya, Friday"
+              },
+              {
+                "k": "Next step",
+                "v": "Confirm launch date"
+              },
+              {
+                "k": "Owner",
+                "missing": "Needs owner"
+              }
+            ]
+          }
+        },
+        {
+          "t": "Follow-up is drafted",
+          "d": "The email uses your recap template and stays a draft.",
+          "scene": {
+            "kind": "fields",
+            "title": "Follow-up email draft",
+            "draft": true,
+            "fields": [
+              {
+                "k": "To",
+                "v": "Nora Ellis"
+              },
+              {
+                "k": "Subject",
+                "v": "Launch planning: next steps"
+              },
+              {
+                "k": "Template",
+                "v": "Client recap"
+              },
+              {
+                "k": "Open point",
+                "v": "Who confirms the launch date?"
+              }
+            ]
+          }
+        },
+        {
+          "t": "Maya reviews and approves",
+          "d": "Nothing goes to the client before a person approves it.",
+          "human": true,
+          "scene": {
+            "kind": "approve",
+            "title": "Follow-up email draft",
+            "body": "Hi Nora, thanks for today. We are aiming for an early March launch, and I will share the sitemap draft by Friday. Who on your side can confirm the launch date?",
+            "reviewer": "Maya Chen, Project lead",
+            "action": "Approve",
+            "done": "Approved"
+          }
+        },
+        {
+          "t": "Follow-up is queued",
+          "d": "The team knows what happens next, and who does it.",
+          "scene": {
+            "kind": "log",
+            "title": "Launch planning",
+            "items": [
+              {
+                "t": "Follow-up queued",
+                "d": "Approved by Maya"
+              },
+              {
+                "t": "Sitemap task handed off",
+                "d": "Maya, due Friday"
+              },
+              {
+                "t": "Launch date still needs an owner",
+                "d": "Asked in the follow-up"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "support": {
+      "tab": "AI Customer Service",
+      "short": "Customer service",
+      "summary": "Answers from approved FAQs and hands over the rest.",
+      "steps": [
+        {
+          "t": "Customer asks",
+          "d": "A question comes in through social messaging.",
+          "scene": {
+            "kind": "chat",
+            "title": "Social message, Studio Sora",
+            "items": [
+              {
+                "who": "in",
+                "from": "Dewi",
+                "text": "Hi, can I move my Saturday class to Sunday?"
+              }
+            ]
+          }
+        },
+        {
+          "t": "AI checks approved FAQs",
+          "d": "It only uses answers your team has approved.",
+          "scene": {
+            "kind": "sources",
+            "query": "Move a class to another day",
+            "items": [
+              {
+                "t": "Rescheduling a class",
+                "d": "Best match",
+                "ok": true
+              },
+              {
+                "t": "Opening hours",
+                "d": "Also checked",
+                "ok": true
+              }
+            ]
+          }
+        },
+        {
+          "t": "Customer gets an answer",
+          "d": "The reply follows the approved wording.",
+          "scene": {
+            "kind": "chat",
+            "title": "Social message, Studio Sora",
+            "items": [
+              {
+                "who": "in",
+                "from": "Dewi",
+                "text": "Hi, can I move my Saturday class to Sunday?"
+              },
+              {
+                "who": "ai",
+                "from": "Chat Assistly",
+                "text": "Yes, you can move a class up to 12 hours before it starts. Which Sunday class would you like, 9:00 or 11:00?"
+              }
+            ]
+          }
+        },
+        {
+          "t": "Exception goes to staff",
+          "d": "Payment questions are not in the FAQs, so a person takes over.",
+          "human": true,
+          "scene": {
+            "kind": "approve",
+            "title": "Handoff: possible double charge",
+            "body": "Dewi says she was charged twice last month. No approved answer covers this. The conversation is attached.",
+            "reviewer": "Rani, Front desk",
+            "action": "Take over",
+            "done": "Rani took over"
+          }
+        },
+        {
+          "t": "Both are handled",
+          "d": "One answer from the FAQs, one with a colleague.",
+          "scene": {
+            "kind": "log",
+            "title": "Done for this customer",
+            "items": [
+              {
+                "t": "Class question answered",
+                "d": "From an approved FAQ"
+              },
+              {
+                "t": "Payment question with Rani",
+                "d": "Full conversation attached"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "knowledge": {
+      "tab": "Private AI",
+      "short": "Internal knowledge",
+      "summary": "Answers internal questions from approved knowledge.",
+      "steps": [
+        {
+          "t": "Employee asks",
+          "d": "A team lead has a question about a company rule.",
+          "scene": {
+            "kind": "chat",
+            "title": "Internal assistant",
+            "items": [
+              {
+                "who": "in",
+                "from": "Arif, Operations",
+                "text": "How much can I approve for a new supplier?"
+              }
+            ]
+          }
+        },
+        {
+          "t": "AI checks what Arif may see",
+          "d": "Only sources that match the person’s access are used.",
+          "scene": {
+            "kind": "sources",
+            "query": "Approval limit, new supplier",
+            "items": [
+              {
+                "t": "Procurement policy",
+                "d": "Section 3",
+                "ok": true
+              },
+              {
+                "t": "Supplier onboarding guide",
+                "d": "Page 2",
+                "ok": true
+              },
+              {
+                "t": "Board minutes",
+                "d": "Not used",
+                "ok": false
+              }
+            ]
+          }
+        },
+        {
+          "t": "Answer comes with its source",
+          "d": "Arif can open the reference and check it.",
+          "scene": {
+            "kind": "chat",
+            "title": "Internal assistant",
+            "items": [
+              {
+                "who": "in",
+                "from": "Arif, Operations",
+                "text": "How much can I approve for a new supplier?"
+              },
+              {
+                "who": "ai",
+                "from": "Private AI",
+                "text": "Team leads can approve up to $5,000. Above that, Finance signs off.",
+                "ref": "Procurement policy, section 3"
+              }
+            ]
+          }
+        },
+        {
+          "t": "Unclear case goes to a person",
+          "d": "When no source covers it, the question is escalated.",
+          "human": true,
+          "scene": {
+            "kind": "approve",
+            "title": "Escalation: urgent supplier order",
+            "body": "Arif asks if the limit can be skipped for an urgent order. No approved source answers this. The question goes to the policy owner.",
+            "reviewer": "Lena Park, Finance",
+            "action": "Take over",
+            "done": "Lena took over"
+          }
+        },
+        {
+          "t": "Result is recorded",
+          "d": "The answer, its source and the escalation are kept together.",
+          "scene": {
+            "kind": "log",
+            "title": "Done for this question",
+            "items": [
+              {
+                "t": "Answered with a reference",
+                "d": "Procurement policy, section 3"
+              },
+              {
+                "t": "Escalated to Finance",
+                "d": "Lena Park"
+              },
+              {
+                "t": "Restricted file not used",
+                "d": "Board minutes"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "product": {
+    "how": "How it works",
+    "facts": {
+      "input": "Input",
+      "action": "What the AI does",
+      "outcome": "Outcome",
+      "approval": "Human control",
+      "limits": "Limits"
+    },
+    "demoTitle": "Watch one example from start to finish.",
+    "fitTitle": "A good fit if",
+    "pricingTitle": "Pricing",
+    "faqTitle": "Common questions",
+    "otherTitle": "Other products",
+    "factorsTitle": "What shapes the price",
+    "chat_assistly": {
+      "h1": "Chat Assistly AI: customer support for social messaging.",
+      "sub": "Answer common customer questions from FAQs your team has approved, and hand the rest to your staff with the conversation attached.",
+      "demo": "support",
+      "facts": {
+        "input": "A customer question in a social message.",
+        "action": "Finds the matching answer in your approved FAQs and replies.",
+        "outcome": "The customer gets an answer, or a colleague takes over.",
+        "approval": "You approve the FAQs. Payments, complaints and anything unclear go to your staff.",
+        "limits": "It does not answer outside approved content. We confirm the channels available for you before setup."
+      },
+      "fit": [
+        "You answer the same questions in chat every day.",
+        "You have FAQs, or can write them down with us.",
+        "You want a person to handle the sensitive cases."
+      ],
+      "price": "Talk to us for pricing",
+      "priceBody": "Tell us how your customers reach you and how many messages you get. We will confirm the plan, billing period and usage limits in writing.",
+      "factors": [
+        "Channels",
+        "Message volume",
+        "Setup and support"
+      ],
+      "priceCta": "Ask about pricing",
+      "faq": [
+        {
+          "q": "Can we control what the AI chatbot says?",
+          "a": "Yes. It answers from FAQs your team has approved. When you change an approved answer, the replies follow."
+        },
+        {
+          "q": "What happens when it does not know the answer?",
+          "a": "It passes the conversation to your staff with a short summary, so the customer does not have to repeat everything."
+        },
+        {
+          "q": "Which channels are supported?",
+          "a": "We confirm the social messaging channels for your account during the demo, before you commit to anything."
+        }
+      ]
+    },
+    "orchestrator": {
+      "h1": "Managed AI agents for business workflow automation.",
+      "sub": "AI Employee Agent Orchestrator brings approved knowledge, instructions, tools, and human approvals into a coordinated workflow. Maleo helps your team configure, integrate and manage AI employees for routine client operations, sales follow-ups and reporting, starting with one process and expanding only when it works.",
+      "walkthrough": "See the Meeting Agent walkthrough",
+      "demo": "meeting",
+      "story": {
+        "t": "From a conversation to the next step",
+        "d": "Your team has meeting notes, customer enquiries, templates and tasks distributed across tools. The hard part is carrying every next step through consistently. Start with one workflow: turn an approved meeting transcript into a summary, action items and an email draft ready for review."
+      },
+      "facts": {
+        "input": "An approved transcript or enquiry, and your team’s template.",
+        "action": "Pulls out decisions and action items, flags what is missing, and drafts the follow-up.",
+        "outcome": "Tasks and messages ready for your team to confirm.",
+        "approval": "Nothing goes to the client before a person approves it. Exceptions go to a named person.",
+        "limits": "Connected tools and supported actions depend on your setup. We confirm each one before launch."
+      },
+      "examples": {
+        "t": "One workflow first. Add more when it works.",
+        "items": [
+          {
+            "t": "AI Client Operations",
+            "d": "From an approved meeting transcript to an action list, a follow-up draft, an onboarding checklist and a weekly client report."
+          },
+          {
+            "t": "AI Lead Desk",
+            "d": "From an inbound enquiry to a structured lead draft, an approved follow-up and a CRM handoff.",
+            "link": "ai_sales_agent"
+          },
+          {
+            "t": "AI Management Assistant",
+            "d": "Brings approved status metrics together, flags overdue items and prepares a weekly report."
+          }
+        ]
+      },
+      "rules": {
+        "t": "Your team sets the rules",
+        "d": "We start narrow, test typical and failure cases, train your users, and launch only after you accept the result. During managed support we review actual activity, error rates and cost.",
+        "items": [
+          "Approved knowledge and templates",
+          "Permissions for each tool",
+          "Actions that need human review",
+          "A named person for exceptions"
+        ],
+        "note": "The agents do not make employment, credit, payment or other high-impact decisions.",
+        "link": "See the implementation service"
+      },
+      "fit": [
+        "Good meetings and enquiries still end in manual data entry.",
+        "Follow-ups depend on who remembers them.",
+        "You want the workflow configured and managed for you."
+      ],
+      "price": "Talk to us for pricing",
+      "priceBody": "Bring one real workflow. We will scope a first pilot with agreed acceptance measures, then confirm the setup, limits and ongoing managed support in a written quote.",
+      "factors": [
+        "Workflow and integrations",
+        "Usage limits",
+        "Managed support"
+      ],
+      "priceCta": "Ask about pricing",
+      "faq": [
+        {
+          "q": "What does an agent orchestrator do?",
+          "a": "It coordinates the recurring steps of a workflow and routes exceptions, or actions that need approval, to the responsible person. Each AI agent in it has a role, instructions, approved knowledge, tools and output templates."
+        },
+        {
+          "q": "How is it different from Chat Assistly AI?",
+          "a": "Chat Assistly AI focuses on customer support in social messaging. The orchestrator coordinates recurring work across your team, such as meeting follow-ups, lead handoffs and reports."
+        },
+        {
+          "q": "Do we have to build the agents ourselves?",
+          "a": "No. Maleo maps the workflow with you, configures the agents and tools, tests them, trains your team, and scopes ongoing management and support."
+        }
+      ],
+      "final": {
+        "title": "Which recurring workflow should your team hand off first?",
+        "body": "Bring one real workflow to the demo. We’ll map where AI can handle routine work, and what approval or exception route is required."
+      }
+    },
+    "private_ai": {
+      "h1": "Private AI Platform for Enterprise: answers from your approved knowledge.",
+      "sub": "Give your teams an AI assistant that works from approved internal sources, with access and deployment options agreed around your confirmed needs.",
+      "demo": "knowledge",
+      "facts": {
+        "input": "A question from an employee.",
+        "action": "Searches the approved sources that person is allowed to use.",
+        "outcome": "An answer with its reference, or an escalation.",
+        "approval": "You decide the sources, who can access them, and who receives escalations.",
+        "limits": "Deployment options depend on your needs and architecture. We confirm them before proposing a setup."
+      },
+      "fit": [
+        "Your answers are spread over many internal documents.",
+        "Different teams may see different information.",
+        "You need to agree on access and deployment before starting."
+      ],
+      "price": "Custom pricing",
+      "priceBody": "Every setup is quoted on its own, covering deployment, integration and support.",
+      "factors": [
+        "Deployment",
+        "Integration",
+        "Support"
+      ],
+      "priceCta": "Request a Quote",
+      "faq": [
+        {
+          "q": "How does private deployment work?",
+          "a": "We start with your requirements and current architecture, then propose the options that fit. We only put in the quote what we have confirmed we can deliver."
+        },
+        {
+          "q": "Can we limit who sees what?",
+          "a": "Access rules are part of the scope. We agree on the sources and permissions with you, then test them before launch."
+        },
+        {
+          "q": "Does it show where an answer comes from?",
+          "a": "Yes, that is how we design it: an answer points to its source, and a question without a source goes to a person."
+        }
+      ]
+    }
+  },
+  "implementation": {
+    "h1": "AI Implementation & Integration",
+    "sub": "AI automation services for teams that want results without building an AI department. We plan, configure, integrate and manage AI agents around the way you already work.",
+    "scopeTitle": "What we take care of",
+    "scope": [
+      {
+        "t": "AI consulting",
+        "d": "Choose the workflow worth automating first, and the ones to leave alone."
+      },
+      {
+        "t": "Configuration and integration",
+        "d": "Set up the agent around your procedures and connect the agreed tools."
+      },
+      {
+        "t": "Training",
+        "d": "Show your team how to review, correct and approve the work."
+      },
+      {
+        "t": "Monitoring and optimization",
+        "d": "Check the results after launch and adjust as your work changes."
+      }
+    ],
+    "ask": "Ask about {name}",
+    "roles": {
+      "ai_employee": {
+        "d": "One AI employee, set up around one role in your business and managed by Maleo. It follows your procedures and has only the access it needs.",
+        "items": [
+          "Role, procedures and limits written down with you",
+          "Access to agreed tools and data only",
+          "Regular review of its work"
+        ]
+      },
+      "ai_sales_agent": {
+        "d": "For teams that lose track of inbound enquiries. The agent supports your salespeople. It does not replace the conversation.",
+        "items": [
+          "AI lead qualification for inbound enquiries",
+          "Follow-up drafts for your team to approve",
+          "CRM handoff and follow-up tasks"
+        ]
+      },
+      "ai_hr": {
+        "d": "Preparation work for HR teams. The AI summarises and drafts, and people decide.",
+        "items": [
+          "Summaries of applications and requests for human review",
+          "Drafts of routine HR documents",
+          "No automated hiring or employment decisions"
+        ]
+      }
+    },
+    "customTitle": "Custom AI development",
+    "customBody": "Some projects need more than an agent. We also build custom AI applications and machine learning solutions.",
+    "seeDemo": "See a demo of this role"
+  },
+  "inquiry": {
+    "title": "Discuss Your Project",
+    "subtitle": "Tell us what you need. It takes about a minute.",
+    "close": "Close",
+    "interest": "Which product or service are you interested in?",
+    "interestPlaceholder": "Choose one",
+    "name": "Full name",
+    "company": "Company name",
+    "email": "Business email",
+    "emailHint": "We will reply to this address.",
+    "emailError": "Please use your business email, for example name@yourcompany.com.",
+    "phone": "Phone / WhatsApp",
+    "optional": "optional",
+    "phoneError": "Enter a valid number, or leave it empty.",
+    "phoneNeeded": "Add your number so we can reach you there.",
+    "countrySearch": "Select a country",
+    "goal": "What would you like to achieve?",
+    "goalHint": "One or two sentences is enough.",
+    "goalPlaceholder": "For example: answer website enquiries faster and stop losing follow-ups.",
+    "timeline": "When do you plan to start?",
+    "timelines": {
+      "immediately": "Immediately",
+      "within_30_days": "Within 30 days",
+      "within_3_months": "Within 3 months",
+      "exploring": "Just exploring"
+    },
+    "contact": "How should we contact you?",
+    "contactEmail": "Email",
+    "contactPhone": "Phone / WhatsApp",
+    "phoneConsent": "You may contact me on this number about this request only.",
+    "marketing": "Send me occasional news from Maleo AI. (optional)",
+    "submit": "Submit Project Inquiry",
+    "submitting": "Sending...",
+    "slow": "Still sending. Please keep this page open.",
+    "error": "Your inquiry was not sent. Your answers are still here, so please try again. You can also email connect@maleoai.com.",
+    "successEmail": "Thanks! We’ll follow up about your project by email.",
+    "successPhone": "Thanks! We’ll follow up about your project by phone or WhatsApp.",
+    "privacy": "We use these details to answer your request. Read our <link>Privacy Policy</link>."
   }
 }

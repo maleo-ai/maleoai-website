@@ -21,6 +21,12 @@ export function generateStaticParams() {
 
 export const dynamic = 'force-static';
 
+// Previews and local copies stay out of search results. Pages set their own title and description.
+export const metadata =
+  process.env.VERCEL_ENV === 'preview' || process.env.NODE_ENV === 'development'
+    ? { robots: { index: false, follow: false } }
+    : {};
+
 export default async function LocaleLayout({ children, params }) {
   const locale = (await params).locale;
 

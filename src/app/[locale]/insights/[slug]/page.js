@@ -1,4 +1,5 @@
 import { getAllPosts, getPostBySlug } from "@/lib/posts";
+import { SITE_URL } from "@/lib/seo-utils";
 import BlogDetailClient from "./BlogDetailClient";
 
 // Revalidate every 60 seconds to show updated content quickly
@@ -15,7 +16,7 @@ export async function generateMetadata({ params }) {
   }
 
   return {
-    metadataBase: new URL("https://maleo.ai"),
+    metadataBase: new URL(SITE_URL),
     title: post.seoTitle || post.title,
     description: post.metaDescription || post.excerpt,
     keywords: post.tags,
@@ -38,7 +39,7 @@ export async function generateMetadata({ params }) {
       description: post.metaDescription || post.excerpt,
       images: [post.featuredImage],
     },
-    alternates: { canonical: `/insights/${post.slug}` },
+    alternates: { canonical: `/${locale}/insights/${post.slug}/` },
   };
 }
 

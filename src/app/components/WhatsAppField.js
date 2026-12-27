@@ -1,6 +1,7 @@
 'use client';
 
-import { useImperativeHandle, useRef } from 'react';
+import { useId, useImperativeHandle, useRef, useState } from 'react';
+import { useTranslations } from 'next-intl';
 import IntlTelInput, { intlTelInput } from '@intl-tel-input/react';
 import 'intl-tel-input/styles';
 
@@ -18,32 +19,40 @@ const detectCountry = async () => {
 const loadUtils = () => import('intl-tel-input/utils');
 
 // ref.read() returns the number with its country code, '' when empty, or null after showing that it is not valid.
-export default function WhatsAppField({ ref }) {
+// popupParent is the open <dialog>, if any: a country list outside it cannot be clicked.
+export default function WhatsAppField({ ref, required = false, popupParent = null }) {
+  const t = useTranslations('inquiry');
+  const id = useId();
   const phoneRef = useRef(null);
+  const [error, setError] = useState('');
+
+  const showError = (message) => {
+    setError(message);
+    phoneRef.current.getInput().focus();
+    return null;
+  };
 
   useImperativeHandle(ref, () => ({
     read() {
       const phone = phoneRef.current.getInstance();
       const input = phoneRef.current.getInput();
       const typed = input.value.trim();
-      if (!typed) return '';
+      if (!typed) return required ? showError(t('phoneNeeded')) : '';
       // The number checker loads separately; without it, send what was typed rather than block the form.
       if (!intlTelInput.utils) {
         return typed.startsWith('+') ? typed : `+${phone.getSelectedCountry()?.dialCode ?? ''} ${typed}`;
       }
       if (phone.isValidNumber()) return phone.getNumber();
-      input.setCustomValidity('Enter a valid WhatsApp number, or leave it empty.');
-      input.reportValidity();
-      return null;
+      return showError(t(required ? 'phoneNeeded' : 'phoneError'));
     },
   }));
 
-  const clearError = () => phoneRef.current?.getInput()?.setCustomValidity('');
+  const clearError = () => setError('');
 
   // Typing "+" opens the country search. When a whole number follows, move it back into the field.
   const prepareCountrySearch = () => {
-    const search = document.querySelector('.iti__search-input');
-    search.closest('[role="dialog"]').setAttribute('aria-label', 'Select a country');
+    const search = (popupParent ?? document).querySelector('.iti__search-input');
+    search.closest('[role="dialog"]').setAttribute('aria-label', t('countrySearch'));
     search.oninput = () => {
       if (!/^\+[\d\s-]{8,}$/.test(search.value)) return;
       const phone = phoneRef.current.getInstance();
@@ -55,25 +64,28 @@ export default function WhatsAppField({ ref }) {
 
   return (
     <div>
-      <label htmlFor="lead-whatsapp" className="block text-sm font-medium text-slate-700 mb-2">
-        WhatsApp Number (Optional)
+      <label htmlFor={id} className="mb-1.5 block text-sm font-semibold text-slate-800">
+        {t('phone')} {!required && <span className="font-normal text-slate-600">({t('optional')})</span>}
       </label>
       <IntlTelInput
         ref={phoneRef}
         initialCountryLookup={detectCountry}
         loadUtils={loadUtils}
+        fullscreenParent={popupParent}
         containerClass="w-full"
         onChangeNumber={clearError}
         onChangeCountry={clearError}
         onOpenCountrySelector={prepareCountrySearch}
         inputProps={{
-          id: 'lead-whatsapp',
+          id,
+          'aria-invalid': Boolean(error),
+          'aria-describedby': error ? `${id}-error` : undefined,
           name: 'whatsapp',
           autoComplete: 'tel',
-          className:
-            'w-full px-4 py-3 rounded-lg border border-slate-200 focus:border-orange-500 focus:ring-2 focus:ring-orange-200 transition-all',
+          className: 'field',
         }}
       />
+      {error && <p id={`${id}-error`} className="mt-1.5 text-sm text-red-700">{error}</p>}
     </div>
   );
 }

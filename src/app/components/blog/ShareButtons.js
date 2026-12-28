@@ -1,11 +1,14 @@
 "use client";
 
+import { useState } from "react";
 import Link from "next/link";
 import { useTranslations } from "next-intl";
+import { trackCTA } from "@/lib/analytics";
 import { SITE_URL } from "@/lib/seo-utils";
 
 export default function ShareButtons({ url, title }) {
-  const t = useTranslations('insights');
+  const t = useTranslations('shareButtons');
+  const [copied, setCopied] = useState(false);
   const shareUrl = typeof window !== 'undefined' 
     ? `${window.location.origin}${url}`
     : `${SITE_URL}${url}`;
@@ -59,7 +62,7 @@ export default function ShareButtons({ url, title }) {
   const copyToClipboard = async () => {
     try {
       await navigator.clipboard.writeText(shareUrl);
-      alert(t('linkCopied'));
+      setCopied(true);
     } catch (err) {
       console.error("Failed to copy:", err);
     }
@@ -67,7 +70,7 @@ export default function ShareButtons({ url, title }) {
 
   return (
     <div className="flex flex-wrap items-center gap-3 mt-10 pt-10 border-t border-slate-200">
-      <span className="text-sm font-semibold text-slate-700">{t('share')}</span>
+      <span className="text-sm font-semibold text-slate-700">{t('title')}</span>
       
       {shareLinks.map((link) => (
         <Link
@@ -81,7 +84,8 @@ export default function ShareButtons({ url, title }) {
             text-slate-500 transition-all duration-300
             ${link.color}
           `}
-          aria-label={`Share on ${link.name}`}
+          aria-label={t('shareOn', { platform: link.name })}
+          onClick={link.name === 'WhatsApp' ? () => trackCTA('whatsapp', 'article_share') : undefined}
         >
           {link.icon}
         </Link>
@@ -93,12 +97,13 @@ export default function ShareButtons({ url, title }) {
           flex items-center justify-center
           text-slate-500 hover:bg-slate-900 hover:text-white 
           hover:border-slate-900 transition-all duration-300"
-        aria-label="Copy link"
+        aria-label={t('copyLink')}
       >
         <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
           <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
         </svg>
       </button>
+      <span role="status" className="text-sm font-semibold text-slate-700">{copied && t('copied')}</span>
     </div>
   );
 }

@@ -1,5 +1,7 @@
+import { setRequestLocale } from "next-intl/server";
 import { getAllPosts, getPostBySlug } from "@/lib/posts";
 import { SITE_URL } from "@/lib/seo-utils";
+import { articleAlternates } from "@/lib/site";
 import BlogDetailClient from "./BlogDetailClient";
 
 // Revalidate every 60 seconds to show updated content quickly
@@ -25,7 +27,7 @@ export async function generateMetadata({ params }) {
       title: post.seoTitle || post.title,
       description: post.metaDescription || post.excerpt,
       type: "article",
-      locale: locale === "id" ? "id_ID" : "en_US",
+      locale: post.language === "id" ? "id_ID" : "en_US",
       publishedTime: post.publishDate,
       modifiedTime: post.updatedDate || post.publishDate,
       authors: [post.author.name],
@@ -39,16 +41,17 @@ export async function generateMetadata({ params }) {
       description: post.metaDescription || post.excerpt,
       images: [post.featuredImage],
     },
-    alternates: { canonical: `/${locale}/insights/${post.slug}/` },
+    alternates: articleAlternates(post),
   };
 }
 
 export default async function BlogDetailPage({ params }) {
-  const { slug } = await params;
+  const { locale, slug } = await params;
+  setRequestLocale(locale);
   const post = await getPostBySlug(slug);
   const allPosts = await getAllPosts();
   const relatedPosts = allPosts
-    .filter((p) => p.category === post?.category && p.id !== post?.id)
+    .filter((p) => p.language === post?.language && p.category === post?.category && p.id !== post?.id)
     .slice(0, 3);
 
   return <BlogDetailClient post={post} relatedPosts={relatedPosts} />;

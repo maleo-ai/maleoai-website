@@ -1,11 +1,12 @@
 import { setRequestLocale } from 'next-intl/server';
+import { languageAlternates, localizedUrl } from '@/lib/site';
 
 // Kept here, not in messages/*.json, because those are sent to the browser on every page.
 const policy = {
   id: {
     title: 'Kebijakan Privasi',
     description: 'Data apa yang dikumpulkan Maleo AI, untuk apa, berapa lama disimpan, dan hak Anda.',
-    effective: 'Berlaku sejak 17 Desember 2026',
+    effective: 'Berlaku sejak 28 Desember 2026',
     sections: [
       {
         title: 'Siapa kami',
@@ -15,7 +16,7 @@ const policy = {
         title: 'Data yang kami kumpulkan',
         items: [
           ['Dari formulir:', 'nama, email bisnis, perusahaan, nomor telepon atau WhatsApp jika Anda mengisinya, produk atau layanan yang Anda minati, apa yang ingin Anda capai, rencana waktu mulai, cara Anda ingin dihubungi, pilihan menerima kabar dari kami, serta halaman tempat Anda mengirimnya dan halaman sebelumnya. Kode negara nomor WhatsApp diisi otomatis dari perkiraan negara Anda, yang tidak kami simpan.'],
-          ['Dari kunjungan, hanya jika Anda menerima cookie:', 'halaman yang dibuka, klik, scroll, jenis perangkat, perkiraan lokasi, dan rekaman tampilan halaman. Isi formulir disamarkan di rekaman.'],
+          ['Dari kunjungan, hanya jika Anda menerima cookie:', 'halaman yang dibuka, bahasa yang dipilih, halaman atau kampanye asal Anda, klik, scroll, produk dan rencana waktu mulai yang dipilih di formulir, jenis perangkat, perkiraan lokasi, dan rekaman tampilan halaman. Isi formulir disamarkan di rekaman.'],
         ],
       },
       {
@@ -43,7 +44,7 @@ const policy = {
   en: {
     title: 'Privacy Policy',
     description: 'What data Maleo AI collects, why, how long we keep it, and your rights.',
-    effective: 'Effective from 17 December 2026',
+    effective: 'Effective from 28 December 2026',
     sections: [
       {
         title: 'Who we are',
@@ -53,7 +54,7 @@ const policy = {
         title: 'What we collect',
         items: [
           ['From our form:', 'name, business email, company, phone or WhatsApp number if you give it, the product or service you are interested in, what you would like to achieve, when you plan to start, how you want to be contacted, whether you want news from us, and the page you sent it from and the page before it. The WhatsApp country code is filled in from your approximate country, which we do not store.'],
-          ['From your visit, only if you accept cookies:', 'pages opened, clicks, scrolling, device type, approximate location, and a recording of how the page was used. Form text is masked in recordings.'],
+          ['From your visit, only if you accept cookies:', 'pages opened, the language you choose, the page or campaign you came from, clicks, scrolling, the product and start time chosen in our form, device type, approximate location, and a recording of how the page was used. Form text is masked in recordings.'],
         ],
       },
       {
@@ -81,8 +82,13 @@ const policy = {
 };
 
 export async function generateMetadata({ params }) {
-  const { title, description } = policy[(await params).locale] ?? policy.en;
-  return { title: `${title} | Maleo AI`, description };
+  const { locale } = await params;
+  const { title, description } = policy[locale] ?? policy.en;
+  return {
+    title: `${title} | Maleo AI`,
+    description,
+    alternates: { canonical: localizedUrl(locale, '/privacy/'), languages: languageAlternates('/privacy/') },
+  };
 }
 
 export default async function PrivacyPage({ params }) {

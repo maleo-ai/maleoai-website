@@ -6,12 +6,14 @@ import { usePathname } from "next/navigation";
 import { useTranslations, useLocale } from "next-intl";
 import { useState, useEffect, useRef } from "react";
 import { ChevronDown, Menu, X } from "lucide-react";
+import { capture, trackEvent } from "@/lib/analytics";
+import { languagePath } from "@/lib/languages";
 import { PRODUCTS, SERVICES, offeringHref } from "@/lib/offerings";
 import BookDemo from "./BookDemo";
 
 const LANGUAGES = [
   { code: 'en', flag: '🇬🇧', name: 'English' },
-  { code: 'id', flag: '🇮🇩', name: 'Bahasa' },
+  { code: 'id', flag: '🇮🇩', name: 'Bahasa Indonesia' },
 ];
 
 // Pages that open with a dark hero, where the bar starts transparent
@@ -73,7 +75,20 @@ const Navbar = () => {
     setIsMobileMenuOpen(false);
   };
 
-  const languageUrl = (code) => pathname.replace(/^\/(en|id)(?=\/|$)/, `/${code}`);
+  // The menus only open in the browser, so window is there. Campaign tags and the open section come along.
+  const languageLink = (code, placement) => ({
+    href: languagePath(pathname, code) + window.location.search + window.location.hash,
+    hrefLang: code,
+    lang: code,
+    'aria-current': code === locale ? 'true' : undefined,
+    onClick: () => {
+      closeMenus();
+      if (code === locale) return;
+      const change = { from: locale, to: code, placement };
+      trackEvent('language_switch', change);
+      capture('language_switch', change);
+    },
+  });
   const page = (path) => `/${locale}${path}`;
   const isActive = (path) => !path.includes('#') && pathname.startsWith(page(path).replace(/\/$/, ''));
 
@@ -148,9 +163,9 @@ const Navbar = () => {
                 {chevron('language')}
               </button>
               {open === 'language' && (
-                <div className="absolute right-0 top-full mt-3 w-40 overflow-hidden rounded-xl border border-slate-200 bg-white p-1.5 shadow-xl">
+                <div className="absolute right-0 top-full mt-3 w-56 overflow-hidden rounded-xl border border-slate-200 bg-white p-1.5 shadow-xl">
                   {LANGUAGES.map(({ code, flag, name }) => (
-                    <Link key={code} href={languageUrl(code)} hrefLang={code} onClick={closeMenus} className={`flex items-center gap-3 rounded-lg px-3 py-2.5 font-medium text-slate-900 hover:bg-slate-100 ${code === locale ? 'bg-orange-50' : ''}`}>
+                    <Link key={code} {...languageLink(code, 'navbar')} className={`flex items-center gap-3 rounded-lg px-3 py-2.5 font-medium text-slate-900 hover:bg-slate-100 ${code === locale ? 'bg-orange-50' : ''}`}>
                       <span aria-hidden="true">{flag}</span>{name}
                     </Link>
                   ))}
@@ -207,7 +222,7 @@ const Navbar = () => {
             <div className="flex-none space-y-3 border-t border-slate-200 p-4">
               <div className="grid grid-cols-2 gap-2">
                 {LANGUAGES.map(({ code, flag, name }) => (
-                  <Link key={code} href={languageUrl(code)} hrefLang={code} onClick={closeMenus} className={`flex items-center justify-center gap-2 rounded-xl py-2.5 font-semibold ${code === locale ? 'bg-slate-900 text-white' : 'bg-slate-100 text-slate-800'}`}>
+                  <Link key={code} {...languageLink(code, 'mobile_menu')} className={`flex items-center justify-center gap-1.5 whitespace-nowrap rounded-xl px-1 py-2.5 text-[13px] font-semibold ${code === locale ? 'bg-slate-900 text-white' : 'bg-slate-100 text-slate-800'}`}>
                     <span aria-hidden="true">{flag}</span>{name}
                   </Link>
                 ))}

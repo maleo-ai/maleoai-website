@@ -7,6 +7,8 @@ const intlMiddleware = createMiddleware({
   locales: ['en', 'id'],
   defaultLocale: 'en',
   localePrefix: 'always',
+  localeDetection: false, // English is the default; visitors choose, we never guess from their browser
+  alternateLinks: false, // hreflang is in each page's metadata, which knows which translations exist
 });
 
 export async function middleware(request: NextRequest) {

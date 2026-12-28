@@ -514,7 +514,10 @@
     "item4Overview": "A specialized AI system that consolidates sensor, production, and logistics data into actionable insights. Reduce downtime, optimize maintenance cycles, and make faster, data driven decisions across the supply chain.",
     "item5Title": "AI Assistant for Legal Documents",
     "item5Subtitle": "Smart Review and Compliance",
-    "item5Overview": "An AI-powered assistant that reviews, summarizes, and cross checks legal or contract documents to accelerate due diligence and compliance reviews. Cut review time by 50%, minimize human error, and maintain audit ready compliance across all legal documentation."
+    "item5Overview": "An AI-powered assistant that reviews, summarizes, and cross checks legal or contract documents to accelerate due diligence and compliance reviews. Your team reviews faster and keeps the final decision on every document.",
+    "demo": "Product Demo",
+    "different": "What Makes It Different",
+    "more": "More From Our Work"
   },
   "footer": {
     "description": "AI technology and consulting company. We build and manage AI agents and workflow automation for growing businesses worldwide.",
@@ -566,7 +569,12 @@
       "business-strategy": "Business Strategy",
       "technology": "Technology",
       "case-studies": "Case Studies"
-    }
+    },
+    "tag": "Blog & Resources",
+    "back": "Back to Insights",
+    "categoryTitle": "{category} Articles",
+    "categoryDescription": "Articles about {category} from the Maleo AI team.",
+    "categoryCount": "{count, plural, one {# article} other {# articles}} in this category"
   },
   "blog": {
     "title": "Insights",
@@ -656,6 +664,14 @@
     "about": {
       "title": "About Maleo AI",
       "description": "Meet the team behind Maleo AI, an AI technology and consulting company."
+    },
+    "insights": {
+      "title": "Insights on AI Agents & Business Automation | Maleo AI",
+      "description": "Articles from the Maleo AI team about AI agents, automation and digital transformation for businesses."
+    },
+    "portfolio": {
+      "title": "Portfolio: AI Solutions We Have Built | Maleo AI",
+      "description": "AI solutions built by Maleo AI, from field supervision and customer service chatbots to deepfake detection, business data and legal document review."
     }
   },
   "cta": {
@@ -1446,5 +1462,17 @@
     "successEmail": "Thanks! We’ll follow up about your project by email.",
     "successPhone": "Thanks! We’ll follow up about your project by phone or WhatsApp.",
     "privacy": "We use these details to answer your request. Read our <link>Privacy Policy</link>."
+  },
+  "logos": {
+    "title": "Clients & technology partners",
+    "pause": "Pause the logos",
+    "play": "Play the logos",
+    "countries": {
+      "us": "United States",
+      "au": "Australia",
+      "ae": "United Arab Emirates",
+      "cn": "China",
+      "th": "Thailand"
+    }
   }
 }

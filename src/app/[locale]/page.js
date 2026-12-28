@@ -4,9 +4,11 @@ import { ArrowRight, Check, UserRound } from 'lucide-react';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 import BookDemo from '@/app/components/BookDemo';
 import InquiryButton from '@/app/components/InquiryButton';
+import TrackedLink from '@/app/components/TrackedLink';
 import DemoPlayer from '@/app/components/demo/DemoPlayer';
 import RoleDemos from '@/app/components/demo/RoleDemos';
 import { Approve } from '@/app/components/demo/Scene';
+import LogoStrip from '@/app/components/marketing/LogoStrip';
 import { Faq, FinalCta, Heading, Trace } from '@/app/components/marketing/Sections';
 import { PRODUCTS, SERVICES, TALENT_URL, offeringHref } from '@/lib/offerings';
 import { generateOrganizationSchema } from '@/lib/seo-utils';
@@ -15,15 +17,6 @@ import { jsonLd, pageMetadata } from '@/lib/site';
 export async function generateMetadata({ params }) {
   return pageMetadata((await params).locale, '/', 'home');
 }
-
-const CLIENTS = [
-  ['Cork Protocol', 'Cork.jpeg'],
-  ['MapTrack', 'MapTrack.jpeg'],
-  ['Syncorp AI', 'Syncorp.svg'],
-  ['Training Notebook', 'TTN.svg'],
-  ['WangDataMarket', 'WangDataMarket.svg'],
-  ['Atumcell', 'Atumcell.png'],
-];
 
 // Which step of each product's flow is done by a person
 const HUMAN_STEP = { chat_assistly: 2, orchestrator: 2 };
@@ -221,13 +214,6 @@ export default async function Home({ params }) {
       <section id="proof" className="bg-white py-20 md:py-28">
         <div className="section-container">
           <Heading title={t('proof.title')} subtitle={t('proof.subtitle')} />
-          <ul className="mb-14 grid grid-cols-2 items-center gap-x-8 gap-y-6 sm:grid-cols-3 lg:grid-cols-6">
-            {CLIENTS.map(([client, file]) => (
-              <li key={client} className="relative h-16">
-                <Image src={`/assets/companies/${file}`} alt={client} fill sizes="200px" className="object-contain" />
-              </li>
-            ))}
-          </ul>
           <div className="grid gap-5 lg:grid-cols-2">
             {t.raw('proof.quotes').map((quote, index) => (
               <figure key={quote.name} className="flex flex-col rounded-3xl bg-slate-50 p-6 sm:p-10">
@@ -251,6 +237,7 @@ export default async function Home({ params }) {
             {t('proof.portfolio')}<ArrowRight className="h-4 w-4" aria-hidden="true" />
           </Link>
         </div>
+        <LogoStrip />
       </section>
 
       <section id="services" className="bg-slate-50 py-20 md:py-28">
@@ -288,7 +275,7 @@ export default async function Home({ params }) {
               <ul className="mb-8 mt-5 flex flex-wrap gap-2">
                 {t.raw('partners.talent.roles').map((role) => <li key={role} className="rounded-full bg-slate-100 px-3.5 py-1.5 text-sm font-medium text-slate-800">{role}</li>)}
               </ul>
-              <a href={TALENT_URL} target="_blank" rel="noopener noreferrer" className="btn-ink mt-auto">{t('partners.talent.cta')}</a>
+              <TrackedLink cta="partnership_apply" location="partners" href={TALENT_URL} className="btn-ink mt-auto">{t('partners.talent.cta')}</TrackedLink>
             </article>
           </div>
         </div>

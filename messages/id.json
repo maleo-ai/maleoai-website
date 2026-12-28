@@ -514,7 +514,10 @@
     "item4Overview": "Sistem AI khusus yang mengkonsolidasikan data sensor, produksi, dan logistik menjadi wawasan yang dapat ditindaklanjuti. Kurangi downtime, optimalkan siklus pemeliharaan, dan buat keputusan lebih cepat berbasis data di seluruh rantai pasokan.",
     "item5Title": "Asisten AI untuk Dokumen Hukum",
     "item5Subtitle": "Tinjauan Cerdas dan Kepatuhan",
-    "item5Overview": "Asisten bertenaga AI yang meninjau, meringkas, dan memeriksa dokumen hukum atau kontrak untuk mempercepat due diligence dan tinjauan kepatuhan. Kurangi waktu tinjauan sebesar 50%, minimalisir kesalahan manusia, dan pertahankan kepatuhan siap-audit di semua dokumentasi hukum."
+    "item5Overview": "Asisten bertenaga AI yang meninjau, meringkas, dan memeriksa dokumen hukum atau kontrak untuk mempercepat due diligence dan tinjauan kepatuhan. Tim Anda meninjau lebih cepat dan tetap memegang keputusan akhir di setiap dokumen.",
+    "demo": "Demo Produk",
+    "different": "Apa yang Membuatnya Berbeda",
+    "more": "Karya Kami Lainnya"
   },
   "footer": {
     "description": "Perusahaan teknologi dan konsultasi AI. Kami membangun dan mengelola AI agent serta otomasi workflow untuk bisnis yang sedang tumbuh di seluruh dunia.",
@@ -566,7 +569,12 @@
       "business-strategy": "Strategi Bisnis",
       "technology": "Teknologi",
       "case-studies": "Studi Kasus"
-    }
+    },
+    "tag": "Blog & Referensi",
+    "back": "Kembali ke Wawasan",
+    "categoryTitle": "Artikel {category}",
+    "categoryDescription": "Artikel tentang {category} dari tim Maleo AI.",
+    "categoryCount": "{count} artikel di kategori ini"
   },
   "blog": {
     "title": "Wawasan",
@@ -656,6 +664,14 @@
     "about": {
       "title": "Tentang Maleo AI",
       "description": "Kenali tim di balik Maleo AI, perusahaan teknologi dan konsultasi AI."
+    },
+    "insights": {
+      "title": "Wawasan AI Agent & Otomasi Bisnis | Maleo AI",
+      "description": "Artikel dari tim Maleo AI tentang AI agent, otomasi, dan transformasi digital untuk bisnis."
+    },
+    "portfolio": {
+      "title": "Portofolio: Solusi AI yang Kami Bangun | Maleo AI",
+      "description": "Solusi AI buatan Maleo AI, dari pengawasan lapangan dan chatbot layanan pelanggan sampai deteksi deepfake, data bisnis, dan pemeriksaan dokumen hukum."
     }
   },
   "cta": {
@@ -1446,5 +1462,17 @@
     "successEmail": "Terima kasih! Kami akan menindaklanjuti proyek Anda lewat email.",
     "successPhone": "Terima kasih! Kami akan menindaklanjuti proyek Anda lewat telepon atau WhatsApp.",
     "privacy": "Data ini kami pakai untuk menjawab permintaan Anda. Baca <link>Kebijakan Privasi</link> kami."
+  },
+  "logos": {
+    "title": "Klien & partner teknologi",
+    "pause": "Jeda logo",
+    "play": "Jalankan logo",
+    "countries": {
+      "us": "Amerika Serikat",
+      "au": "Australia",
+      "ae": "Uni Emirat Arab",
+      "cn": "Tiongkok",
+      "th": "Thailand"
+    }
   }
 }

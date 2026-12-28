@@ -4,12 +4,12 @@ import { useEffect, useId, useRef, useState } from 'react';
 import Link from 'next/link';
 import { useLocale, useTranslations } from 'next-intl';
 import { CircleCheck, LoaderCircle } from 'lucide-react';
-import { trackEvent } from '@/lib/analytics';
+import { capture, trackEvent } from '@/lib/analytics';
 import { isBusinessEmail } from '@/lib/inquiry';
 import { PRODUCTS, SERVICES, TIMELINES } from '@/lib/offerings';
 import WhatsAppField from './WhatsAppField';
 
-export default function InquiryForm({ interest = '', popupParent, onSent }) {
+export default function InquiryForm({ interest = '', location = 'contact_page', popupParent, onSent }) {
   const t = useTranslations('inquiry');
   const tOffer = useTranslations('offerings');
   const locale = useLocale();
@@ -45,6 +45,7 @@ export default function InquiryForm({ interest = '', popupParent, onSent }) {
     setStatus('sending');
     // Only the chosen options go to analytics, never what the visitor typed
     const choices = { form_type: 'project_inquiry', interest: answers.interest, timeline: answers.timeline };
+    const inquiry = { product: answers.interest, timeline: answers.timeline, placement: location };
     try {
       const response = await fetch('/api/leads/', {
         method: 'POST',
@@ -62,10 +63,12 @@ export default function InquiryForm({ interest = '', popupParent, onSent }) {
       });
       if (!response.ok) throw new Error(`HTTP ${response.status}`);
       trackEvent('form_submit_success', choices);
+      capture('project_inquiry_submitted', inquiry);
       setStatus('sent');
       onSent?.();
     } catch {
       trackEvent('form_submit_error', choices);
+      capture('project_inquiry_failed', inquiry);
       setStatus('failed');
     }
   };

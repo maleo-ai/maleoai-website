@@ -27,7 +27,7 @@ export default function InquiryButton({ interest = '', location, className = 'bt
   }, [dialog]);
 
   const open = () => {
-    trackCTA('discuss_project', location, interest);
+    trackCTA('discuss_project', location, { product: interest });
     if (dialog) show(dialog);
     else setMounted(true);
   };
@@ -64,7 +64,7 @@ export default function InquiryButton({ interest = '', location, className = 'bt
               </button>
             </div>
             <div className="px-5 py-6 sm:px-8">
-              {dialog && <InquiryForm key={formKey} interest={interest} popupParent={dialog} onSent={() => { sentRef.current = true; }} />}
+              {dialog && <InquiryForm key={formKey} interest={interest} location={location} popupParent={dialog} onSent={() => { sentRef.current = true; }} />}
             </div>
           </div>
         </dialog>

@@ -1,12 +1,15 @@
 "use client";
 
 import Link from "next/link";
+import { useLocale, useTranslations } from "next-intl";
 import { SITE_URL } from "@/lib/seo-utils";
 
 export default function Breadcrumbs({ items = [] }) {
+  const t = useTranslations('nav');
+  const locale = useLocale();
   const breadcrumbItems = [
-    { name: "Home", url: "/" },
-    { name: "Insights", url: "/insights" },
+    { name: t('home'), url: `/${locale}/` },
+    { name: t('insights'), url: `/${locale}/insights/` },
     ...items
   ];
 

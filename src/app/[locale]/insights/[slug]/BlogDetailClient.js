@@ -29,11 +29,11 @@ export default function BlogDetailClient({ post, relatedPosts }) {
   const breadcrumbSchema = generateBreadcrumbSchema([
     {
       name: post.category,
-      url: `/${locale}/insights/category/${post.category
+      url: `/${post.language}/insights/category/${post.category
         .toLowerCase()
         .replace(/\s+/g, "-")}`,
     },
-    { name: post.title, url: `/${locale}/insights/${post.slug}` },
+    { name: post.title, url: `/${post.language}/insights/${post.slug}/` },
   ]);
 
   return (
@@ -47,13 +47,13 @@ export default function BlogDetailClient({ post, relatedPosts }) {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
       />
 
-      <main className="min-h-screen bg-white">
+      <main lang={post.language} className="min-h-screen bg-white">
         {/* Article Header */}
         <header className="pt-32 pb-12 bg-slate-50">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="max-w-4xl">
               <Link
-                href={`/${locale}/insights/category/${post.category
+                href={`/${post.language}/insights/category/${post.category
                   .toLowerCase()
                   .replace(/\s+/g, "-")}`}
                 className="inline-block px-4 py-1.5 bg-orange-100 text-orange-700 text-sm font-semibold rounded-full mb-6 hover:bg-orange-200 transition-colors"
@@ -106,7 +106,7 @@ export default function BlogDetailClient({ post, relatedPosts }) {
                         d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"
                       />
                     </svg>
-                    {formatDate(post.publishDate)}
+                    {formatDate(post.publishDate, locale)}
                   </time>
                   <span className="flex items-center gap-2">
                     <svg
@@ -166,7 +166,7 @@ export default function BlogDetailClient({ post, relatedPosts }) {
 
                   {/* Share Buttons */}
                   <ShareButtons
-                    url={`/insights/${post.slug}`}
+                    url={`/${post.language}/insights/${post.slug}/`}
                     title={post.title}
                   />
 

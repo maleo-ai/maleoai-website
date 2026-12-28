@@ -3,6 +3,26 @@
 
 export const GA_TRACKING_ID = process.env.NEXT_PUBLIC_GA_ID;
 
+// PostHog, once src/lib/consent.js has started it. The event map is in docs/analytics.md.
+let posthog = null;
+// Clicks made after consent while PostHog is still loading; null means nothing is kept.
+let waiting = null;
+export const holdEvents = (hold) => {
+  waiting = hold ? waiting || [] : null;
+};
+export const connectPostHog = (client) => {
+  posthog = client;
+  waiting?.forEach((args) => client.capture(...args));
+  waiting = null;
+};
+
+// Only fixed choices such as a product or a button place go in, never what a visitor typed.
+// Sent at once: most of these links open a new tab, and PostHog's 3 second batch timer stalls in the tab left behind.
+export const capture = (event, properties) => {
+  if (posthog) posthog.capture(event, properties, { send_instantly: true });
+  else waiting?.push([event, properties, { send_instantly: true, timestamp: new Date() }]);
+};
+
 // Initialize Google Analytics
 export const initGA = () => {
   if (typeof window === 'undefined') return;
@@ -74,13 +94,14 @@ export const trackFormInteraction = (formName, interaction, data = {}) => {
   });
 };
 
-// Track CTA clicks
-export const trackCTA = (ctaName, location, destination = '') => {
+// Track CTA clicks: "cta_click" in Google Analytics, "<name>_click" in PostHog
+export const trackCTA = (ctaName, location, { destination, product } = {}) => {
   trackEvent('cta_click', {
     cta_name: ctaName,
     location: location,
-    destination: destination,
+    destination: destination || product || '',
   });
+  capture(`${ctaName}_click`, { placement: location, product: product || undefined });
 };
 
 // Track service interest

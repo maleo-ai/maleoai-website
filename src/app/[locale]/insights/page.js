@@ -1,22 +1,25 @@
 import Link from "next/link";
 import Image from "next/image";
 import { getTranslations, setRequestLocale } from "next-intl/server";
-import { getAllPosts, getFeaturedPosts, getAllCategories, formatDate } from "@/lib/posts";
+import { getAllPosts, formatDate } from "@/lib/posts";
 import { generateOrganizationSchema } from "@/lib/seo-utils";
+import { pageMetadata } from "@/lib/site";
 
 // Revalidate every 60 seconds to show new posts quickly
 export const revalidate = 60;
+
+export async function generateMetadata({ params }) {
+  return pageMetadata((await params).locale, '/insights/', 'insights');
+}
 
 export default async function InsightsPage({ params }) {
   const { locale } = await params;
   setRequestLocale(locale);
   const t = await getTranslations('insights');
 
-  const [posts, featuredPosts, categories] = await Promise.all([
-    getAllPosts(),
-    getFeaturedPosts(),
-    getAllCategories(),
-  ]);
+  const posts = (await getAllPosts()).filter((post) => post.language === locale);
+  const featuredPosts = posts.filter((post) => post.featured);
+  const categories = [...new Set(posts.map((post) => post.category).filter(Boolean))];
 
   const organizationSchema = generateOrganizationSchema();
 
@@ -33,7 +36,7 @@ export default async function InsightsPage({ params }) {
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="max-w-3xl">
               <span className="inline-block px-4 py-1.5 bg-orange-100 text-orange-700 text-sm font-semibold rounded-full mb-4">
-                Blog & Resources
+                {t('tag')}
               </span>
               <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-slate-900 mb-4">
                 {t('title')}
@@ -86,7 +89,7 @@ export default async function InsightsPage({ params }) {
                         <p className="text-slate-600 mb-4 line-clamp-2">{post.excerpt}</p>
                         <div className="flex items-center justify-between text-sm">
                           <div className="flex items-center gap-3 text-slate-500">
-                            <span>{formatDate(post.publishDate)}</span>
+                            <span>{formatDate(post.publishDate, locale)}</span>
                             <span>•</span>
                             <span>{post.readTime} {t('readTime')}</span>
                           </div>
@@ -111,7 +114,7 @@ export default async function InsightsPage({ params }) {
                 href={`/${locale}/insights`}
                 className="px-5 py-2.5 bg-orange-500 text-white text-sm font-semibold rounded-full shadow-lg shadow-orange-500/25 hover:shadow-orange-500/40 transition-all"
               >
-                All
+                {t('categories.all')}
               </Link>
               {categories.map((category) => (
                 <Link
@@ -132,7 +135,7 @@ export default async function InsightsPage({ params }) {
             <h2 className="text-2xl font-bold text-slate-900 mb-10">{t('allArticles')}</h2>
 
             {posts.length === 0 ? (
-              <p className="text-slate-500 text-center py-16">No articles published yet.</p>
+              <p className="text-slate-500 text-center py-16">{t('noResults')}</p>
             ) : (
               <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
                 {posts.map((post) => (
@@ -160,7 +163,7 @@ export default async function InsightsPage({ params }) {
                         </h3>
                         <p className="text-slate-600 text-sm line-clamp-2 mb-4 flex-1">{post.excerpt}</p>
                         <div className="flex items-center gap-3 text-sm text-slate-500">
-                          <span>{formatDate(post.publishDate)}</span>
+                          <span>{formatDate(post.publishDate, locale)}</span>
                           <span>•</span>
                           <span>{post.readTime} {t('readTime')}</span>
                         </div>

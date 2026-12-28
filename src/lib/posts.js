@@ -1,5 +1,6 @@
 import { createAdminClient, supabase } from './supabase';
 import { marked } from 'marked';
+import { articleLanguage } from './languages';
 
 // Configure marked for safe rendering
 marked.setOptions({ breaks: true, gfm: true });
@@ -8,6 +9,7 @@ function mapPost(row) {
   return {
     id: row.id,
     slug: row.slug,
+    language: articleLanguage(`${row.title} ${row.excerpt} ${row.content}`),
     title: row.title,
     seoTitle: row.seo_title,
     metaDescription: row.meta_description,
@@ -54,10 +56,8 @@ export async function getAllPosts() {
     .eq('status', 'published')
     .order('publish_date', { ascending: false });
 
-  if (error) { 
-    console.error('getAllPosts error:', error); 
-    return []; 
-  }
+  // Next.js then keeps serving the last good page and sitemap, instead of storing one without articles
+  if (error) throw new Error(`Posts did not load: ${error.message}`);
   return (data || []).map(mapPost);
 }
 
@@ -86,7 +86,8 @@ export async function getPostBySlug(slug) {
     .eq('status', 'published')
     .single();
 
-  if (error) return null;
+  if (error?.code === 'PGRST116') return null; // no such article
+  if (error) throw new Error(`Post did not load: ${error.message}`);
   return mapPost(data);
 }
 
@@ -117,9 +118,9 @@ export async function getPostsByCategory(category) {
   return (data || []).map(mapPost);
 }
 
-export function formatDate(dateStr) {
+export function formatDate(dateStr, locale) {
   if (!dateStr) return '';
-  return new Date(dateStr).toLocaleDateString('en-US', {
+  return new Date(dateStr).toLocaleDateString(locale === 'id' ? 'id-ID' : 'en-US', {
     year: 'numeric',
     month: 'long',
     day: 'numeric',

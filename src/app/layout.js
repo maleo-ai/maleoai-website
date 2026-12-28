@@ -1,5 +1,5 @@
 export const metadata = {
-  title: "Maleo AI - AI Solutions for Modern Business",
+  title: "Maleo AI: AI Solutions for Modern Business",
   description:
     "Maleo AI helps businesses unlock their potential with cutting-edge AI solutions.",
 };

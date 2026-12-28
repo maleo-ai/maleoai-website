@@ -1,8 +1,10 @@
 "use client";
 import Image from "next/image";
+import { useLocale } from "next-intl";
 import { useEffect, useRef, useState } from "react";
 
-const TechOverview = ({ centered = false, language = "en" }) => {
+const TechOverview = ({ centered = false }) => {
+  const language = useLocale();
   const scrollContainerRef = useRef(null);
   const [showLeftArrow, setShowLeftArrow] = useState(false);
   const [showRightArrow, setShowRightArrow] = useState(true);

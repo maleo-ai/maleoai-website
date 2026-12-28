@@ -33,11 +33,11 @@ export function generateArticleSchema(post, siteUrl = SITE_URL) {
     "dateModified": post.updatedDate || post.publishDate,
     "mainEntityOfPage": {
       "@type": "WebPage",
-      "@id": `${siteUrl}/insights/${post.slug}`
+      "@id": `${siteUrl}/${post.language}/insights/${post.slug}/`
     },
     "keywords": post.tags?.join(", ") || "",
     "articleSection": post.category,
-    "inLanguage": "id-ID"
+    "inLanguage": post.language
   };
 }
 

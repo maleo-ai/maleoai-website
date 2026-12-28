@@ -1,42 +1,41 @@
 import Link from "next/link";
 import Image from "next/image";
 import { notFound } from "next/navigation";
-import { setRequestLocale } from "next-intl/server";
-import { getAllPosts, getAllCategories, formatDate } from "@/lib/posts";
+import { getTranslations, setRequestLocale } from "next-intl/server";
+import { getAllPosts, formatDate } from "@/lib/posts";
+import { localizedUrl } from "@/lib/site";
 
 // Revalidate every 60 seconds to show new posts quickly
 export const revalidate = 60;
 
 export async function generateStaticParams() {
-  const categories = await getAllCategories();
-  const locales = ['en', 'id'];
-  return locales.flatMap((locale) =>
-    categories.map((category) => ({
-      locale,
-      category: category.toLowerCase().replace(/\s+/g, '-'),
-    }))
-  );
+  const posts = await getAllPosts();
+  return posts.filter((post) => post.category).map((post) => ({ locale: post.language, category: post.category.toLowerCase().replace(/\s+/g, '-') }));
 }
 
 export async function generateMetadata({ params }) {
-  const { category } = await params;
+  const { locale, category } = await params;
+  const t = await getTranslations({ locale, namespace: 'insights' });
   const categoryName = category.replace(/-/g, ' ').replace(/\b\w/g, (l) => l.toUpperCase());
   return {
-    title: `${categoryName} Articles | Maleo AI Insights`,
-    description: `Browse all ${categoryName} articles from Maleo AI.`,
+    title: `${t('categoryTitle', { category: categoryName })} | Maleo AI`,
+    description: t('categoryDescription', { category: categoryName }),
+    alternates: { canonical: localizedUrl(locale, `/insights/category/${category}/`) },
   };
 }
 
 export default async function CategoryPage({ params }) {
   const { locale, category } = await params;
   setRequestLocale(locale);
+  const t = await getTranslations('insights');
 
   const categoryName = category.replace(/-/g, ' ').replace(/\b\w/g, (l) => l.toUpperCase());
 
-  const [allPosts, categories] = await Promise.all([getAllPosts(), getAllCategories()]);
+  const allPosts = (await getAllPosts()).filter((post) => post.language === locale);
+  const categories = [...new Set(allPosts.map((post) => post.category).filter(Boolean))];
 
   const posts = allPosts.filter(
-    (post) => post.category.toLowerCase().replace(/\s+/g, '-') === category.toLowerCase()
+    (post) => post.category?.toLowerCase().replace(/\s+/g, '-') === category.toLowerCase()
   );
 
   if (posts.length === 0) notFound();
@@ -53,13 +52,13 @@ export default async function CategoryPage({ params }) {
               <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 19l-7-7m0 0l7-7m-7 7h18" />
               </svg>
-              Back to Insights
+              {t('back')}
             </Link>
             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-slate-900 mb-4">
               {categoryName}
             </h1>
             <p className="text-lg text-slate-600">
-              {posts.length} article{posts.length !== 1 ? 's' : ''} in this category
+              {t('categoryCount', { count: posts.length })}
             </p>
           </div>
         </div>
@@ -72,7 +71,7 @@ export default async function CategoryPage({ params }) {
               href={`/${locale}/insights`}
               className="px-5 py-2.5 bg-slate-100 text-slate-700 text-sm font-medium rounded-full hover:bg-slate-200 transition-colors"
             >
-              All
+              {t('categories.all')}
             </Link>
             {categories.map((cat) => {
               const catSlug = cat.toLowerCase().replace(/\s+/g, '-');
@@ -123,9 +122,9 @@ export default async function CategoryPage({ params }) {
                     </h3>
                     <p className="text-slate-600 text-sm line-clamp-2 mb-4 flex-1">{post.excerpt}</p>
                     <div className="flex items-center gap-3 text-sm text-slate-500">
-                      <span>{formatDate(post.publishDate)}</span>
+                      <span>{formatDate(post.publishDate, locale)}</span>
                       <span>•</span>
-                      <span>{post.readTime} min read</span>
+                      <span>{post.readTime} {t('readTime')}</span>
                     </div>
                   </div>
                 </Link>

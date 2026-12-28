@@ -3,7 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useTranslations, useLocale } from "next-intl";
-import { formatDate } from "@/data/blogData";
+import { formatDate } from "@/lib/posts";
 
 export default function RelatedPosts({ posts = [] }) {
   const t = useTranslations('insights');
@@ -27,7 +27,7 @@ export default function RelatedPosts({ posts = [] }) {
             key={post.id}
             className="group bg-white rounded-2xl overflow-hidden border border-slate-100 shadow-sm hover:shadow-xl hover:border-orange-200 transition-all duration-500"
           >
-            <Link href={`/${locale}/insights/${post.slug}`} className="block">
+            <Link href={`/${post.language}/insights/${post.slug}/`} className="block">
               <div className="relative aspect-[16/10] overflow-hidden">
                 <Image
                   src={post.featuredImage || "/images/blog/placeholder.jpeg"}
@@ -50,7 +50,7 @@ export default function RelatedPosts({ posts = [] }) {
                   {post.excerpt}
                 </p>
                 <div className="flex items-center gap-3 text-xs text-slate-500">
-                  <span>{formatDate(post.publishDate)}</span>
+                  <span>{formatDate(post.publishDate, locale)}</span>
                   <span>•</span>
                   <span>{post.readTime} {t('readTime')}</span>
                 </div>

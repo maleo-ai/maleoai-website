@@ -26,8 +26,9 @@ export default async function ProductPage({ id, locale }) {
     provider: { '@type': 'Organization', name: 'Maleo AI', url: SITE_URL },
   };
 
+  // One wrapping element: Next.js scrolls to a page's first element, and picks the wrong one in a list of sections
   return (
-    <>
+    <div>
       <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(schema)} />
 
       <section className="bg-slate-950 pb-40 pt-32 text-white md:pb-56 md:pt-40">
@@ -144,6 +145,6 @@ export default async function ProductPage({ id, locale }) {
       </section>
 
       <FinalCta title={product.final?.title ?? tHome('final.title')} body={product.final?.body ?? tHome('final.body')} interest={id} location={`product_${id}_final`} />
-    </>
+    </div>
   );
 }

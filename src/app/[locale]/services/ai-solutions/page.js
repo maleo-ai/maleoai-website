@@ -18,7 +18,7 @@ export default async function AIImplementation({ params }) {
   );
 
   return (
-    <>
+    <div>
       <section className="bg-slate-950 pb-20 pt-32 text-white md:pb-28 md:pt-40">
         <div className="section-container">
           <h1 className="max-w-4xl text-balance text-4xl font-extrabold leading-[1.1] tracking-tight md:text-6xl">{t('h1')}</h1>
@@ -90,6 +90,6 @@ export default async function AIImplementation({ params }) {
       </section>
 
       <FinalCta title={tHome('final.title')} body={tHome('final.body')} interest="ai_implementation" location="service_ai_implementation_final" />
-    </>
+    </div>
   );
 }

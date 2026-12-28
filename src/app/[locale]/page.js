@@ -41,7 +41,7 @@ export default async function Home({ params }) {
   const security = t.raw('security.columns');
 
   return (
-    <>
+    <div>
       <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(generateOrganizationSchema())} />
 
       <section className="relative isolate overflow-hidden bg-slate-950 text-white">
@@ -283,6 +283,6 @@ export default async function Home({ params }) {
 
       <Faq title={t('faqTitle')} items={t.raw('faq')} />
       <FinalCta title={t('final.title')} body={t('final.body')} location="final_cta" />
-    </>
+    </div>
   );
 }

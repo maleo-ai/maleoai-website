@@ -35,7 +35,7 @@ const Contact = async ({ params }) => {
   ];
 
   return (
-    <>
+    <div>
       <Hero title={t('heroTitle')} />
       <section className="mx-auto max-w-3xl px-4 pb-8 pt-12 sm:px-6 sm:pt-16">
         <h2 className="text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl">{tInquiry('title')}</h2>
@@ -103,7 +103,7 @@ const Contact = async ({ params }) => {
           </div>
         </div>
       </div>
-    </>
+    </div>
   );
 };
 

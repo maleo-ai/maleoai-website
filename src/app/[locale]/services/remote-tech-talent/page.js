@@ -14,7 +14,7 @@ const RemoteTechTalent = async ({ params }) => {
   const t = await getTranslations('remoteTalent');
 
   return (
-    <>
+    <div>
       <Hero title={t('heroTitle')} />
       <Description title={t('descTitle')} description={t('descText')} />
       
@@ -57,7 +57,7 @@ const RemoteTechTalent = async ({ params }) => {
           {t('ctaButton')}
         </Link>
       </div>
-    </>
+    </div>
   );
 };
 
